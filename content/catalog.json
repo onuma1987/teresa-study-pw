@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "1.0.0",
+  "subjects": [
+    {
+      "id": "japanese",
+      "name": "国語",
+      "units": []
+    },
+    {
+      "id": "math",
+      "name": "算数",
+      "units": []
+    },
+    {
+      "id": "science",
+      "name": "理科",
+      "units": []
+    },
+    {
+      "id": "social",
+      "name": "社会",
+      "units": []
+    }
+  ]
+}
