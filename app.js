@@ -5,7 +5,7 @@ let sample=[];
 function subjectQuestions(){const s=catalog.subjects.find(x=>x.name===subject);return (s?.units||[]).flatMap(u=>u.questions.map(q=>({...q,unitId:u.id,unitName:u.name,lessonNumber:u.lessonNumber})));}
 
 const messages=['一意専心 — 一つのことに集中して取り組もう！','初志貫徹 — 決めた目標を最後までやり抜こう！','七転八起 — 失敗しても、何度でも挑戦しよう！','日進月歩 — 少しずつでも、毎日成長していこう！','温故知新 — 復習から新しい発見を見つけよう！','切磋琢磨 — 努力を重ねて、さらに成長しよう！','千里の道も一歩から — まずは今日の一問から！'];
-let subject='理科',mode='all',index=0,selected=null,answerConfirmed=false,answers=[],activeQuestions=[],hintLevel=0,startedAt=0,elapsed=0,reviewQueue=[],currentRecord=null,settings={opening:true,bgm:true};
+let subject='理科',mode='all',index=0,selected=null,answerConfirmed=false,answers=[],activeQuestions=[],hintLevel=0,startedAt=0,elapsed=0,reviewQueue=[],currentRecord=null,settings={opening:false,bgm:false};
 let db;let sessionBonusLabels=[];let sessionHintsUsed=false;
 function updateConnection(){connection.textContent=navigator.onLine?'オンライン':'オフライン';}
 window.addEventListener('online',updateConnection);window.addEventListener('offline',updateConnection);updateConnection();
