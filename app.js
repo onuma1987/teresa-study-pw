@@ -40,7 +40,7 @@ function home(){
  document.getElementById('showProgress').onclick=()=>progressPage();
  document.getElementById('settings').onclick=settingsPage;
 }
-function modes(){document.querySelector('.app-shell')?.classList.remove('on-home');root.innerHTML=`<section class="panel mode-panel"><div class="bilingual-heading mode-title"><h1>${subject}の学習モード</h1><span>STUDY MODE</span></div><p class="muted">取り組み方を選んでください。</p><div class="mode-list"><button class="mode" id="start"><span>📖</span><div><b>最初から</b><small>単元の問題を順番にすべて解く</small><em class="mode-bone-reward">🦴 +1（総合回は+2）</em></div><i>›</i></button><button class="mode" id="random"><span>🔀</span><div><b>ランダム</b><small>最大10問。順番を入れ替えて出題</small><em class="mode-bone-reward">🦴 +1（総合回は+2）</em></div><i>›</i></button><button class="mode" id="wrong"><span>🎯</span><div><b>間違えた問題だけ</b><small>これまでに間違えた問題を復習</small><em class="mode-bone-reward">ヒントなし全問正解で🦴 +2（総合回は+4）</em></div><i>›</i></button><button class="mode" id="check"><span>🧭</span><div><b>理解度確認</b><small>最大5問で理解度をチェック</small><em class="mode-bone-reward">🦴 +2（総合回は+4）</em></div><i>›</i></button></div><div class="actions"><button class="secondary" id="back">教科選択に戻る</button></div></section>`;document.getElementById('start').onclick=()=>begin('all');document.getElementById('random').onclick=()=>begin('random');document.getElementById('wrong').onclick=()=>begin('wrong');document.getElementById('check').onclick=()=>begin('check');document.getElementById('back').onclick=home;}
+function modes(){document.querySelector('.app-shell')?.classList.remove('on-home');root.innerHTML=`<section class="panel mode-panel"><div class="bilingual-heading mode-title"><h1>${subject}の学習モード</h1><span>STUDY MODE</span></div><p class="muted">取り組み方を選んでください。</p><div class="mode-list"><button class="mode" id="start"><span>📖</span><div><b>最初から</b><small>単元の問題を順番にすべて解く</small><em class="mode-bone-reward">🦴 +1</em></div><i>›</i></button><button class="mode" id="random"><span>🔀</span><div><b>ランダム</b><small>最大10問。順番を入れ替えて出題</small><em class="mode-bone-reward">🦴 +1</em></div><i>›</i></button><button class="mode" id="wrong"><span>🎯</span><div><b>間違えた問題だけ</b><small>これまでに間違えた問題を復習</small><em class="mode-bone-reward">ヒントなし全問正解で🦴 +2</em></div><i>›</i></button><button class="mode" id="check"><span>🧭</span><div><b>理解度確認</b><small>最大5問で理解度をチェック</small><em class="mode-bone-reward">🦴 +2</em></div><i>›</i></button></div><div class="actions"><button class="secondary" id="back">教科選択に戻る</button></div></section>`;document.getElementById('start').onclick=()=>begin('all');document.getElementById('random').onclick=()=>begin('random');document.getElementById('wrong').onclick=()=>begin('wrong');document.getElementById('check').onclick=()=>begin('check');document.getElementById('back').onclick=home;}
 async function begin(which){mode=which;sessionBonusLabels=[];sessionHintsUsed=false;sample=subjectQuestions();if(!sample.length){alert('この教科には、まだ教材が登録されていません。教材データの移植後に利用できます。');return;}let stats=await getAll('questionStats');let wrongIds=new Set(stats.filter(s=>s.status==='wrong').map(s=>s.id));let qs=[...sample];if(which==='random')qs.sort((a,b)=>{const sa=stats.find(s=>s.id===statKey(a)),sb=stats.find(s=>s.id===statKey(b));return reviewRank(sa)-reviewRank(sb)||Math.random()-.5}).splice(0,10);else if(which==='wrong')qs=qs.filter(q=>wrongIds.has(statKey(q)));else if(which==='check')qs.sort(()=>Math.random()-.5).splice(5);if(!qs.length){alert('復習対象の問題はありません。');return}activeQuestions=qs;index=0;selected=null;answerConfirmed=false;answers=[];hintLevel=0;reviewQueue=[];startedAt=Date.now();elapsed=0;await saveSession();quiz();}
 function normalizeText(v){
  return String(v??'').normalize('NFKC').toLowerCase()
@@ -99,14 +99,14 @@ function quiz(){
     selected=Array.isArray(selected)?selected:[];
     selected=selected.includes(id)?selected.filter(x=>x!==id):[...selected,id];
     quiz();
-   }else{selected=id;answerConfirmed=true;playAnswerSound(isCorrect(q,id));quiz();}
+   }else{selected=id;answerConfirmed=true;quiz();}
   });
   if(isMultiple){
    const old=document.getElementById('next');old.disabled=false;old.textContent='選択を確定　›';
    old.onclick=()=>{if(!Array.isArray(selected)||!selected.length)return;answerConfirmed=true;quizConfirm();}
   }
  }
- if(!answered&&isText)document.getElementById('submitText').onclick=()=>{const v=document.getElementById('textAnswer').value.trim();if(!v)return;selected=v;answerConfirmed=true;playAnswerSound(isCorrect(q,v));quiz()};
+ if(!answered&&isText)document.getElementById('submitText').onclick=()=>{const v=document.getElementById('textAnswer').value.trim();if(!v)return;selected=v;answerConfirmed=true;quiz()};
  document.getElementById('hint1').onclick=()=>{sessionHintsUsed=true;hintLevel=1;quiz()};
  document.getElementById('next').onclick=async()=>{if(answerConfirmed){await advanceAnswer();}};
  document.getElementById('exit').onclick=modes;

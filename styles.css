@@ -654,3 +654,38 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
   .question-diagram img.source-diagram{max-height:24vh!important}
   #feedback{max-height:17vh}
 }
+
+/* Teresa V1.3: arrange home utility buttons in a fixed 3-column x 2-row grid */
+.app-shell.on-home .home-tools{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  grid-template-rows:repeat(2,minmax(58px,auto));
+  gap:clamp(8px,1.2vw,14px)!important;
+  width:100%;
+  align-items:stretch;
+}
+.app-shell.on-home .home-tools .tool-button{
+  min-width:0!important;
+  min-height:58px;
+  width:100%;
+  padding:10px 8px!important;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+  white-space:normal;
+  text-align:center;
+  line-height:1.25;
+  font-size:clamp(12px,1.15vw,16px);
+}
+.app-shell.on-home .home-tools .tool-button[hidden]{display:none!important}
+@media(max-width:760px){
+ .app-shell.on-home .home-tools{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:repeat(2,minmax(48px,auto))}
+ .app-shell.on-home .home-tools .tool-button{min-height:48px;font-size:clamp(10px,2.5vw,13px);padding:7px 4px!important}
+}
+
+/* Teresa V1.4: home utility buttons arranged in 3 columns × 2 rows */
+.app-shell.on-home .home-tools{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:repeat(2,minmax(48px,auto))!important;gap:10px!important}
+.app-shell.on-home .home-tools .tool-button{min-width:0!important;width:100%;min-height:52px;padding:8px 6px!important}
+.app-shell.on-home .home-tools .tool-button[hidden]{display:none!important}
+@media(max-width:760px){.app-shell.on-home .home-tools{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:repeat(2,minmax(48px,auto))!important}}
