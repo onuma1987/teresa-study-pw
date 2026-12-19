@@ -316,7 +316,7 @@
                 "磁力線が磁石のどちらの極から出るか考えよう。",
                 "磁石の外側ではN極からS極です。"
               ],
-              "diagramHtml": "<img src=\"assets/science01-field-lines.png\" alt=\"棒磁石のまわりの磁力線\">"
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/science01-field-lines.png\" alt=\"棒磁石のまわりの磁力線\">"
             },
             {
               "id": "sci01-q09",
@@ -353,7 +353,7 @@
                 "磁力線の間隔に注目しよう。",
                 "磁力線が密集している場所です。"
               ],
-              "diagramHtml": "<img src=\"assets/science01-field-lines.png\" alt=\"磁力線の密度\">"
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/science01-field-lines.png\" alt=\"磁力線の密度\">"
             },
             {
               "id": "sci01-q10",
@@ -390,7 +390,7 @@
                 "砂鉄が磁石のまわりで描く模様を思い出そう。",
                 "磁力線に沿った模様になります。"
               ],
-              "diagramHtml": "<img src=\"assets/science01-field-lines.png\" alt=\"砂鉄と磁力線のようす\">"
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/science01-field-lines.png\" alt=\"砂鉄と磁力線のようす\">"
             },
             {
               "id": "sci01-q11",
@@ -427,7 +427,7 @@
                 "磁石のS極に接した鉄くぎの端は反対の極になります。",
                 "S極に接した部分はN極です。"
               ],
-              "diagramHtml": "<img src=\"assets/science01-magnetizing.png\" alt=\"鉄くぎを磁石にする実験\">"
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/science01-magnetizing.png\" alt=\"鉄くぎを磁石にする実験\">"
             },
             {
               "id": "sci01-q12",
@@ -464,7 +464,7 @@
                 "こすり終わりの側にできる極を考えよう。",
                 "S極でこすった先端はN極になります。"
               ],
-              "diagramHtml": "<img src=\"assets/science01-magnetizing.png\" alt=\"ぬい針を磁石にする実験\">"
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/science01-magnetizing.png\" alt=\"ぬい針を磁石にする実験\">"
             },
             {
               "id": "sci01-q13",
@@ -612,7 +612,7 @@
                 "鉄くぎと巻いたエナメル線、電流を使います。",
                 "電磁石です。"
               ],
-              "diagramHtml": "<img src=\"assets/science01-electromagnet.png\" alt=\"電磁石のつくり\">"
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/science01-electromagnet.png\" alt=\"電磁石のつくり\">"
             },
             {
               "id": "sci01-q17",
@@ -686,7 +686,7 @@
                 "電流の強さとコイルの巻き数に注目しよう。",
                 "電流を強くするか、巻き数を増やします。"
               ],
-              "diagramHtml": "<img src=\"assets/science01-electromagnet.png\" alt=\"電磁石のコイル\">"
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/science01-electromagnet.png\" alt=\"電磁石のコイル\">"
             },
             {
               "id": "sci01-q19",
@@ -723,7 +723,7 @@
                 "電磁石の極は電流の向きで変わります。",
                 "乾電池の＋極と－極を逆につなぎます。"
               ],
-              "diagramHtml": "<img src=\"assets/science01-electromagnet.png\" alt=\"電磁石と電流の向き\">"
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/science01-electromagnet.png\" alt=\"電磁石と電流の向き\">"
             },
             {
               "id": "sci01-q20",
