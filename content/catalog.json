@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1.0.1",
+  "contentVersion": "1.0.2",
   "subjects": [
     {
       "id": "japanese",
@@ -759,6 +759,734 @@
               "hints": [
                 "電磁石ならではの特徴を考えよう。",
                 "電流の強さや巻き数で磁力を変えられます。"
+              ],
+              "diagramHtml": ""
+            }
+          ]
+        },
+        {
+          "id": "science-02-insect",
+          "name": "第2回 昆虫",
+          "lessonNumber": 2,
+          "category": "unit",
+          "questions": [
+            {
+              "id": "sci02-q01",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "昆虫のからだは、大きく分けていくつの部分からできていますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "3つ"
+                },
+                {
+                  "id": "1",
+                  "text": "2つ"
+                },
+                {
+                  "id": "2",
+                  "text": "4つ"
+                },
+                {
+                  "id": "3",
+                  "text": "5つ"
+                }
+              ],
+              "correctChoiceIds": [
+                "0"
+              ],
+              "explanation": {
+                "correctReason": "昆虫のからだは頭・胸・腹の3つに分かれています。",
+                "keyPoint": "頭・胸・腹の3つを覚えましょう。",
+                "wrongReason": "昆虫のからだの基本のつくりを確認しましょう。"
+              },
+              "hints": [
+                "頭・胸・腹の3つを覚えましょう。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q02",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "昆虫の頭にあり、においを感じたり、物の形や色を見分けたりする器官の組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "あしと羽"
+                },
+                {
+                  "id": "1",
+                  "text": "触角と複眼"
+                },
+                {
+                  "id": "2",
+                  "text": "気門と気管"
+                },
+                {
+                  "id": "3",
+                  "text": "口と腹"
+                }
+              ],
+              "correctChoiceIds": [
+                "1"
+              ],
+              "explanation": {
+                "correctReason": "頭には触角や複眼などの感覚器官があります。",
+                "keyPoint": "触角はにおい、複眼は物の形や色を見分けます。",
+                "wrongReason": "胸や腹にある器官ではありません。"
+              },
+              "hints": [
+                "触角はにおい、複眼は物の形や色を見分けます。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q03",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "昆虫の胸には、あしが何本ありますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "2本"
+                },
+                {
+                  "id": "1",
+                  "text": "4本"
+                },
+                {
+                  "id": "2",
+                  "text": "6本"
+                },
+                {
+                  "id": "3",
+                  "text": "8本"
+                }
+              ],
+              "correctChoiceIds": [
+                "2"
+              ],
+              "explanation": {
+                "correctReason": "昆虫のあしは胸に6本あります。",
+                "keyPoint": "昆虫のあしは3対、合計6本です。",
+                "wrongReason": "腹ではなく胸についています。"
+              },
+              "hints": [
+                "昆虫のあしは3対、合計6本です。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q04",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "昆虫のあしは、からだのどの部分についていますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "頭"
+                },
+                {
+                  "id": "1",
+                  "text": "腹"
+                },
+                {
+                  "id": "2",
+                  "text": "頭と腹"
+                },
+                {
+                  "id": "3",
+                  "text": "胸"
+                }
+              ],
+              "correctChoiceIds": [
+                "3"
+              ],
+              "explanation": {
+                "correctReason": "昆虫のあしは胸についています。",
+                "keyPoint": "胸にはあしや羽などの運動器官があります。",
+                "wrongReason": "頭や腹ではありません。"
+              },
+              "hints": [
+                "胸にはあしや羽などの運動器官があります。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q05",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "昆虫の羽について、正しい説明はどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "4枚のものも2枚のものもある"
+                },
+                {
+                  "id": "1",
+                  "text": "必ず4枚ある"
+                },
+                {
+                  "id": "2",
+                  "text": "必ず2枚ある"
+                },
+                {
+                  "id": "3",
+                  "text": "6枚ある"
+                }
+              ],
+              "correctChoiceIds": [
+                "0"
+              ],
+              "explanation": {
+                "correctReason": "昆虫の羽はふつう4枚ですが、ハエ・カなど2枚のものもいます。",
+                "keyPoint": "羽は4枚が基本ですが、2枚の昆虫もいます。",
+                "wrongReason": "すべての昆虫が同じ枚数ではありません。"
+              },
+              "hints": [
+                "羽は4枚が基本ですが、2枚の昆虫もいます。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q06",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "昆虫の腹にある、空気を取り入れる小さな穴を何といいますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "複眼"
+                },
+                {
+                  "id": "1",
+                  "text": "気門"
+                },
+                {
+                  "id": "2",
+                  "text": "触角"
+                },
+                {
+                  "id": "3",
+                  "text": "口"
+                }
+              ],
+              "correctChoiceIds": [
+                "1"
+              ],
+              "explanation": {
+                "correctReason": "腹には気門があり、気管につながっています。",
+                "keyPoint": "気門から空気を取り入れます。",
+                "wrongReason": "目やにおいを感じる器官ではありません。"
+              },
+              "hints": [
+                "気門から空気を取り入れます。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q07",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "モンシロチョウの幼虫が食べる植物はどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "マツ"
+                },
+                {
+                  "id": "1",
+                  "text": "スギ"
+                },
+                {
+                  "id": "2",
+                  "text": "アブラナ科の植物"
+                },
+                {
+                  "id": "3",
+                  "text": "イネ科の植物"
+                }
+              ],
+              "correctChoiceIds": [
+                "2"
+              ],
+              "explanation": {
+                "correctReason": "モンシロチョウの幼虫はアブラナ科の植物を食べます。",
+                "keyPoint": "キャベツやカラシナなどがアブラナ科です。",
+                "wrongReason": "成虫の食べ物ではなく、幼虫の食草です。"
+              },
+              "hints": [
+                "キャベツやカラシナなどがアブラナ科です。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q08",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "モンシロチョウの卵は、産みつけられたばかりのとき、どのような色ですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "黒色"
+                },
+                {
+                  "id": "1",
+                  "text": "黄色"
+                },
+                {
+                  "id": "2",
+                  "text": "緑色"
+                },
+                {
+                  "id": "3",
+                  "text": "白色"
+                }
+              ],
+              "correctChoiceIds": [
+                "3"
+              ],
+              "explanation": {
+                "correctReason": "産みつけられたばかりの卵は薄い黄色で、やがて黄色くなります。",
+                "keyPoint": "卵の色の変化を確認しましょう。",
+                "wrongReason": "幼虫の色と混同しないようにしましょう。"
+              },
+              "hints": [
+                "卵の色の変化を確認しましょう。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q09",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "卵からかえって幼虫になることを何といいますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "ふ化"
+                },
+                {
+                  "id": "1",
+                  "text": "羽化"
+                },
+                {
+                  "id": "2",
+                  "text": "さなぎ"
+                },
+                {
+                  "id": "3",
+                  "text": "脱皮"
+                }
+              ],
+              "correctChoiceIds": [
+                "0"
+              ],
+              "explanation": {
+                "correctReason": "卵からかえって幼虫になることをふ化といいます。",
+                "keyPoint": "卵から幼虫になる段階がふ化です。",
+                "wrongReason": "成虫になるときは羽化といいます。"
+              },
+              "hints": [
+                "卵から幼虫になる段階がふ化です。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q10",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "モンシロチョウの幼虫は、脱皮をくり返して何になりますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "卵"
+                },
+                {
+                  "id": "1",
+                  "text": "さなぎ"
+                },
+                {
+                  "id": "2",
+                  "text": "成虫"
+                },
+                {
+                  "id": "3",
+                  "text": "別の幼虫"
+                }
+              ],
+              "correctChoiceIds": [
+                "1"
+              ],
+              "explanation": {
+                "correctReason": "幼虫は脱皮をくり返して成長し、さなぎになります。",
+                "keyPoint": "幼虫の次の段階を考えましょう。",
+                "wrongReason": "成虫の前にさなぎの段階があります。"
+              },
+              "hints": [
+                "幼虫の次の段階を考えましょう。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q11",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "モンシロチョウの成長の順序として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "卵→さなぎ→幼虫→成虫"
+                },
+                {
+                  "id": "1",
+                  "text": "幼虫→卵→成虫→さなぎ"
+                },
+                {
+                  "id": "2",
+                  "text": "卵→幼虫→さなぎ→成虫"
+                },
+                {
+                  "id": "3",
+                  "text": "卵→幼虫→成虫→さなぎ"
+                }
+              ],
+              "correctChoiceIds": [
+                "2"
+              ],
+              "explanation": {
+                "correctReason": "モンシロチョウは卵、幼虫、さなぎ、成虫の順に成長します。",
+                "keyPoint": "完全変態の4段階です。",
+                "wrongReason": "幼虫のあとにさなぎになります。"
+              },
+              "hints": [
+                "完全変態の4段階です。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q12",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "幼虫と成虫で、からだのつくりが大きく変化する変態を何といいますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "不完全変態"
+                },
+                {
+                  "id": "1",
+                  "text": "無変態"
+                },
+                {
+                  "id": "2",
+                  "text": "半変態"
+                },
+                {
+                  "id": "3",
+                  "text": "完全変態"
+                }
+              ],
+              "correctChoiceIds": [
+                "3"
+              ],
+              "explanation": {
+                "correctReason": "幼虫と成虫でからだのつくりが大きく変化するものを完全変態といいます。",
+                "keyPoint": "チョウやカブトムシなどが例です。",
+                "wrongReason": "成虫と幼虫がよく似ているものとは区別します。"
+              },
+              "hints": [
+                "チョウやカブトムシなどが例です。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q13",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "完全変態をする昆虫はどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "モンシロチョウ"
+                },
+                {
+                  "id": "1",
+                  "text": "バッタ"
+                },
+                {
+                  "id": "2",
+                  "text": "カマキリ"
+                },
+                {
+                  "id": "3",
+                  "text": "トンボ"
+                }
+              ],
+              "correctChoiceIds": [
+                "0"
+              ],
+              "explanation": {
+                "correctReason": "モンシロチョウは卵・幼虫・さなぎ・成虫の順に成長します。",
+                "keyPoint": "さなぎの段階がある昆虫です。",
+                "wrongReason": "バッタ・カマキリ・トンボは不完全変態です。"
+              },
+              "hints": [
+                "さなぎの段階がある昆虫です。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q14",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "不完全変態をする昆虫はどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "カブトムシ"
+                },
+                {
+                  "id": "1",
+                  "text": "カマキリ"
+                },
+                {
+                  "id": "2",
+                  "text": "アゲハ"
+                },
+                {
+                  "id": "3",
+                  "text": "ミツバチ"
+                }
+              ],
+              "correctChoiceIds": [
+                "1"
+              ],
+              "explanation": {
+                "correctReason": "カマキリは不完全変態をする昆虫です。",
+                "keyPoint": "幼虫と成虫の姿が似ています。",
+                "wrongReason": "カブトムシ・アゲハ・ミツバチは完全変態です。"
+              },
+              "hints": [
+                "幼虫と成虫の姿が似ています。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q15",
+              "type": "choice",
+              "difficulty": "applied",
+              "question": "不完全変態をする昆虫の成長について、正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "さなぎの時期がある"
+                },
+                {
+                  "id": "1",
+                  "text": "必ず水中で成長する"
+                },
+                {
+                  "id": "2",
+                  "text": "幼虫と成虫の姿がほとんど変わらない"
+                },
+                {
+                  "id": "3",
+                  "text": "卵からすぐ成虫になる"
+                }
+              ],
+              "correctChoiceIds": [
+                "2"
+              ],
+              "explanation": {
+                "correctReason": "不完全変態では、幼虫と成虫のからだのつくりがほとんど変わりません。",
+                "keyPoint": "さなぎの段階がないことも特徴です。",
+                "wrongReason": "さなぎを経るのは完全変態です。"
+              },
+              "hints": [
+                "さなぎの段階がないことも特徴です。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q16",
+              "type": "choice",
+              "difficulty": "applied",
+              "question": "カイコガの幼虫の食べ物はどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "アブラナの葉"
+                },
+                {
+                  "id": "1",
+                  "text": "松の葉"
+                },
+                {
+                  "id": "2",
+                  "text": "イネの葉"
+                },
+                {
+                  "id": "3",
+                  "text": "クワの葉"
+                }
+              ],
+              "correctChoiceIds": [
+                "3"
+              ],
+              "explanation": {
+                "correctReason": "カイコガの幼虫はクワの葉を食べます。",
+                "keyPoint": "カイコとクワの組み合わせを覚えましょう。",
+                "wrongReason": "モンシロチョウの食草と混同しないようにしましょう。"
+              },
+              "hints": [
+                "カイコとクワの組み合わせを覚えましょう。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q17",
+              "type": "choice",
+              "difficulty": "applied",
+              "question": "アカイエカの幼虫は、主にどこで生活しますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "水中"
+                },
+                {
+                  "id": "1",
+                  "text": "土の中"
+                },
+                {
+                  "id": "2",
+                  "text": "木の中"
+                },
+                {
+                  "id": "3",
+                  "text": "空中"
+                }
+              ],
+              "correctChoiceIds": [
+                "0"
+              ],
+              "explanation": {
+                "correctReason": "アカイエカの幼虫は水中で生活します。",
+                "keyPoint": "ボウフラとよばれる幼虫です。",
+                "wrongReason": "成虫とは生活する場所が異なります。"
+              },
+              "hints": [
+                "ボウフラとよばれる幼虫です。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q18",
+              "type": "choice",
+              "difficulty": "applied",
+              "question": "ミツバチの社会で、卵を産む役割をもつのはどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "働きバチ"
+                },
+                {
+                  "id": "1",
+                  "text": "女王バチ"
+                },
+                {
+                  "id": "2",
+                  "text": "雄バチ"
+                },
+                {
+                  "id": "3",
+                  "text": "すべてのハチ"
+                }
+              ],
+              "correctChoiceIds": [
+                "1"
+              ],
+              "explanation": {
+                "correctReason": "ミツバチの巣では女王バチが卵を産みます。",
+                "keyPoint": "女王バチと働きバチの役割を区別しましょう。",
+                "wrongReason": "働きバチは幼虫の世話や採集などをします。"
+              },
+              "hints": [
+                "女王バチと働きバチの役割を区別しましょう。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q19",
+              "type": "choice",
+              "difficulty": "applied",
+              "question": "昆虫のように、からだの外側に骨格をもつつくりを何といいますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "内骨格"
+                },
+                {
+                  "id": "1",
+                  "text": "軟骨"
+                },
+                {
+                  "id": "2",
+                  "text": "外骨格"
+                },
+                {
+                  "id": "3",
+                  "text": "背骨"
+                }
+              ],
+              "correctChoiceIds": [
+                "2"
+              ],
+              "explanation": {
+                "correctReason": "昆虫は外側にかたい外骨格をもっています。",
+                "keyPoint": "外側からからだを支えるつくりです。",
+                "wrongReason": "背骨のように内側にある骨格ではありません。"
+              },
+              "hints": [
+                "外側からからだを支えるつくりです。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci02-q20",
+              "type": "choice",
+              "difficulty": "applied",
+              "question": "昆虫に近いなかまで、あしが8本あるものはどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "エビ"
+                },
+                {
+                  "id": "1",
+                  "text": "カニ"
+                },
+                {
+                  "id": "2",
+                  "text": "ムカデ"
+                },
+                {
+                  "id": "3",
+                  "text": "クモ"
+                }
+              ],
+              "correctChoiceIds": [
+                "3"
+              ],
+              "explanation": {
+                "correctReason": "クモのあしは8本です。昆虫のあしは6本です。",
+                "keyPoint": "昆虫とクモのあしの本数を比べましょう。",
+                "wrongReason": "エビやカニは10本、ムカデは多数のあしがあります。"
+              },
+              "hints": [
+                "昆虫とクモのあしの本数を比べましょう。"
               ],
               "diagramHtml": ""
             }
