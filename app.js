@@ -40,7 +40,7 @@ function home(){
  document.getElementById('showProgress').onclick=()=>progressPage();
  document.getElementById('settings').onclick=settingsPage;
 }
-function modes(){document.querySelector('.app-shell')?.classList.remove('on-home');root.innerHTML=`<section class="panel mode-panel"><div class="bilingual-heading mode-title"><h1>${subject}の学習モード</h1><span>STUDY MODE</span></div><p class="muted">取り組み方を選んでください。</p><div class="mode-list"><button class="mode" id="start"><span>📖</span><div><b>最初から</b><small>単元の問題を順番にすべて解く</small><em class="mode-bone-reward">骨 +1（総合回は+2）</em></div><i>›</i></button><button class="mode" id="random"><span>🔀</span><div><b>ランダム</b><small>最大10問。順番を入れ替えて出題</small></div><i>›</i></button><button class="mode" id="wrong"><span>🎯</span><div><b>間違えた問題だけ</b><small>これまでに間違えた問題を復習</small><em class="mode-bone-reward">ヒントなし全問正解で骨 +2（総合回は+4）</em></div><i>›</i></button><button class="mode" id="check"><span>🧭</span><div><b>理解度確認</b><small>最大5問で理解度をチェック</small></div><i>›</i></button></div><div class="actions"><button class="secondary" id="back">教科選択に戻る</button></div></section>`;document.getElementById('start').onclick=()=>begin('all');document.getElementById('random').onclick=()=>begin('random');document.getElementById('wrong').onclick=()=>begin('wrong');document.getElementById('check').onclick=()=>begin('check');document.getElementById('back').onclick=home;}
+function modes(){document.querySelector('.app-shell')?.classList.remove('on-home');root.innerHTML=`<section class="panel mode-panel"><div class="bilingual-heading mode-title"><h1>${subject}の学習モード</h1><span>STUDY MODE</span></div><p class="muted">取り組み方を選んでください。</p><div class="mode-list"><button class="mode" id="start"><span>📖</span><div><b>最初から</b><small>単元の問題を順番にすべて解く</small><em class="mode-bone-reward">🦴 +1（総合回は+2）</em></div><i>›</i></button><button class="mode" id="random"><span>🔀</span><div><b>ランダム</b><small>最大10問。順番を入れ替えて出題</small><em class="mode-bone-reward">🦴 +1（総合回は+2）</em></div><i>›</i></button><button class="mode" id="wrong"><span>🎯</span><div><b>間違えた問題だけ</b><small>これまでに間違えた問題を復習</small><em class="mode-bone-reward">ヒントなし全問正解で🦴 +2（総合回は+4）</em></div><i>›</i></button><button class="mode" id="check"><span>🧭</span><div><b>理解度確認</b><small>最大5問で理解度をチェック</small><em class="mode-bone-reward">🦴 +2（総合回は+4）</em></div><i>›</i></button></div><div class="actions"><button class="secondary" id="back">教科選択に戻る</button></div></section>`;document.getElementById('start').onclick=()=>begin('all');document.getElementById('random').onclick=()=>begin('random');document.getElementById('wrong').onclick=()=>begin('wrong');document.getElementById('check').onclick=()=>begin('check');document.getElementById('back').onclick=home;}
 async function begin(which){mode=which;sessionBonusLabels=[];sessionHintsUsed=false;sample=subjectQuestions();if(!sample.length){alert('この教科には、まだ教材が登録されていません。教材データの移植後に利用できます。');return;}let stats=await getAll('questionStats');let wrongIds=new Set(stats.filter(s=>s.status==='wrong').map(s=>s.id));let qs=[...sample];if(which==='random')qs.sort((a,b)=>{const sa=stats.find(s=>s.id===statKey(a)),sb=stats.find(s=>s.id===statKey(b));return reviewRank(sa)-reviewRank(sb)||Math.random()-.5}).splice(0,10);else if(which==='wrong')qs=qs.filter(q=>wrongIds.has(statKey(q)));else if(which==='check')qs.sort(()=>Math.random()-.5).splice(5);if(!qs.length){alert('復習対象の問題はありません。');return}activeQuestions=qs;index=0;selected=null;answerConfirmed=false;answers=[];hintLevel=0;reviewQueue=[];startedAt=Date.now();elapsed=0;await saveSession();quiz();}
 function normalizeText(v){
  return String(v??'').normalize('NFKC').toLowerCase()
@@ -83,35 +83,37 @@ function quiz(){
  const explanation=q.explanation||{correctReason:q.explain||'',keyPoint:q.point||'',wrongReason:''};
  const answered=answerConfirmed;
  const correct=answered&&isCorrect(q,selected);
+ const isMultiple=q.type==='multiple'||q.type==='true_false_combo';
  let answerUI=isText
   ? `<input id="textAnswer" class="text-answer" type="text" autocomplete="off" placeholder="答えを入力" value="${esc(selected??'')}" ${answered?'disabled':''}>`
-  : `<div class="choices">${choices.map(renderChoice.bind(null,q)).join('')}</div>`;
- root.innerHTML=`<section class="quiz-layout"><div class="quiz-main"><div class="bilingual-heading question-title"><h1>問題に挑戦</h1><span>QUESTION</span></div><div class="q-meta"><span>${subject}　｜　問題 ${index+1} / ${activeQuestions.length}</span><span>正解 ${answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length} 問</span></div><div class="progress"><span style="width:${((index+(answered?1:0))/activeQuestions.length)*100}%"></span></div><h1 class="question">${esc(q.question||q.q)}</h1>${q.diagramHtml?`<div class="question-diagram">${q.diagramHtml}</div>`:''}${answerUI}
+  : `<div class="${isMultiple?'multiple-choice-wrap':''}">${isMultiple?`<p class="selection-instruction">${esc(q.selectionInstruction||'正しい選択肢をすべて選んでください。')}</p>`:''}<div class="choices">${choices.map(renderChoice.bind(null,q)).join('')}</div></div>`;
+ root.innerHTML=`<section class="quiz-layout"><div class="quiz-main"><div class="bilingual-heading question-title"><h1>問題に挑戦</h1><span>QUESTION</span></div><div class="q-meta"><span>${subject}　｜　問題 ${index+1} / ${activeQuestions.length}</span><span>正解 ${answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length} 問</span></div><div class="progress"><span style="width:${((index+(answered?1:0))/activeQuestions.length)*100}%"></span></div><h1 class="question" style="white-space:pre-line;max-height:none;overflow:visible;">${esc(q.question||q.q).replace(/\r\n?/g,"\n")}</h1>${q.diagramHtml?`<div class="question-diagram">${q.diagramHtml}</div>`:''}${answerUI}
  ${!answered&&isText?'<div class="quiz-actions"><span></span><button class="primary" id="submitText">回答を確定</button></div>':''}
  <div id="feedback">${answered?`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p><b>正解の理由：</b>${esc(explanation.correctReason||'解答を確認しましょう。')}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||'')}</p><p><b>間違いの理由：</b>${esc(explanation.wrongReason||'自分の回答と正解を比べ、どの考え方が違ったか確認しましょう。')}</p>${!correct?`<p><b>正解：</b>${esc(q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)))}</p>`:''}</div>`:''}</div>
- <div class="quiz-actions"><button class="secondary" id="exit">モード選択に戻る</button><button class="primary" id="next" ${!answered?'disabled':''}>${index===activeQuestions.length-1?'結果を見る':'次の問題へ'}　›</button></div></div>
- <aside class="hint-panel"><div><span class="eyebrow">HINT</span><h2>考えるヒント</h2><p>${hintLevel?(q.hints||[])[hintLevel-1]||'この問題のヒントはありません。':'ヒントを使って考える方向をつかもう。'}</p></div><button class="secondary" id="hint1" ${hintLevel>=1||answered?'disabled':''}>ヒント1を見る</button><button class="secondary" id="hint2" ${hintLevel>=2||answered||!(q.hints||[])[1]?'disabled':''}>ヒント2を見る</button><button class="secondary home-return" id="home">ホームへ戻る</button></aside></section>`;
+ </div>
+ <aside class="hint-panel"><div><span class="eyebrow">HINT</span><h2>考えるヒント</h2><p>${hintLevel?(q.hints||[])[0]||'この問題のヒントはありません。':'ヒントを使って考える方向をつかもう。'}</p></div><button class="secondary" id="hint1" ${hintLevel>=1||answered?'disabled':''}>ヒントを見る</button><div class="question-icon-nav"><button class="primary icon-nav" id="next" ${!answered?'disabled':''}><span aria-hidden="true">→</span><small>${index===activeQuestions.length-1?'結果を見る':'次の問題'}</small></button></div><button class="secondary mode-return" id="exit">☷ モード選択に戻る</button><button class="secondary home-return" id="home">ホームへ戻る</button></aside></section>`;
  if(!answered&&!isText){
   root.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{
    const id=b.dataset.choice;
-   if(q.type==='multiple'||q.type==='true_false_combo'){
+   if(isMultiple){
     selected=Array.isArray(selected)?selected:[];
     selected=selected.includes(id)?selected.filter(x=>x!==id):[...selected,id];
     quiz();
-   }else{selected=id;answerConfirmed=true;quiz();}
+   }else{selected=id;answerConfirmed=true;playAnswerSound(isCorrect(q,id));quiz();}
   });
-  if(q.type==='multiple'||q.type==='true_false_combo'){
+  if(isMultiple){
    const old=document.getElementById('next');old.disabled=false;old.textContent='選択を確定　›';
    old.onclick=()=>{if(!Array.isArray(selected)||!selected.length)return;answerConfirmed=true;quizConfirm();}
   }
  }
- if(!answered&&isText)document.getElementById('submitText').onclick=()=>{const v=document.getElementById('textAnswer').value.trim();if(!v)return;selected=v;answerConfirmed=true;quiz()};
- document.getElementById('hint1').onclick=()=>{sessionHintsUsed=true;hintLevel=Math.max(hintLevel,1);quiz()};
- document.getElementById('hint2').onclick=()=>{sessionHintsUsed=true;hintLevel=2;quiz()};
- document.getElementById('next').onclick=async()=>{if(selected===null)return;await advanceAnswer()};
- document.getElementById('exit').onclick=modes;document.getElementById('home').onclick=home;
+ if(!answered&&isText)document.getElementById('submitText').onclick=()=>{const v=document.getElementById('textAnswer').value.trim();if(!v)return;selected=v;answerConfirmed=true;playAnswerSound(isCorrect(q,v));quiz()};
+ document.getElementById('hint1').onclick=()=>{sessionHintsUsed=true;hintLevel=1;quiz()};
+ document.getElementById('next').onclick=async()=>{if(answerConfirmed){await advanceAnswer();}};
+ document.getElementById('exit').onclick=modes;
+ document.getElementById('home').onclick=home;
 }
-function quizConfirm(){answerConfirmed=true;const q=activeQuestions[index];const explanation=q.explanation||{};const correct=isCorrect(q,selected);root.querySelector('#feedback').innerHTML=`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p><b>正解の理由：</b>${esc(explanation.correctReason||q.explain||'解答を確認しましょう。')}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||q.point||'')}</p><p><b>間違いの理由：</b>${esc(explanation.wrongReason||'自分の回答と正解を比べ、どの考え方が違ったか確認しましょう。')}</p>${!correct?`<p><b>正解：</b>${esc(q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)))}</p>`:''}</div>`;root.querySelectorAll('[data-choice]').forEach(b=>{b.disabled=true;if(correctIds(q).includes(b.dataset.choice))b.classList.add('correct');if((selected||[]).includes(b.dataset.choice)&&!correctIds(q).includes(b.dataset.choice))b.classList.add('wrong')});root.querySelector('#next').textContent=index===activeQuestions.length-1?'結果を見る　›':'次の問題へ　›';root.querySelector('#next').onclick=advanceAnswer;root.querySelector('#hint1').disabled=true;root.querySelector('#hint2').disabled=true;}
+
+function quizConfirm(){answerConfirmed=true;const q=activeQuestions[index];const explanation=q.explanation||{};const correct=isCorrect(q,selected);root.querySelector('#feedback').innerHTML=`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p><b>正解の理由：</b>${esc(explanation.correctReason||q.explain||'解答を確認しましょう。')}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||q.point||'')}</p><p><b>間違いの理由：</b>${esc(explanation.wrongReason||'自分の回答と正解を比べ、どの考え方が違ったか確認しましょう。')}</p>${!correct?`<p><b>正解：</b>${esc(q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)))}</p>`:''}</div>`;root.querySelectorAll('[data-choice]').forEach(b=>{b.disabled=true;if(correctIds(q).includes(b.dataset.choice))b.classList.add('correct');if((selected||[]).includes(b.dataset.choice)&&!correctIds(q).includes(b.dataset.choice))b.classList.add('wrong')});root.querySelector('#next').textContent=index===activeQuestions.length-1?'結果を見る　›':'次の問題へ　›';root.querySelector('#next').onclick=advanceAnswer;root.querySelector('#hint1').disabled=true;}
 
 // V18 bone ledger: learning rewards and weekly login stamps share one balance.
 function localDateKey(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
