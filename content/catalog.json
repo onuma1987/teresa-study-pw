@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1.0.0",
+  "contentVersion": "1.0.1",
   "subjects": [
     {
       "id": "japanese",
@@ -15,7 +15,756 @@
     {
       "id": "science",
       "name": "理科",
-      "units": []
+      "units": [
+        {
+          "id": "science-01-magnet",
+          "name": "第1回 磁石",
+          "lessonNumber": 1,
+          "category": "unit",
+          "questions": [
+            {
+              "id": "sci01-q01",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "磁石に引きつけられる金属の組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "銅・銀・アルミニウム"
+                },
+                {
+                  "id": "1",
+                  "text": "鉄・ニッケル・コバルト"
+                },
+                {
+                  "id": "2",
+                  "text": "金・銅・鉄"
+                },
+                {
+                  "id": "3",
+                  "text": "銀・アルミニウム・銅"
+                }
+              ],
+              "correctChoiceIds": [
+                "1"
+              ],
+              "explanation": {
+                "correctReason": "鉄・ニッケル・コバルトは磁石に引きつけられる代表的な金属です。",
+                "keyPoint": "磁石につく金属として、鉄・ニッケル・コバルトを覚えましょう。",
+                "wrongReason": "銅・銀・アルミニウム・金などは、この組み合わせには入りません。"
+              },
+              "hints": [
+                "磁石につく金属を3つ思い出そう。",
+                "鉄・ニッケル・コバルトです。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci01-q02",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "次のうち、磁石に引きつけられないものの組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "鉄・ニッケル"
+                },
+                {
+                  "id": "1",
+                  "text": "コバルト・鉄"
+                },
+                {
+                  "id": "2",
+                  "text": "ニッケル・コバルト"
+                },
+                {
+                  "id": "3",
+                  "text": "紙・ガラス・木"
+                }
+              ],
+              "correctChoiceIds": [
+                "3"
+              ],
+              "explanation": {
+                "correctReason": "紙・ガラス・木は磁石に引きつけられません。",
+                "keyPoint": "磁石につくものと、つかないものを区別しましょう。",
+                "wrongReason": "鉄・ニッケル・コバルトは磁石につく金属です。"
+              },
+              "hints": [
+                "磁石につく金属以外のものを考えよう。",
+                "紙・ガラス・木は磁石につきません。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci01-q03",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "磁石のN極とS極について、正しい説明はどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "磁石には必ずN極とS極がある"
+                },
+                {
+                  "id": "1",
+                  "text": "N極だけの磁石もある"
+                },
+                {
+                  "id": "2",
+                  "text": "S極だけの磁石もある"
+                },
+                {
+                  "id": "3",
+                  "text": "磁石の大きさによって極の数が変わる"
+                }
+              ],
+              "correctChoiceIds": [
+                "0"
+              ],
+              "explanation": {
+                "correctReason": "磁石には必ずN極とS極があり、N極だけ、S極だけの磁石はありません。",
+                "keyPoint": "磁石にはN極とS極の両方があります。",
+                "wrongReason": "磁石を小さくしても、片方の極だけにはなりません。"
+              },
+              "hints": [
+                "磁石の両端にある2つの極を思い出そう。",
+                "N極とS極は必ず一組で存在します。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci01-q04",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "磁石を糸でつるして自由に動けるようにすると、N極はどちらを向いて止まりますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "南"
+                },
+                {
+                  "id": "1",
+                  "text": "東"
+                },
+                {
+                  "id": "2",
+                  "text": "北"
+                },
+                {
+                  "id": "3",
+                  "text": "西"
+                }
+              ],
+              "correctChoiceIds": [
+                "2"
+              ],
+              "explanation": {
+                "correctReason": "自由に動ける磁石は、N極が北を向いて止まります。",
+                "keyPoint": "磁石のN極は北、S極は南を向きます。",
+                "wrongReason": "磁石の向きは東西ではなく、南北にそろいます。"
+              },
+              "hints": [
+                "方位磁針の針のN極の向きを考えよう。",
+                "N極は北を向きます。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci01-q05",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "方位を知るために、磁石の性質を利用した道具はどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "温度計"
+                },
+                {
+                  "id": "1",
+                  "text": "方位磁針"
+                },
+                {
+                  "id": "2",
+                  "text": "虫めがね"
+                },
+                {
+                  "id": "3",
+                  "text": "ばねばかり"
+                }
+              ],
+              "correctChoiceIds": [
+                "1"
+              ],
+              "explanation": {
+                "correctReason": "方位磁針は、小さな磁石が自由に回転できるようにした道具です。",
+                "keyPoint": "方位磁針は東・西・南・北を知るために使います。",
+                "wrongReason": "温度計は温度、ばねばかりは力を調べる道具です。"
+              },
+              "hints": [
+                "小さな磁石の針が方角を示す道具です。",
+                "方位磁針です。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci01-q06",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "棒磁石のN極どうしを近づけると、どうなりますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "しりぞけ合う"
+                },
+                {
+                  "id": "1",
+                  "text": "引きつけ合う"
+                },
+                {
+                  "id": "2",
+                  "text": "磁力がなくなる"
+                },
+                {
+                  "id": "3",
+                  "text": "互いにくっついて一つになる"
+                }
+              ],
+              "correctChoiceIds": [
+                "0"
+              ],
+              "explanation": {
+                "correctReason": "磁石は同じ極どうしではしりぞけ合います。",
+                "keyPoint": "同じ極どうしは反発し、ちがう極どうしは引き合います。",
+                "wrongReason": "引きつけ合うのはN極とS極のように、ちがう極どうしです。"
+              },
+              "hints": [
+                "N極とN極は同じ極どうしです。",
+                "同じ極どうしはしりぞけ合います。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci01-q07",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "棒磁石のN極とS極を近づけると、どうなりますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "しりぞけ合う"
+                },
+                {
+                  "id": "1",
+                  "text": "何も起こらない"
+                },
+                {
+                  "id": "2",
+                  "text": "両方の極がなくなる"
+                },
+                {
+                  "id": "3",
+                  "text": "引きつけ合う"
+                }
+              ],
+              "correctChoiceIds": [
+                "3"
+              ],
+              "explanation": {
+                "correctReason": "N極とS極はちがう極どうしなので、引きつけ合います。",
+                "keyPoint": "ちがう極どうしは引き合います。",
+                "wrongReason": "しりぞけ合うのは同じ極どうしです。"
+              },
+              "hints": [
+                "N極とS極は同じ極か、ちがう極か考えよう。",
+                "ちがう極どうしは引きつけ合います。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci01-q08",
+              "type": "choice",
+              "difficulty": "applied",
+              "question": "磁石のまわりにできる磁力線は、どちら向きですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "S極からN極"
+                },
+                {
+                  "id": "1",
+                  "text": "磁石の中心から外側"
+                },
+                {
+                  "id": "2",
+                  "text": "N極からS極"
+                },
+                {
+                  "id": "3",
+                  "text": "向きは決まっていない"
+                }
+              ],
+              "correctChoiceIds": [
+                "2"
+              ],
+              "explanation": {
+                "correctReason": "磁力線は磁石の外側ではN極から出てS極に入ります。",
+                "keyPoint": "磁力線の向きはN極からS極です。",
+                "wrongReason": "S極からN極という向きではありません。"
+              },
+              "hints": [
+                "磁力線が磁石のどちらの極から出るか考えよう。",
+                "磁石の外側ではN極からS極です。"
+              ],
+              "diagramHtml": "<img src=\"assets/science01-field-lines.png\" alt=\"棒磁石のまわりの磁力線\">"
+            },
+            {
+              "id": "sci01-q09",
+              "type": "choice",
+              "difficulty": "applied",
+              "question": "磁石のまわりで、磁力が強い場所はどこですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "磁力線がまばらな場所"
+                },
+                {
+                  "id": "1",
+                  "text": "磁力線が密集している場所"
+                },
+                {
+                  "id": "2",
+                  "text": "磁力線がない場所"
+                },
+                {
+                  "id": "3",
+                  "text": "磁石から最も遠い場所"
+                }
+              ],
+              "correctChoiceIds": [
+                "1"
+              ],
+              "explanation": {
+                "correctReason": "磁力線が密集している場所ほど、磁力が強いことを表します。",
+                "keyPoint": "磁力線の間隔がせまいところほど磁力が強くなります。",
+                "wrongReason": "磁力線がまばらな場所は、磁力が弱いことを表します。"
+              },
+              "hints": [
+                "磁力線の間隔に注目しよう。",
+                "磁力線が密集している場所です。"
+              ],
+              "diagramHtml": "<img src=\"assets/science01-field-lines.png\" alt=\"磁力線の密度\">"
+            },
+            {
+              "id": "sci01-q10",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "磁石の上にアクリル板を置き、砂鉄をまいて軽くたたくと、砂鉄はどのように並びますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "磁力線に沿った模様に並ぶ"
+                },
+                {
+                  "id": "1",
+                  "text": "磁石の真上に一列に並ぶ"
+                },
+                {
+                  "id": "2",
+                  "text": "円形に均等に広がる"
+                },
+                {
+                  "id": "3",
+                  "text": "磁石の影響を受けず、ばらばらのまま"
+                }
+              ],
+              "correctChoiceIds": [
+                "0"
+              ],
+              "explanation": {
+                "correctReason": "砂鉄は磁力線に沿って並び、磁石のまわりの磁力のようすを表します。",
+                "keyPoint": "砂鉄の並び方から磁力線のようすを観察できます。",
+                "wrongReason": "砂鉄は磁石の影響を受けるため、ばらばらのままではありません。"
+              },
+              "hints": [
+                "砂鉄が磁石のまわりで描く模様を思い出そう。",
+                "磁力線に沿った模様になります。"
+              ],
+              "diagramHtml": "<img src=\"assets/science01-field-lines.png\" alt=\"砂鉄と磁力線のようす\">"
+            },
+            {
+              "id": "sci01-q11",
+              "type": "choice",
+              "difficulty": "applied",
+              "question": "鉄くぎを磁石のS極につけて磁石にしたとき、S極にふれていた鉄くぎの部分は何極になりますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "S極"
+                },
+                {
+                  "id": "1",
+                  "text": "N極にもS極にもならない"
+                },
+                {
+                  "id": "2",
+                  "text": "N極"
+                },
+                {
+                  "id": "3",
+                  "text": "場所によって極が入れ替わる"
+                }
+              ],
+              "correctChoiceIds": [
+                "2"
+              ],
+              "explanation": {
+                "correctReason": "鉄くぎを磁石のS極につけると、S極にふれていた部分はN極になります。",
+                "keyPoint": "鉄を磁石につけると、磁石の極と反対の極が接した部分にできます。",
+                "wrongReason": "接していた部分は、磁石と同じS極ではなくN極になります。"
+              },
+              "hints": [
+                "磁石のS極に接した鉄くぎの端は反対の極になります。",
+                "S極に接した部分はN極です。"
+              ],
+              "diagramHtml": "<img src=\"assets/science01-magnetizing.png\" alt=\"鉄くぎを磁石にする実験\">"
+            },
+            {
+              "id": "sci01-q12",
+              "type": "choice",
+              "difficulty": "applied",
+              "question": "磁石のS極をぬい針の先に向かって何度もこすりました。ぬい針の先は何極になりますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "S極"
+                },
+                {
+                  "id": "1",
+                  "text": "磁石にならない"
+                },
+                {
+                  "id": "2",
+                  "text": "N極とS極の両方"
+                },
+                {
+                  "id": "3",
+                  "text": "N極"
+                }
+              ],
+              "correctChoiceIds": [
+                "3"
+              ],
+              "explanation": {
+                "correctReason": "磁石のS極を針の先に向かってこすると、針の先はN極になります。",
+                "keyPoint": "磁石のS極で針の先に向かってこすると、こすり終わり側がN極になります。",
+                "wrongReason": "針の先はS極ではなくN極になります。"
+              },
+              "hints": [
+                "こすり終わりの側にできる極を考えよう。",
+                "S極でこすった先端はN極になります。"
+              ],
+              "diagramHtml": "<img src=\"assets/science01-magnetizing.png\" alt=\"ぬい針を磁石にする実験\">"
+            },
+            {
+              "id": "sci01-q13",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "棒磁石を2つに切ると、切り分けた磁石はどうなりますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "それぞれがN極とS極をもつ磁石になる"
+                },
+                {
+                  "id": "1",
+                  "text": "片方だけが磁石になる"
+                },
+                {
+                  "id": "2",
+                  "text": "N極だけとS極だけに分かれる"
+                },
+                {
+                  "id": "3",
+                  "text": "どちらも磁力を失う"
+                }
+              ],
+              "correctChoiceIds": [
+                "0"
+              ],
+              "explanation": {
+                "correctReason": "磁石を切ると、切った部分に新しいN極とS極ができ、それぞれ磁石になります。",
+                "keyPoint": "磁石をどれだけ小さく切っても、N極とS極の両方をもちます。",
+                "wrongReason": "N極だけ、S極だけに分かれるわけではありません。"
+              },
+              "hints": [
+                "切った断面にも極ができることを考えよう。",
+                "それぞれがN極とS極をもつ磁石になります。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci01-q14",
+              "type": "choice",
+              "difficulty": "applied",
+              "question": "2本の棒磁石のN極とS極をくっつけたとき、くっつけた部分の磁力はどうなりますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "2倍に強くなる"
+                },
+                {
+                  "id": "1",
+                  "text": "くっつけた部分の磁力がなくなり、1本の長い磁石のようになる"
+                },
+                {
+                  "id": "2",
+                  "text": "磁石全体の磁力がなくなる"
+                },
+                {
+                  "id": "3",
+                  "text": "N極とS極が入れ替わる"
+                }
+              ],
+              "correctChoiceIds": [
+                "1"
+              ],
+              "explanation": {
+                "correctReason": "N極とS極をつけると、つけた部分の磁力はなくなり、1本の長い磁石のようになります。",
+                "keyPoint": "ちがう極をつけた接合部分では磁力がなくなります。",
+                "wrongReason": "磁石全体の磁力がなくなるわけではありません。"
+              },
+              "hints": [
+                "N極とS極をつけた接合部分に注目しよう。",
+                "接合部分の磁力がなくなります。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci01-q15",
+              "type": "choice",
+              "difficulty": "advanced",
+              "question": "磁石を強くたたいたり、高温に加熱したりすると、磁力はどうなりますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "必ず強くなる"
+                },
+                {
+                  "id": "1",
+                  "text": "N極とS極が増える"
+                },
+                {
+                  "id": "2",
+                  "text": "弱くなったり、なくなったりする"
+                },
+                {
+                  "id": "3",
+                  "text": "変化しない"
+                }
+              ],
+              "correctChoiceIds": [
+                "2"
+              ],
+              "explanation": {
+                "correctReason": "磁石を強くたたいたり高温に加熱したりすると、内部の小さな磁石の向きが乱れ、磁力が弱くなったり失われたりします。",
+                "keyPoint": "磁石に強い衝撃を与えたり、加熱したりすると磁力が弱まります。",
+                "wrongReason": "磁力が必ず強くなるわけではありません。"
+              },
+              "hints": [
+                "磁石の中の小さな磁石の向きがそろわなくなるとどうなるか考えよう。",
+                "磁力は弱くなったり、なくなったりします。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci01-q16",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "鉄くぎにエナメル線を巻き、電気を流して磁石にしたものを何といいますか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "永久磁石"
+                },
+                {
+                  "id": "1",
+                  "text": "方位磁針"
+                },
+                {
+                  "id": "2",
+                  "text": "ネオジム磁石"
+                },
+                {
+                  "id": "3",
+                  "text": "電磁石"
+                }
+              ],
+              "correctChoiceIds": [
+                "3"
+              ],
+              "explanation": {
+                "correctReason": "鉄くぎにエナメル線を巻き、電流を流してつくる磁石を電磁石といいます。",
+                "keyPoint": "電磁石はコイルに電流を流してつくります。",
+                "wrongReason": "永久磁石は電流を流さなくても磁石としてはたらくものです。"
+              },
+              "hints": [
+                "鉄くぎと巻いたエナメル線、電流を使います。",
+                "電磁石です。"
+              ],
+              "diagramHtml": "<img src=\"assets/science01-electromagnet.png\" alt=\"電磁石のつくり\">"
+            },
+            {
+              "id": "sci01-q17",
+              "type": "choice",
+              "difficulty": "basic",
+              "question": "電磁石が磁石としてはたらくのは、どのようなときですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "エナメル線に電流が流れているとき"
+                },
+                {
+                  "id": "1",
+                  "text": "乾電池を外しているとき"
+                },
+                {
+                  "id": "2",
+                  "text": "鉄くぎを紙で包んだとき"
+                },
+                {
+                  "id": "3",
+                  "text": "エナメル線を巻いただけのとき"
+                }
+              ],
+              "correctChoiceIds": [
+                "0"
+              ],
+              "explanation": {
+                "correctReason": "電磁石は、エナメル線に電流が流れているときに磁石としてはたらきます。",
+                "keyPoint": "電流を流している間だけ、電磁石は磁石のはたらきをします。",
+                "wrongReason": "電流を流さなければ、電磁石の磁力はなくなります。"
+              },
+              "hints": [
+                "電磁石は電気の力を利用しています。",
+                "電流が流れているときです。"
+              ],
+              "diagramHtml": ""
+            },
+            {
+              "id": "sci01-q18",
+              "type": "choice",
+              "difficulty": "applied",
+              "question": "電磁石の磁力を強くする方法として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "エナメル線の巻き数を減らす"
+                },
+                {
+                  "id": "1",
+                  "text": "電流を強くしたり、エナメル線の巻き数を増やしたりする"
+                },
+                {
+                  "id": "2",
+                  "text": "電流を弱くする"
+                },
+                {
+                  "id": "3",
+                  "text": "乾電池を外す"
+                }
+              ],
+              "correctChoiceIds": [
+                "1"
+              ],
+              "explanation": {
+                "correctReason": "電磁石は、電流を強くすることやエナメル線の巻き数を増やすことで磁力を強くできます。",
+                "keyPoint": "電磁石の強さは電流の強さとコイルの巻き数で変わります。",
+                "wrongReason": "巻き数を減らしたり電流を弱くしたりすると、磁力は弱くなります。"
+              },
+              "hints": [
+                "電流の強さとコイルの巻き数に注目しよう。",
+                "電流を強くするか、巻き数を増やします。"
+              ],
+              "diagramHtml": "<img src=\"assets/science01-electromagnet.png\" alt=\"電磁石のコイル\">"
+            },
+            {
+              "id": "sci01-q19",
+              "type": "choice",
+              "difficulty": "applied",
+              "question": "電磁石のN極とS極を入れ替えるには、どうすればよいですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "鉄くぎを短くする"
+                },
+                {
+                  "id": "1",
+                  "text": "エナメル線の色を変える"
+                },
+                {
+                  "id": "2",
+                  "text": "乾電池のつなぎ方を逆にして、電流の向きを変える"
+                },
+                {
+                  "id": "3",
+                  "text": "鉄くぎを紙で包む"
+                }
+              ],
+              "correctChoiceIds": [
+                "2"
+              ],
+              "explanation": {
+                "correctReason": "電流の向きを逆にすると、電磁石のN極とS極が入れ替わります。",
+                "keyPoint": "電磁石の極は電流の向きによって決まります。",
+                "wrongReason": "鉄くぎの長さやエナメル線の色は、極の入れ替えに関係ありません。"
+              },
+              "hints": [
+                "電磁石の極は電流の向きで変わります。",
+                "乾電池の＋極と－極を逆につなぎます。"
+              ],
+              "diagramHtml": "<img src=\"assets/science01-electromagnet.png\" alt=\"電磁石と電流の向き\">"
+            },
+            {
+              "id": "sci01-q20",
+              "type": "choice",
+              "difficulty": "advanced",
+              "question": "永久磁石と電磁石の違いについて、正しい説明はどれですか。",
+              "choices": [
+                {
+                  "id": "0",
+                  "text": "永久磁石は電流が流れている間だけ磁石になる"
+                },
+                {
+                  "id": "1",
+                  "text": "電磁石は電流を流さなくても必ず磁石としてはたらく"
+                },
+                {
+                  "id": "2",
+                  "text": "永久磁石にはN極とS極がない"
+                },
+                {
+                  "id": "3",
+                  "text": "電磁石は電流の強さやコイルの巻き数で磁力の強さを変えられる"
+                }
+              ],
+              "correctChoiceIds": [
+                "3"
+              ],
+              "explanation": {
+                "correctReason": "電磁石は電流の強さやエナメル線の巻き数を変えることで、磁力の強さを変えられます。",
+                "keyPoint": "永久磁石と異なり、電磁石は電流の調整で磁力を変えられます。",
+                "wrongReason": "永久磁石にもN極とS極があり、電磁石は電流を流して使います。"
+              },
+              "hints": [
+                "電磁石ならではの特徴を考えよう。",
+                "電流の強さや巻き数で磁力を変えられます。"
+              ],
+              "diagramHtml": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "social",
