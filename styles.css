@@ -733,3 +733,14 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
 .numeric-key-help{margin:6px 0 0;color:var(--muted);font-size:11px}
 .text-answer.numeric-active{outline:2px solid var(--gold);outline-offset:2px}
 @media(max-width:760px){.numeric-keypad{width:min(100%,360px);margin:8px auto 0}.numeric-key{min-height:40px;font-size:20px}.numeric-key-help{text-align:center}.quiz-actions{margin-top:8px}}
+
+
+/* V1.12: Obakenu Study Social19 V3 common long-screen behavior. */
+.panel.scroll-page,.panel.bone-record-page{height:auto;min-height:100%;max-height:none;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;justify-content:flex-start;-webkit-overflow-scrolling:touch}
+.panel.scroll-page .history-list{overflow:visible;flex:none}
+.panel.scroll-page .actions,.panel.bone-record-page .actions{flex:none;margin-top:18px;padding-bottom:4px}
+.panel.report-panel{height:auto;min-height:100%;max-height:none;overflow-y:auto;overflow-x:hidden;justify-content:flex-start;-webkit-overflow-scrolling:touch}
+.panel.report-panel .actions{flex:none;margin-top:18px}
+#app > .panel.scroll-page,#app > .panel.bone-record-page,#app > .panel.report-panel{box-sizing:border-box;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y}
+#app > .panel.scroll-page > .actions,#app > .panel.bone-record-page > .actions,#app > .panel.report-panel > .actions{position:sticky;bottom:-1px;z-index:5;flex:none;margin-top:18px;padding:12px 0 max(8px,env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(16,36,66,0),rgba(16,36,66,.98) 24%)}
+@media (min-width:761px) and (max-width:1366px) and (orientation:landscape){#app{display:block!important;height:100%!important;min-height:0!important;overflow:hidden!important}#app > .panel.scroll-page,#app > .panel.bone-record-page,#app > .panel.report-panel{display:flex!important;box-sizing:border-box!important;width:min(100%,1100px)!important;height:100%!important;min-height:0!important;max-height:100%!important;margin:0 auto!important;overflow-x:hidden!important;overflow-y:auto!important;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;justify-content:flex-start!important}}
