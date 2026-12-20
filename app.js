@@ -47,7 +47,7 @@ function modes(){document.querySelector('.app-shell')?.classList.remove('on-home
 async function begin(which){mode=which;sessionBonusLabels=[];sessionHintsUsed=false;sample=subjectQuestions();if(!sample.length){alert('この教科には、まだ教材が登録されていません。教材データの移植後に利用できます。');return;}let stats=await getAll('questionStats');let wrongIds=new Set(stats.filter(s=>s.status==='wrong').map(s=>s.id));let qs=[...sample];if(which==='random')qs.sort((a,b)=>{const sa=stats.find(s=>s.id===statKey(a)),sb=stats.find(s=>s.id===statKey(b));return reviewRank(sa)-reviewRank(sb)||Math.random()-.5}).splice(0,10);else if(which==='wrong')qs=qs.filter(q=>wrongIds.has(statKey(q)));else if(which==='check')qs.sort(()=>Math.random()-.5).splice(5);if(!qs.length){alert('復習対象の問題はありません。');return}activeQuestions=qs;index=0;selected=null;answerConfirmed=false;answers=[];answerRecorded=[];hintLevel=0;reviewQueue=[];startedAt=Date.now();elapsed=0;await saveSession();quiz();}
 function normalizeText(v){
  return String(v??'').normalize('NFKC').toLowerCase()
- .replace(/[　\s、。，．・「」『』（）()［］\[\]{}:：;；!！?？]/g,'')
+ .replace(/[　\s、。，．,・「」『』（）()［］\[\]{}:：;；!！?？]/g,'')
  .replace(/[‐‑‒–—―ー]/g,'-')
  .replace(/①|1[).、]/g,'').replace(/②|2[).、]/g,'')
  .trim();
@@ -61,6 +61,11 @@ function correctIds(q){
  return [];
 }
 function isCorrect(q,answer){
+ if(q.type==='multi_text'){
+  const actual=(Array.isArray(answer)?answer:[]).map(normalizeText);
+  const accepted=q.acceptedAnswers||[q.answer||[]];
+  return accepted.some(row=>Array.isArray(row)&&row.length===actual.length&&row.every((v,i)=>normalizeText(v)===actual[i]));
+ }
  if(q.type==='text'){
   const accepted=q.acceptedAnswers||q.correctAnswers||[q.answer??''];
   const actual=normalizeText(answer);
@@ -72,6 +77,7 @@ function isCorrect(q,answer){
 }
 function answerLabel(q,answer){
  if(q.type==='text')return String(answer??'');
+ if(q.type==='multi_text')return (Array.isArray(answer)?answer:[]).join('、');
  const choices=getChoices(q);
  return (Array.isArray(answer)?answer:[answer]).map(id=>choices.find(c=>String(c.id)===String(id))?.text||'').join('、');
 }
@@ -87,12 +93,16 @@ function quiz(){
  const answered=answerConfirmed;
  const correct=answered&&isCorrect(q,selected);
  const isMultiple=q.type==='multiple'||q.type==='true_false_combo';
- let answerUI=isText
-  ? `<input id="textAnswer" class="text-answer" type="text" autocomplete="off" placeholder="答えを入力" value="${esc(selected??'')}" ${answered?'disabled':''}>`
+ const isMultiText=q.type==='multi_text';
+ const exprUI=q.mathExpression?`<div class="math-expression">${esc(q.mathExpression)}</div>`:'';
+ let answerUI=isMultiText
+  ? `<div class="multi-answer-fields">${(q.answerParts||[]).map((part,i)=>`<label>${esc(part.label)}<input class="text-answer multi-text-answer" data-part="${i}" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" placeholder="数字を入力" value="${esc(Array.isArray(selected)?selected[i]??'':'')}" ${answered?'disabled':''}></label>`).join('')}</div>`
+  : isText
+  ? `<label class="single-answer-label">答え${q.answerUnit?`（${esc(q.answerUnit)}）`:''}<input id="textAnswer" class="text-answer" type="text" inputmode="${q.inputMode||'numeric'}" autocomplete="off" placeholder="数字を入力" value="${esc(selected??'')}" ${answered?'disabled':''}></label>`
   : `<div class="${isMultiple?'multiple-choice-wrap':''}">${isMultiple?`<p class="selection-instruction">${esc(q.selectionInstruction||'正しい選択肢をすべて選んでください。')}</p>`:''}<div class="choices">${choices.map(renderChoice.bind(null,q)).join('')}</div></div>`;
- root.innerHTML=`<section class="quiz-layout"><div class="quiz-main"><div class="bilingual-heading question-title"><h1>問題に挑戦</h1><span>QUESTION</span></div><div class="q-meta"><span>${subject}　｜　問題 ${index+1} / ${activeQuestions.length}</span><span>正解 ${answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length} 問</span></div><div class="progress"><span style="width:${((index+(answered?1:0))/activeQuestions.length)*100}%"></span></div><h1 class="question" style="white-space:pre-line;max-height:none;overflow:visible;">${esc(q.question||q.q).replace(/\r\n?/g,"\n")}</h1>${q.diagramHtml?`<div class="question-diagram">${q.diagramHtml}</div>`:''}${answerUI}
- ${!answered&&isText?'<div class="quiz-actions"><span></span><button class="primary" id="submitText">回答を確定</button></div>':''}
- <div id="feedback">${answered?`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p><b>正解の理由：</b>${esc(explanation.correctReason||'解答を確認しましょう。')}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||'')}</p><p><b>間違いの理由：</b>${esc(explanation.wrongReason||'自分の回答と正解を比べ、どの考え方が違ったか確認しましょう。')}</p>${!correct?`<p><b>正解：</b>${esc(q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)))}</p>`:''}</div>`:''}</div>
+ root.innerHTML=`<section class="quiz-layout"><div class="quiz-main"><div class="bilingual-heading question-title"><h1>問題に挑戦</h1><span>QUESTION</span></div><div class="q-meta"><span>${subject}　｜　問題 ${index+1} / ${activeQuestions.length}</span><span>正解 ${answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length} 問</span></div><div class="progress"><span style="width:${((index+(answered?1:0))/activeQuestions.length)*100}%"></span></div><h1 class="question" style="white-space:pre-line;max-height:none;overflow:visible;">${esc(q.question||q.q).replace(/\r\n?/g,"\n")}</h1>${exprUI}${q.diagramHtml?`<div class="question-diagram">${q.diagramHtml}</div>`:''}${answerUI}
+ ${!answered&&(isText||isMultiText)?'<div class="quiz-actions"><span></span><button class="primary" id="submitText">回答を確定</button></div>':''}
+ <div id="feedback">${answered?`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p><b>正解の理由：</b>${esc(explanation.correctReason||'解答を確認しましょう。')}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||'')}</p><p><b>間違いの理由：</b>${esc(explanation.wrongReason||'自分の回答と正解を比べ、どの考え方が違ったか確認しましょう。')}</p>${!correct?`<p><b>正解：</b>${esc((q.type==='text'||q.type==='multi_text')?(Array.isArray(q.answer)?q.answer.join('、'):(q.answer||'')):answerLabel(q,correctIds(q)))}</p>`:''}</div>`:''}</div>
  </div>
  <aside class="hint-panel"><div><span class="eyebrow">HINT</span><h2>考えるヒント</h2><p>${hintLevel?(q.hints||[])[0]||'この問題のヒントはありません。':'ヒントを使って考える方向をつかもう。'}</p></div><button class="secondary" id="hint1" ${hintLevel>=1||answered?'disabled':''}>ヒントを見る</button><div class="question-icon-nav"><button class="secondary icon-nav" id="prev" ${index===0?'disabled':''}><span aria-hidden="true">←</span><small>前の問題</small></button><button class="primary icon-nav" id="next"><span aria-hidden="true">→</span><small>${index===activeQuestions.length-1?'結果を見る':'次の問題'}</small></button></div><div class="quiz-bottom-nav"><button class="secondary mode-return" id="exit">☷ モード選択に戻る</button><button class="secondary home-return" id="home">ホームへ戻る</button></div></aside></section>`;
  if(!answered&&!isText){
@@ -109,15 +119,20 @@ function quiz(){
    old.onclick=()=>{if(!Array.isArray(selected)||!selected.length)return;answerConfirmed=true;quizConfirm();}
   }
  }
- if(!answered&&isText)document.getElementById('submitText').onclick=()=>{const v=document.getElementById('textAnswer').value.trim();if(!v)return;selected=v;answerConfirmed=true;quiz()};
+ if(!answered&&(isText||isMultiText))document.getElementById('submitText').onclick=()=>{if(isMultiText){const vals=[...document.querySelectorAll('.multi-text-answer')].map(el=>el.value.trim());if(vals.some(v=>!v))return;selected=vals;}else{const v=document.getElementById('textAnswer').value.trim();if(!v)return;selected=v;}answerConfirmed=true;quiz()};
  document.getElementById('hint1').onclick=()=>{sessionHintsUsed=true;hintLevel=1;quiz()};
  document.getElementById('prev').onclick=()=>{if(index>0){index--;selected=answers[index]??null;answerConfirmed=Boolean(answerRecorded[index]);hintLevel=0;quiz();}};
- document.getElementById('next').onclick=async()=>{if(isMultiple&&!answerConfirmed&&Array.isArray(selected)&&selected.length){answerConfirmed=true;quizConfirm();return;}await advanceAnswer();};
+ document.getElementById('next').onclick=async()=>{
+  if(!answerConfirmed&&isText){const v=document.getElementById('textAnswer')?.value.trim();if(v){selected=v;answerConfirmed=true;quiz();return;}}
+  if(!answerConfirmed&&isMultiText){const vals=[...document.querySelectorAll('.multi-text-answer')].map(el=>el.value.trim());if(vals.every(Boolean)){selected=vals;answerConfirmed=true;quiz();return;}}
+  if(isMultiple&&!answerConfirmed&&Array.isArray(selected)&&selected.length){answerConfirmed=true;quizConfirm();return;}
+  await advanceAnswer();
+ };
  document.getElementById('exit').onclick=modes;
  document.getElementById('home').onclick=home;
 }
 
-function quizConfirm(){answerConfirmed=true;const q=activeQuestions[index];const explanation=q.explanation||{};const correct=isCorrect(q,selected);root.querySelector('#feedback').innerHTML=`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p><b>正解の理由：</b>${esc(explanation.correctReason||q.explain||'解答を確認しましょう。')}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||q.point||'')}</p><p><b>間違いの理由：</b>${esc(explanation.wrongReason||'自分の回答と正解を比べ、どの考え方が違ったか確認しましょう。')}</p>${!correct?`<p><b>正解：</b>${esc(q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)))}</p>`:''}</div>`;root.querySelectorAll('[data-choice]').forEach(b=>{b.disabled=true;if(correctIds(q).includes(b.dataset.choice))b.classList.add('correct');if((selected||[]).includes(b.dataset.choice)&&!correctIds(q).includes(b.dataset.choice))b.classList.add('wrong')});root.querySelector('#next').textContent=index===activeQuestions.length-1?'結果を見る　›':'次の問題へ　›';root.querySelector('#next').onclick=advanceAnswer;root.querySelector('#hint1').disabled=true;}
+function quizConfirm(){answerConfirmed=true;const q=activeQuestions[index];const explanation=q.explanation||{};const correct=isCorrect(q,selected);root.querySelector('#feedback').innerHTML=`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p><b>正解の理由：</b>${esc(explanation.correctReason||q.explain||'解答を確認しましょう。')}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||q.point||'')}</p><p><b>間違いの理由：</b>${esc(explanation.wrongReason||'自分の回答と正解を比べ、どの考え方が違ったか確認しましょう。')}</p>${!correct?`<p><b>正解：</b>${esc((q.type==='text'||q.type==='multi_text')?(Array.isArray(q.answer)?q.answer.join('、'):(q.answer||'')):answerLabel(q,correctIds(q)))}</p>`:''}</div>`;root.querySelectorAll('[data-choice]').forEach(b=>{b.disabled=true;if(correctIds(q).includes(b.dataset.choice))b.classList.add('correct');if((selected||[]).includes(b.dataset.choice)&&!correctIds(q).includes(b.dataset.choice))b.classList.add('wrong')});root.querySelector('#next').textContent=index===activeQuestions.length-1?'結果を見る　›':'次の問題へ　›';root.querySelector('#next').onclick=advanceAnswer;root.querySelector('#hint1').disabled=true;}
 
 // V18 bone ledger: learning rewards and weekly login stamps share one balance.
 function localDateKey(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
@@ -161,7 +176,7 @@ async function awardMilestoneBone(type,id,label,amount){
  ledger.balance=(ledger.balance||0)+amount;ledger.entries.push({type,amount,rewardKey,label,date:new Date().toISOString(),dateKey:localDateKey(),reason:label});await put('settings',ledger);return true;
 }
 function gaussComment(score){
- if(score===100)return '全問正解！すばらしい集中力だね。ガウスもとても誇らしいよ！';
+ if(score===100)return '全問正解！すばらしい集中力だね。テレサもとても誇らしいよ！';
  if(score>=80)return 'とてもいい調子！間違えた問題を確認すれば、さらに力がつくよ。';
  if(score>=50)return '着実に前進しているよ。間違えた問題を復習して、もう一度挑戦しよう！';
  return '大丈夫。失敗は学びのチャンス。少しずつ一緒に身につけていこう！';
@@ -219,7 +234,7 @@ async function finish(){
  const perfectWrongMode=mode==='wrong'&&answers.length===activeQuestions.length&&answers.every((a,i)=>isCorrect(activeQuestions[i],a))&&!sessionHintsUsed;
  if(perfectWrongMode){const multiplier=totalRoundMultiplier(activeQuestions[0]||{}),amount=2*multiplier;const rewardId=String(startedAt);await awardMilestoneBone('wrong-review-perfect',rewardId,`間違えた問題だけ：ヒントなし全問正解${multiplier===2?'（総合回2倍）':''}`,amount);sessionBonusLabels.push(`復習全問正解ボーナス +${amount}本`);}
  const correct=answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length,score=Math.round(correct/activeQuestions.length*100),duration=Math.max(1,Math.round((Date.now()-startedAt)/1000));
- const details=activeQuestions.map((q,i)=>({id:q.id,question:q.question||q.q,selected:answerLabel(q,answers[i]),correct:q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)),isCorrect:isCorrect(q,answers[i])}));
+ const details=activeQuestions.map((q,i)=>({id:q.id,question:q.question||q.q,selected:answerLabel(q,answers[i]),correct:(q.type==='text'||q.type==='multi_text')?(Array.isArray(q.answer)?q.answer.join('、'):(q.answer||'')):answerLabel(q,correctIds(q)),isCorrect:isCorrect(q,answers[i])}));
  const now=new Date();const record={subject,unitId:activeQuestions[0]?.unitId||'default',unitName:activeQuestions[0]?.unitName||'教材未設定',mode,correct,total:activeQuestions.length,score,duration,hintUsedCount:sessionHintsUsed?1:0,details,date:now.toISOString(),dateKey:[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-')};
  await add('history',record);const stats=await getAll('questionStats'),mastered=stats.filter(s=>s.mastered).length,wrong=stats.filter(s=>s.status==='wrong').length;
  root.innerHTML=`<section class="panel result-panel"><span class="eyebrow">STUDY RESULT</span><div class="bilingual-heading"><h1>学習結果</h1><span>STUDY RESULT</span></div><p class="muted">${subject}　${modeLabel(mode)}</p><div class="score-main"><strong>${score}</strong><span>点</span></div><div class="result-grid"><div class="stat"><strong>${correct}</strong>正解</div><div class="stat"><strong>${activeQuestions.length-correct}</strong>不正解</div><div class="stat"><strong>${activeQuestions.length}</strong>出題数</div></div><div class="result-grid"><div class="stat"><strong>${mastered}</strong>習得済み</div><div class="stat"><strong>${wrong}</strong>復習必要</div><div class="stat"><strong>${Math.floor(duration/60)}:${String(duration%60).padStart(2,'0')}</strong>学習時間</div></div><div class="gauss-advice"><div class="gauss-avatar" aria-hidden="true">🐾</div><div><b>テレサからのアドバイス</b><p>${gaussComment(score)}</p></div></div>${sessionBonusLabels.length?`<div class="milestone-notice">🎉 ${sessionBonusLabels.map(esc).join("／")}</div>`:""}<p class="saved">✓ 学習記録を保存しました</p><div class="actions"><button class="secondary" id="tohome">ホームへ戻る</button><button class="secondary" id="wrongAgain">間違えた問題を復習</button><button class="primary" id="again">もう一度挑戦</button></div></section>`;

@@ -714,3 +714,11 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
  .quiz-bottom-nav{padding-top:8px;gap:7px}
  .quiz-bottom-nav button{min-height:42px}
 }
+
+/* Math answer input */
+.math-expression{font-size:clamp(26px,3vw,42px);font-weight:800;letter-spacing:.04em;text-align:center;padding:14px 18px;margin:10px 0 18px;border:1px solid var(--line);border-radius:14px;background:#0b1c33;color:var(--cream)}
+.single-answer-label{display:block;font-size:14px;color:var(--gold);font-weight:700;margin-top:12px}
+.single-answer-label .text-answer{display:block;max-width:420px;text-align:center;font-size:clamp(24px,3vw,34px);font-variant-numeric:tabular-nums}
+.multi-answer-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
+.multi-answer-fields label{display:block;color:var(--gold);font-weight:700;font-size:14px}
+.multi-answer-fields .text-answer{text-align:center;font-size:26px}
