@@ -722,3 +722,14 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
 .multi-answer-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
 .multi-answer-fields label{display:block;color:var(--gold);font-weight:700;font-size:14px}
 .multi-answer-fields .text-answer{text-align:center;font-size:26px}
+
+
+/* Teresa V1.10: on-screen numeric keypad for math answers */
+.numeric-keypad{width:min(100%,420px);margin:12px 0 0}
+.numeric-keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.numeric-key{min-height:46px;border:1px solid var(--line);border-radius:10px;background:#193553;color:var(--cream);font-size:22px;font-weight:700;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.numeric-key:active{background:var(--gold);color:#172238}
+.numeric-key-function{background:#263b55;color:var(--gold)}
+.numeric-key-help{margin:6px 0 0;color:var(--muted);font-size:11px}
+.text-answer.numeric-active{outline:2px solid var(--gold);outline-offset:2px}
+@media(max-width:760px){.numeric-keypad{width:min(100%,360px);margin:8px auto 0}.numeric-key{min-height:40px;font-size:20px}.numeric-key-help{text-align:center}.quiz-actions{margin-top:8px}}

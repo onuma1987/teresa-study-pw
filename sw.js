@@ -1,5 +1,5 @@
-const CACHE='teresa-study-pwa-v7';
-const FILES=['./','./index.html','./styles.css?v=1.7','./app.js?v=1.7','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png','./icons/icon-180.png','./assets/teresa-home-background.webp','./assets/turtle-shell.svg','./assets/science01-field-lines.png','./assets/science01-magnetizing.png','./assets/science01-electromagnet.png','./content/catalog.json'];
+const CACHE='teresa-study-pwa-v9';
+const FILES=['./','./index.html','./styles.css?v=1.10','./app.js?v=1.10','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png','./icons/icon-180.png','./assets/teresa-home-background.webp','./assets/turtle-shell.svg','./assets/science01-field-lines.png','./assets/science01-magnetizing.png','./assets/science01-electromagnet.png','./content/catalog.json'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('teresa-study-pwa-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(caches.match(e.request).then(hit=>hit||fetch(e.request).then(res=>{if(res.ok){const copy=res.clone();caches.open(CACHE).then(c=>c.put(e.request,copy));}return res;}).catch(()=>caches.match('./index.html'))));});

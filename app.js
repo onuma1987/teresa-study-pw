@@ -96,12 +96,12 @@ function quiz(){
  const isMultiText=q.type==='multi_text';
  const exprUI=q.mathExpression?`<div class="math-expression">${esc(q.mathExpression)}</div>`:'';
  let answerUI=isMultiText
-  ? `<div class="multi-answer-fields">${(q.answerParts||[]).map((part,i)=>`<label>${esc(part.label)}<input class="text-answer multi-text-answer" data-part="${i}" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" placeholder="数字を入力" value="${esc(Array.isArray(selected)?selected[i]??'':'')}" ${answered?'disabled':''}></label>`).join('')}</div>`
+  ? `<div class="multi-answer-fields">${(q.answerParts||[]).map((part,i)=>`<label>${esc(part.label)}<input class="text-answer multi-text-answer" data-part="${i}" type="text" inputmode="none" readonly aria-label="数字入力欄。下の数字キーを使ってください" pattern="[0-9]*" autocomplete="off" placeholder="数字を入力" value="${esc(Array.isArray(selected)?selected[i]??'':'')}" ${answered?'disabled':''}></label>`).join('')}</div>`
   : isText
-  ? `<label class="single-answer-label">答え${q.answerUnit?`（${esc(q.answerUnit)}）`:''}<input id="textAnswer" class="text-answer" type="text" inputmode="${q.inputMode||'numeric'}" autocomplete="off" placeholder="数字を入力" value="${esc(selected??'')}" ${answered?'disabled':''}></label>`
+  ? `<label class="single-answer-label">答え${q.answerUnit?`（${esc(q.answerUnit)}）`:''}<input id="textAnswer" class="text-answer" type="text" inputmode="none" readonly aria-label="数字入力欄。下の数字キーを使ってください" autocomplete="off" placeholder="数字を入力" value="${esc(selected??'')}" ${answered?'disabled':''}></label>`
   : `<div class="${isMultiple?'multiple-choice-wrap':''}">${isMultiple?`<p class="selection-instruction">${esc(q.selectionInstruction||'正しい選択肢をすべて選んでください。')}</p>`:''}<div class="choices">${choices.map(renderChoice.bind(null,q)).join('')}</div></div>`;
  root.innerHTML=`<section class="quiz-layout"><div class="quiz-main"><div class="bilingual-heading question-title"><h1>問題に挑戦</h1><span>QUESTION</span></div><div class="q-meta"><span>${subject}　｜　問題 ${index+1} / ${activeQuestions.length}</span><span>正解 ${answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length} 問</span></div><div class="progress"><span style="width:${((index+(answered?1:0))/activeQuestions.length)*100}%"></span></div><h1 class="question" style="white-space:pre-line;max-height:none;overflow:visible;">${esc(q.question||q.q).replace(/\r\n?/g,"\n")}</h1>${exprUI}${q.diagramHtml?`<div class="question-diagram">${q.diagramHtml}</div>`:''}${answerUI}
- ${!answered&&(isText||isMultiText)?'<div class="quiz-actions"><span></span><button class="primary" id="submitText">回答を確定</button></div>':''}
+ ${!answered&&(isText||isMultiText)?`<div class="numeric-keypad" role="group" aria-label="数字キー"><div class="numeric-keys">${["1","2","3","4","5","6","7","8","9","clear","0",...(q.allowDecimal?["decimal"]:[]),"back"].map(k=>`<button type="button" class="numeric-key ${k==='clear'||k==='back'?'numeric-key-function':''}" data-key="${k}">${k==='clear'?'C':k==='back'?'⌫':k==='decimal'?'.':k}</button>`).join('')}</div><p class="numeric-key-help">画面内の数字キーで入力してください</p></div><div class="quiz-actions"><span></span><button class="primary" id="submitText">回答を確定</button></div>`:''}
  <div id="feedback">${answered?`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p><b>正解の理由：</b>${esc(explanation.correctReason||'解答を確認しましょう。')}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||'')}</p><p><b>間違いの理由：</b>${esc(explanation.wrongReason||'自分の回答と正解を比べ、どの考え方が違ったか確認しましょう。')}</p>${!correct?`<p><b>正解：</b>${esc((q.type==='text'||q.type==='multi_text')?(Array.isArray(q.answer)?q.answer.join('、'):(q.answer||'')):answerLabel(q,correctIds(q)))}</p>`:''}</div>`:''}</div>
  </div>
  <aside class="hint-panel"><div><span class="eyebrow">HINT</span><h2>考えるヒント</h2><p>${hintLevel?(q.hints||[])[0]||'この問題のヒントはありません。':'ヒントを使って考える方向をつかもう。'}</p></div><button class="secondary" id="hint1" ${hintLevel>=1||answered?'disabled':''}>ヒントを見る</button><div class="question-icon-nav"><button class="secondary icon-nav" id="prev" ${index===0?'disabled':''}><span aria-hidden="true">←</span><small>前の問題</small></button><button class="primary icon-nav" id="next"><span aria-hidden="true">→</span><small>${index===activeQuestions.length-1?'結果を見る':'次の問題'}</small></button></div><div class="quiz-bottom-nav"><button class="secondary mode-return" id="exit">☷ モード選択に戻る</button><button class="secondary home-return" id="home">ホームへ戻る</button></div></aside></section>`;
@@ -118,6 +118,18 @@ function quiz(){
    const old=document.getElementById('next');old.disabled=false;old.textContent='選択を確定　›';
    old.onclick=()=>{if(!Array.isArray(selected)||!selected.length)return;answerConfirmed=true;quizConfirm();}
   }
+ }
+ if(!answered&&(isText||isMultiText)){
+  let activeNumericInput=isMultiText?document.querySelector('.multi-text-answer'):document.getElementById('textAnswer');
+  const numericInputs=[...document.querySelectorAll('.multi-text-answer, #textAnswer')];
+  numericInputs.forEach(el=>el.addEventListener('click',()=>{activeNumericInput=el;numericInputs.forEach(x=>x.classList.toggle('numeric-active',x===el));}));
+  activeNumericInput?.classList.add('numeric-active');
+  root.querySelectorAll('[data-key]').forEach(btn=>btn.addEventListener('click',()=>{
+   if(!activeNumericInput||activeNumericInput.disabled)return;
+   const key=btn.dataset.key;let value=activeNumericInput.value;
+   if(key==='clear')value='';else if(key==='back')value=value.slice(0,-1);else if(key==='decimal'){if(!value.includes('.')&&value.length<12)value=value?value+'.':'0.';}else if(value.length<12)value+=key;
+   activeNumericInput.value=value;
+  }));
  }
  if(!answered&&(isText||isMultiText))document.getElementById('submitText').onclick=()=>{if(isMultiText){const vals=[...document.querySelectorAll('.multi-text-answer')].map(el=>el.value.trim());if(vals.some(v=>!v))return;selected=vals;}else{const v=document.getElementById('textAnswer').value.trim();if(!v)return;selected=v;}answerConfirmed=true;quiz()};
  document.getElementById('hint1').onclick=()=>{sessionHintsUsed=true;hintLevel=1;quiz()};
