@@ -744,3 +744,31 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
 #app > .panel.scroll-page,#app > .panel.bone-record-page,#app > .panel.report-panel{box-sizing:border-box;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y}
 #app > .panel.scroll-page > .actions,#app > .panel.bone-record-page > .actions,#app > .panel.report-panel > .actions{position:sticky;bottom:-1px;z-index:5;flex:none;margin-top:18px;padding:12px 0 max(8px,env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(16,36,66,0),rgba(16,36,66,.98) 24%)}
 @media (min-width:761px) and (max-width:1366px) and (orientation:landscape){#app{display:block!important;height:100%!important;min-height:0!important;overflow:hidden!important}#app > .panel.scroll-page,#app > .panel.bone-record-page,#app > .panel.report-panel{display:flex!important;box-sizing:border-box!important;width:min(100%,1100px)!important;height:100%!important;min-height:0!important;max-height:100%!important;margin:0 auto!important;overflow-x:hidden!important;overflow-y:auto!important;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;justify-content:flex-start!important}}
+
+/* Standardization Model V1: common navigation, scroll behavior and touch handling.
+   Teresa-specific home artwork, question content and quiz layout remain unchanged. */
+html{touch-action:manipulation;-webkit-text-size-adjust:100%}
+button,[role="button"],a,.file-label{touch-action:manipulation}
+main#app{overflow:visible;min-height:0}
+#app>.panel{
+  height:auto;
+  min-height:min(100%,420px);
+  max-height:none;
+  overflow-x:hidden;
+  overflow-y:auto;
+  overscroll-behavior-y:contain;
+  -webkit-overflow-scrolling:touch;
+  justify-content:flex-start;
+}
+#app>.panel>.actions{margin-top:18px;flex-shrink:0}
+#app>.panel .history-list,
+#app>.panel .progress-list{overflow:visible;max-height:none}
+.quiz-layout{min-height:100%;height:auto;max-height:none;align-items:start}
+.quiz-main,.hint-panel{min-height:0}
+@media(max-width:760px){
+  .home-return{display:inline-flex!important;margin-top:0}
+  #app>.panel{width:100%;min-height:100%;padding:18px 14px;border-radius:16px}
+  .quiz-layout{height:auto;min-height:100%;max-height:none;grid-template-rows:auto auto}
+  .quiz-main{min-height:360px}
+  .hint-panel{min-height:0}
+}

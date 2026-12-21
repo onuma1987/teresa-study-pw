@@ -1,8 +1,8 @@
-const CACHE='teresa-study-pwa-v10';
+const CACHE='teresa-study-pwa-v11';
 const PREFIX='teresa-study-pwa-';
 const FILES=[
-  "./app.js?v=1.12",
-  "./styles.css?v=1.12",
+  "./app.js?v=1.13",
+  "./styles.css?v=1.13",
   "./",
   "./app.js",
   "./assets/bone-original.png",
