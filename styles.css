@@ -772,3 +772,7 @@ main#app{overflow:visible;min-height:0}
   .quiz-main{min-height:360px}
   .hint-panel{min-height:0}
 }
+
+
+/* V1.15: subtle build label at the bottom-right of the home screen. */
+.app-shell.on-home .home-version{position:fixed;right:max(10px,env(safe-area-inset-right));bottom:max(6px,env(safe-area-inset-bottom));z-index:20;color:rgba(255,255,255,.62);font-size:10px;line-height:1;letter-spacing:.04em;text-shadow:0 1px 3px rgba(0,0,0,.8);pointer-events:none}
