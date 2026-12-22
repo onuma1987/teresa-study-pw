@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1.0.5-kokugo-1-5-shuffled",
+  "contentVersion": "1.0.6-kokugo-1-20",
   "subjects": [
     {
       "id": "japanese",
@@ -1419,6 +1419,4203 @@
             51
           ],
           "sourceNote": "オバケーヌStudy国語 第1回〜第5回の教材構成を参考にテレサスタディ用へ登録。問題PDF・解答PDFの該当ページを確認。"
+        },
+        {
+          "id": "japanese-06",
+          "name": "第6回 漢字の読みと使い方①",
+          "lessonNumber": 6,
+          "sourceStatus": "textbook-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf",
+          "sourcePages": [],
+          "sourceNote": "教材掲載の漢字・熟語をもとに読み問題を構成。総合回は直前範囲の復習。",
+          "questions": [
+            {
+              "id": "japanese06-q01",
+              "type": "choice",
+              "question": "「挙手」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "きょしゅ"
+                },
+                {
+                  "id": "C",
+                  "text": "じゅんばん"
+                },
+                {
+                  "id": "A",
+                  "text": "じよう"
+                },
+                {
+                  "id": "D",
+                  "text": "きゅうしょく"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "きょしゅ",
+              "hints": [
+                "漢字「挙」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「挙手」は「きょしゅ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese06-q02",
+              "type": "choice",
+              "question": "「ごうきゅう」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "号泣"
+                },
+                {
+                  "id": "B",
+                  "text": "印刷"
+                },
+                {
+                  "id": "A",
+                  "text": "治療"
+                },
+                {
+                  "id": "D",
+                  "text": "面積"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "号泣",
+              "hints": [
+                "漢字「ご」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「号泣」は「ごうきゅう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese06-q03",
+              "type": "choice",
+              "question": "「漁業」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "ぎょぎょう"
+                },
+                {
+                  "id": "C",
+                  "text": "やく"
+                },
+                {
+                  "id": "D",
+                  "text": "さんぽ"
+                },
+                {
+                  "id": "A",
+                  "text": "じょうかまち"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ぎょぎょう",
+              "hints": [
+                "漢字「漁」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「漁業」は「ぎょぎょう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese06-q04",
+              "type": "choice",
+              "question": "「きゅうしょく」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "給食"
+                },
+                {
+                  "id": "A",
+                  "text": "残念"
+                },
+                {
+                  "id": "B",
+                  "text": "信号"
+                },
+                {
+                  "id": "C",
+                  "text": "縄跳び"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "給食",
+              "hints": [
+                "漢字「き」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「給食」は「きゅうしょく」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese06-q05",
+              "type": "choice",
+              "question": "「共同」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "きょうどう"
+                },
+                {
+                  "id": "C",
+                  "text": "めんせき"
+                },
+                {
+                  "id": "B",
+                  "text": "せいし"
+                },
+                {
+                  "id": "A",
+                  "text": "しかい"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "きょうどう",
+              "hints": [
+                "漢字「共」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「共同」は「きょうどう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese06-q06",
+              "type": "choice",
+              "question": "「きょうりょく」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "協力"
+                },
+                {
+                  "id": "A",
+                  "text": "印刷"
+                },
+                {
+                  "id": "C",
+                  "text": "城"
+                },
+                {
+                  "id": "B",
+                  "text": "説明"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "協力",
+              "hints": [
+                "漢字「き」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「協力」は「きょうりょく」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "japanese-07",
+          "name": "第7回 漢字の読みと使い方②",
+          "lessonNumber": 7,
+          "sourceStatus": "textbook-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf",
+          "sourcePages": [],
+          "sourceNote": "教材掲載の漢字・熟語をもとに読み問題を構成。総合回は直前範囲の復習。",
+          "questions": [
+            {
+              "id": "japanese07-q01",
+              "type": "choice",
+              "question": "「郡部」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "ぐんぶ"
+                },
+                {
+                  "id": "C",
+                  "text": "さんぽ"
+                },
+                {
+                  "id": "A",
+                  "text": "なわとび"
+                },
+                {
+                  "id": "B",
+                  "text": "きせつ"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ぐんぶ",
+              "hints": [
+                "漢字「郡」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「郡部」は「ぐんぶ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese07-q02",
+              "type": "choice",
+              "question": "「くんれん」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "訓練"
+                },
+                {
+                  "id": "C",
+                  "text": "欠席"
+                },
+                {
+                  "id": "A",
+                  "text": "説明"
+                },
+                {
+                  "id": "B",
+                  "text": "給食"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "訓練",
+              "hints": [
+                "漢字「く」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「訓練」は「くんれん」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese07-q03",
+              "type": "choice",
+              "question": "「軍隊」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ぐんたい"
+                },
+                {
+                  "id": "B",
+                  "text": "えがお"
+                },
+                {
+                  "id": "C",
+                  "text": "ちょっけい"
+                },
+                {
+                  "id": "D",
+                  "text": "こうほ"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ぐんたい",
+              "hints": [
+                "漢字「軍」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「軍隊」は「ぐんたい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese07-q04",
+              "type": "choice",
+              "question": "「げいじゅつ」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "芸術"
+                },
+                {
+                  "id": "D",
+                  "text": "郡部"
+                },
+                {
+                  "id": "A",
+                  "text": "小説"
+                },
+                {
+                  "id": "C",
+                  "text": "試験"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "芸術",
+              "hints": [
+                "漢字「げ」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「芸術」は「げいじゅつ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese07-q05",
+              "type": "choice",
+              "question": "「直径」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "ちょっけい"
+                },
+                {
+                  "id": "C",
+                  "text": "てらす"
+                },
+                {
+                  "id": "D",
+                  "text": "あさい"
+                },
+                {
+                  "id": "A",
+                  "text": "ざんねん"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ちょっけい",
+              "hints": [
+                "漢字「直」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「直径」は「ちょっけい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese07-q06",
+              "type": "choice",
+              "question": "「けっせき」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "欠席"
+                },
+                {
+                  "id": "A",
+                  "text": "戦争"
+                },
+                {
+                  "id": "C",
+                  "text": "芸術"
+                },
+                {
+                  "id": "B",
+                  "text": "縄文"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "欠席",
+              "hints": [
+                "漢字「け」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「欠席」は「けっせき」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "japanese-08",
+          "name": "第8回 漢字の読みと使い方③",
+          "lessonNumber": 8,
+          "sourceStatus": "textbook-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf",
+          "sourcePages": [],
+          "sourceNote": "教材掲載の漢字・熟語をもとに読み問題を構成。総合回は直前範囲の復習。",
+          "questions": [
+            {
+              "id": "japanese08-q01",
+              "type": "choice",
+              "question": "「固定」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "こてい"
+                },
+                {
+                  "id": "D",
+                  "text": "さんぎょう"
+                },
+                {
+                  "id": "A",
+                  "text": "せいし"
+                },
+                {
+                  "id": "C",
+                  "text": "せんたく"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "こてい",
+              "hints": [
+                "漢字「固」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「固定」は「こてい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese08-q02",
+              "type": "choice",
+              "question": "「けんこう」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "健康"
+                },
+                {
+                  "id": "B",
+                  "text": "選手"
+                },
+                {
+                  "id": "C",
+                  "text": "完成"
+                },
+                {
+                  "id": "D",
+                  "text": "井戸"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "健康",
+              "hints": [
+                "漢字「け」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「健康」は「けんこう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese08-q03",
+              "type": "choice",
+              "question": "「成功」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "せいこう"
+                },
+                {
+                  "id": "C",
+                  "text": "しゅっせき"
+                },
+                {
+                  "id": "D",
+                  "text": "しょうりゃく"
+                },
+                {
+                  "id": "A",
+                  "text": "ちりょう"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "せいこう",
+              "hints": [
+                "漢字「成」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「成功」は「せいこう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese08-q04",
+              "type": "choice",
+              "question": "「こうほ」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "候補"
+                },
+                {
+                  "id": "C",
+                  "text": "浅瀬"
+                },
+                {
+                  "id": "B",
+                  "text": "鏡台"
+                },
+                {
+                  "id": "D",
+                  "text": "軍隊"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "候補",
+              "hints": [
+                "漢字「こ」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「候補」は「こうほ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese08-q05",
+              "type": "choice",
+              "question": "「好意」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "こうい"
+                },
+                {
+                  "id": "C",
+                  "text": "じょうもん"
+                },
+                {
+                  "id": "A",
+                  "text": "こてい"
+                },
+                {
+                  "id": "D",
+                  "text": "かわさき"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "こうい",
+              "hints": [
+                "漢字「好」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「好意」は「こうい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese08-q06",
+              "type": "choice",
+              "question": "「けんこう」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "健康"
+                },
+                {
+                  "id": "C",
+                  "text": "松林"
+                },
+                {
+                  "id": "B",
+                  "text": "小説"
+                },
+                {
+                  "id": "A",
+                  "text": "生産"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "健康",
+              "hints": [
+                "漢字「け」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「健康」は「けんこう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "japanese-09",
+          "name": "第9回 漢字の読みと使い方④",
+          "lessonNumber": 9,
+          "sourceStatus": "textbook-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf",
+          "sourcePages": [],
+          "sourceNote": "教材掲載の漢字・熟語をもとに読み問題を構成。総合回は直前範囲の復習。",
+          "questions": [
+            {
+              "id": "japanese09-q01",
+              "type": "choice",
+              "question": "「埼玉」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "さいたま"
+                },
+                {
+                  "id": "D",
+                  "text": "きょうだい"
+                },
+                {
+                  "id": "A",
+                  "text": "がっしょう"
+                },
+                {
+                  "id": "C",
+                  "text": "こうすい"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "さいたま",
+              "hints": [
+                "漢字「埼」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「埼玉」は「さいたま」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese09-q02",
+              "type": "choice",
+              "question": "「やさい」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "野菜"
+                },
+                {
+                  "id": "B",
+                  "text": "埼玉"
+                },
+                {
+                  "id": "C",
+                  "text": "生産"
+                },
+                {
+                  "id": "A",
+                  "text": "氏名"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "野菜",
+              "hints": [
+                "漢字「や」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「野菜」は「やさい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese09-q03",
+              "type": "choice",
+              "question": "「名札」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "なふだ"
+                },
+                {
+                  "id": "B",
+                  "text": "せんそう"
+                },
+                {
+                  "id": "C",
+                  "text": "かんさつ"
+                },
+                {
+                  "id": "D",
+                  "text": "しょうせつ"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "なふだ",
+              "hints": [
+                "漢字「名」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「名札」は「なふだ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese09-q04",
+              "type": "choice",
+              "question": "「かわさき」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "川崎"
+                },
+                {
+                  "id": "B",
+                  "text": "骨折"
+                },
+                {
+                  "id": "D",
+                  "text": "軍隊"
+                },
+                {
+                  "id": "C",
+                  "text": "祝日"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "川崎",
+              "hints": [
+                "漢字「か」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「川崎」は「かわさき」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese09-q05",
+              "type": "choice",
+              "question": "「印刷」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "いんさつ"
+                },
+                {
+                  "id": "B",
+                  "text": "かごしま"
+                },
+                {
+                  "id": "A",
+                  "text": "かわさき"
+                },
+                {
+                  "id": "C",
+                  "text": "せいちょう"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "いんさつ",
+              "hints": [
+                "漢字「印」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「印刷」は「いんさつ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese09-q06",
+              "type": "choice",
+              "question": "「きのう」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "昨日"
+                },
+                {
+                  "id": "A",
+                  "text": "治療"
+                },
+                {
+                  "id": "B",
+                  "text": "挙手"
+                },
+                {
+                  "id": "D",
+                  "text": "結末"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "昨日",
+              "hints": [
+                "漢字「き」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「昨日」は「きのう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "japanese-10",
+          "name": "第10回 総合",
+          "lessonNumber": 10,
+          "sourceStatus": "textbook-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf",
+          "sourcePages": [],
+          "sourceNote": "教材掲載の漢字・熟語をもとに読み問題を構成。総合回は直前範囲の復習。",
+          "questions": [
+            {
+              "id": "japanese10-q01",
+              "type": "choice",
+              "question": "「号泣」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "ごうきゅう"
+                },
+                {
+                  "id": "A",
+                  "text": "こうい"
+                },
+                {
+                  "id": "B",
+                  "text": "じゅんばん"
+                },
+                {
+                  "id": "D",
+                  "text": "さくせん"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ごうきゅう",
+              "hints": [
+                "漢字「号」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「号泣」は「ごうきゅう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese10-q02",
+              "type": "choice",
+              "question": "「きょうどう」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "共同"
+                },
+                {
+                  "id": "A",
+                  "text": "観察"
+                },
+                {
+                  "id": "D",
+                  "text": "反省"
+                },
+                {
+                  "id": "C",
+                  "text": "選手"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "共同",
+              "hints": [
+                "漢字「き」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「共同」は「きょうどう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese10-q03",
+              "type": "choice",
+              "question": "「競争」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "きょうそう"
+                },
+                {
+                  "id": "D",
+                  "text": "けつまつ"
+                },
+                {
+                  "id": "A",
+                  "text": "おりがみ"
+                },
+                {
+                  "id": "C",
+                  "text": "こっせつ"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "きょうそう",
+              "hints": [
+                "漢字「競」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「競争」は「きょうそう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese10-q04",
+              "type": "choice",
+              "question": "「ぐんたい」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "軍隊"
+                },
+                {
+                  "id": "C",
+                  "text": "種類"
+                },
+                {
+                  "id": "D",
+                  "text": "名札"
+                },
+                {
+                  "id": "B",
+                  "text": "治療"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "軍隊",
+              "hints": [
+                "漢字「ぐ」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「軍隊」は「ぐんたい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese10-q05",
+              "type": "choice",
+              "question": "「欠席」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "けっせき"
+                },
+                {
+                  "id": "A",
+                  "text": "きょうどう"
+                },
+                {
+                  "id": "C",
+                  "text": "せいけつ"
+                },
+                {
+                  "id": "B",
+                  "text": "さいたま"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "けっせき",
+              "hints": [
+                "漢字「欠」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「欠席」は「けっせき」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese10-q06",
+              "type": "choice",
+              "question": "「たてもの」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "建物"
+                },
+                {
+                  "id": "B",
+                  "text": "清流"
+                },
+                {
+                  "id": "D",
+                  "text": "失敗"
+                },
+                {
+                  "id": "C",
+                  "text": "合唱"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "建物",
+              "hints": [
+                "漢字「た」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「建物」は「たてもの」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese10-q07",
+              "type": "choice",
+              "question": "「成功」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "せいこう"
+                },
+                {
+                  "id": "A",
+                  "text": "けしき"
+                },
+                {
+                  "id": "D",
+                  "text": "のこる"
+                },
+                {
+                  "id": "B",
+                  "text": "しゅるい"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "せいこう",
+              "hints": [
+                "漢字「成」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「成功」は「せいこう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese10-q08",
+              "type": "choice",
+              "question": "「けんこう」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "健康"
+                },
+                {
+                  "id": "D",
+                  "text": "出席"
+                },
+                {
+                  "id": "C",
+                  "text": "城下町"
+                },
+                {
+                  "id": "B",
+                  "text": "座席"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "健康",
+              "hints": [
+                "漢字「け」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「健康」は「けんこう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "japanese-11",
+          "name": "第11回 漢字の読みと使い方⑤",
+          "lessonNumber": 11,
+          "sourceStatus": "textbook-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf",
+          "sourcePages": [],
+          "sourceNote": "教材掲載の漢字・熟語をもとに読み問題を構成。総合回は直前範囲の復習。",
+          "questions": [
+            {
+              "id": "japanese11-q01",
+              "type": "choice",
+              "question": "「残念」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "ざんねん"
+                },
+                {
+                  "id": "D",
+                  "text": "せんそう"
+                },
+                {
+                  "id": "A",
+                  "text": "たてもの"
+                },
+                {
+                  "id": "C",
+                  "text": "さんか"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ざんねん",
+              "hints": [
+                "漢字「残」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「残念」は「ざんねん」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese11-q02",
+              "type": "choice",
+              "question": "「せいさん」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "生産"
+                },
+                {
+                  "id": "A",
+                  "text": "完成"
+                },
+                {
+                  "id": "D",
+                  "text": "大臣"
+                },
+                {
+                  "id": "C",
+                  "text": "成功"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "生産",
+              "hints": [
+                "漢字「せ」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「生産」は「せいさん」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese11-q03",
+              "type": "choice",
+              "question": "「児童」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "じどう"
+                },
+                {
+                  "id": "C",
+                  "text": "ざせき"
+                },
+                {
+                  "id": "A",
+                  "text": "となえる"
+                },
+                {
+                  "id": "B",
+                  "text": "じょうかまち"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "じどう",
+              "hints": [
+                "漢字「児」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「児童」は「じどう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese11-q04",
+              "type": "choice",
+              "question": "「しかい」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "司会"
+                },
+                {
+                  "id": "C",
+                  "text": "説明"
+                },
+                {
+                  "id": "B",
+                  "text": "氏名"
+                },
+                {
+                  "id": "D",
+                  "text": "積雪"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "司会",
+              "hints": [
+                "漢字「し」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「司会」は「しかい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese11-q05",
+              "type": "choice",
+              "question": "「滋養」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "じよう"
+                },
+                {
+                  "id": "A",
+                  "text": "おりがみ"
+                },
+                {
+                  "id": "D",
+                  "text": "けっせき"
+                },
+                {
+                  "id": "C",
+                  "text": "かわさき"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "じよう",
+              "hints": [
+                "漢字「滋」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「滋養」は「じよう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese11-q06",
+              "type": "choice",
+              "question": "「じしょ」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "辞書"
+                },
+                {
+                  "id": "C",
+                  "text": "周囲"
+                },
+                {
+                  "id": "B",
+                  "text": "小説"
+                },
+                {
+                  "id": "A",
+                  "text": "司会"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "辞書",
+              "hints": [
+                "漢字「じ」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「辞書」は「じしょ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "japanese-12",
+          "name": "第12回 漢字の読みと使い方⑥",
+          "lessonNumber": 12,
+          "sourceStatus": "textbook-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf",
+          "sourcePages": [],
+          "sourceNote": "教材掲載の漢字・熟語をもとに読み問題を構成。総合回は直前範囲の復習。",
+          "questions": [
+            {
+              "id": "japanese12-q01",
+              "type": "choice",
+              "question": "「借用」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "しゃくよう"
+                },
+                {
+                  "id": "A",
+                  "text": "じどう"
+                },
+                {
+                  "id": "D",
+                  "text": "しゅくじつ"
+                },
+                {
+                  "id": "B",
+                  "text": "せいこう"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "しゃくよう",
+              "hints": [
+                "漢字「借」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「借用」は「しゃくよう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese12-q02",
+              "type": "choice",
+              "question": "「かごしま」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "鹿児島"
+                },
+                {
+                  "id": "A",
+                  "text": "残念"
+                },
+                {
+                  "id": "C",
+                  "text": "信用"
+                },
+                {
+                  "id": "B",
+                  "text": "合唱"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "鹿児島",
+              "hints": [
+                "漢字「か」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「鹿児島」は「かごしま」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese12-q03",
+              "type": "choice",
+              "question": "「種類」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "しゅるい"
+                },
+                {
+                  "id": "C",
+                  "text": "くんれん"
+                },
+                {
+                  "id": "D",
+                  "text": "ごうきゅう"
+                },
+                {
+                  "id": "B",
+                  "text": "はんせい"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "しゅるい",
+              "hints": [
+                "漢字「種」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「種類」は「しゅるい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese12-q04",
+              "type": "choice",
+              "question": "「しっぱい」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "失敗"
+                },
+                {
+                  "id": "B",
+                  "text": "初日"
+                },
+                {
+                  "id": "D",
+                  "text": "完成"
+                },
+                {
+                  "id": "A",
+                  "text": "静か"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "失敗",
+              "hints": [
+                "漢字「し」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「失敗」は「しっぱい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese12-q05",
+              "type": "choice",
+              "question": "「順番」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "じゅんばん"
+                },
+                {
+                  "id": "D",
+                  "text": "しんごう"
+                },
+                {
+                  "id": "C",
+                  "text": "しょうせつ"
+                },
+                {
+                  "id": "B",
+                  "text": "しょにち"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "じゅんばん",
+              "hints": [
+                "漢字「順」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「順番」は「じゅんばん」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese12-q06",
+              "type": "choice",
+              "question": "「しゅうい」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "周囲"
+                },
+                {
+                  "id": "B",
+                  "text": "郡部"
+                },
+                {
+                  "id": "C",
+                  "text": "説明"
+                },
+                {
+                  "id": "D",
+                  "text": "固定"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "周囲",
+              "hints": [
+                "漢字「し」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「周囲」は「しゅうい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "japanese-13",
+          "name": "第13回 漢字の読みと使い方⑦",
+          "lessonNumber": 13,
+          "sourceStatus": "textbook-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf",
+          "sourcePages": [],
+          "sourceNote": "教材掲載の漢字・熟語をもとに読み問題を構成。総合回は直前範囲の復習。",
+          "questions": [
+            {
+              "id": "japanese13-q01",
+              "type": "choice",
+              "question": "「信用」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "しんよう"
+                },
+                {
+                  "id": "C",
+                  "text": "やく"
+                },
+                {
+                  "id": "A",
+                  "text": "じどう"
+                },
+                {
+                  "id": "D",
+                  "text": "せんしゅ"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "しんよう",
+              "hints": [
+                "漢字「信」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「信用」は「しんよう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese13-q02",
+              "type": "choice",
+              "question": "「じょうもん」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "縄文"
+                },
+                {
+                  "id": "C",
+                  "text": "信用"
+                },
+                {
+                  "id": "D",
+                  "text": "漁業"
+                },
+                {
+                  "id": "B",
+                  "text": "笑顔"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "縄文",
+              "hints": [
+                "漢字「じ」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「縄文」は「じょうもん」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese13-q03",
+              "type": "choice",
+              "question": "「井戸」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "いど"
+                },
+                {
+                  "id": "D",
+                  "text": "ちょっけい"
+                },
+                {
+                  "id": "A",
+                  "text": "あさせ"
+                },
+                {
+                  "id": "C",
+                  "text": "せいりゅう"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "いど",
+              "hints": [
+                "漢字「井」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「井戸」は「いど」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese13-q04",
+              "type": "choice",
+              "question": "「だいじん」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "大臣"
+                },
+                {
+                  "id": "D",
+                  "text": "埼玉"
+                },
+                {
+                  "id": "C",
+                  "text": "照らす"
+                },
+                {
+                  "id": "A",
+                  "text": "景色"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "大臣",
+              "hints": [
+                "漢字「だ」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「大臣」は「だいじん」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese13-q05",
+              "type": "choice",
+              "question": "「完成」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "かんせい"
+                },
+                {
+                  "id": "B",
+                  "text": "こてい"
+                },
+                {
+                  "id": "D",
+                  "text": "じょうもん"
+                },
+                {
+                  "id": "A",
+                  "text": "きょうそう"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "かんせい",
+              "hints": [
+                "漢字「完」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「完成」は「かんせい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese13-q06",
+              "type": "choice",
+              "question": "「はんせい」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "反省"
+                },
+                {
+                  "id": "B",
+                  "text": "給食"
+                },
+                {
+                  "id": "A",
+                  "text": "戦争"
+                },
+                {
+                  "id": "C",
+                  "text": "説明"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "反省",
+              "hints": [
+                "漢字「は」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「反省」は「はんせい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "japanese-14",
+          "name": "第14回 漢字の読みと使い方⑧",
+          "lessonNumber": 14,
+          "sourceStatus": "textbook-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf",
+          "sourcePages": [],
+          "sourceNote": "教材掲載の漢字・熟語をもとに読み問題を構成。総合回は直前範囲の復習。",
+          "questions": [
+            {
+              "id": "japanese14-q01",
+              "type": "choice",
+              "question": "「説明」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "せつめい"
+                },
+                {
+                  "id": "B",
+                  "text": "じしょ"
+                },
+                {
+                  "id": "A",
+                  "text": "じよう"
+                },
+                {
+                  "id": "C",
+                  "text": "じゅんばん"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "せつめい",
+              "hints": [
+                "漢字「説」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「説明」は「せつめい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese14-q02",
+              "type": "choice",
+              "question": "「こっせつ」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "骨折"
+                },
+                {
+                  "id": "B",
+                  "text": "清潔"
+                },
+                {
+                  "id": "D",
+                  "text": "選択"
+                },
+                {
+                  "id": "C",
+                  "text": "照明"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "骨折",
+              "hints": [
+                "漢字「こ」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「骨折」は「こっせつ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese14-q03",
+              "type": "choice",
+              "question": "「積雪」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "せきせつ"
+                },
+                {
+                  "id": "C",
+                  "text": "かごしま"
+                },
+                {
+                  "id": "A",
+                  "text": "せんしゅ"
+                },
+                {
+                  "id": "D",
+                  "text": "せつめい"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "せきせつ",
+              "hints": [
+                "漢字「積」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「積雪」は「せきせつ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese14-q04",
+              "type": "choice",
+              "question": "「せいし」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "静止"
+                },
+                {
+                  "id": "C",
+                  "text": "昨日"
+                },
+                {
+                  "id": "B",
+                  "text": "初日"
+                },
+                {
+                  "id": "A",
+                  "text": "残る"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "静止",
+              "hints": [
+                "漢字「せ」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「静止」は「せいし」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese14-q05",
+              "type": "choice",
+              "question": "「浅瀬」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "あさせ"
+                },
+                {
+                  "id": "D",
+                  "text": "げいじゅつ"
+                },
+                {
+                  "id": "B",
+                  "text": "しょうきゃく"
+                },
+                {
+                  "id": "C",
+                  "text": "きょうだい"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "あさせ",
+              "hints": [
+                "漢字「浅」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「浅瀬」は「あさせ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese14-q06",
+              "type": "choice",
+              "question": "「きせつ」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "季節"
+                },
+                {
+                  "id": "A",
+                  "text": "節約"
+                },
+                {
+                  "id": "C",
+                  "text": "照らす"
+                },
+                {
+                  "id": "D",
+                  "text": "香水"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "季節",
+              "hints": [
+                "漢字「き」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「季節」は「きせつ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "japanese-15",
+          "name": "第15回 総合",
+          "lessonNumber": 15,
+          "sourceStatus": "textbook-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf",
+          "sourcePages": [],
+          "sourceNote": "教材掲載の漢字・熟語をもとに読み問題を構成。総合回は直前範囲の復習。",
+          "questions": [
+            {
+              "id": "japanese15-q01",
+              "type": "choice",
+              "question": "「生産」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "せいさん"
+                },
+                {
+                  "id": "B",
+                  "text": "ざんねん"
+                },
+                {
+                  "id": "C",
+                  "text": "えがお"
+                },
+                {
+                  "id": "D",
+                  "text": "なわとび"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "せいさん",
+              "hints": [
+                "漢字「生」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「生産」は「せいさん」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese15-q02",
+              "type": "choice",
+              "question": "「じよう」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "滋養"
+                },
+                {
+                  "id": "B",
+                  "text": "氏名"
+                },
+                {
+                  "id": "C",
+                  "text": "参加"
+                },
+                {
+                  "id": "A",
+                  "text": "健康"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "滋養",
+              "hints": [
+                "漢字「じ」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「滋養」は「じよう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese15-q03",
+              "type": "choice",
+              "question": "「散歩」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "さんぽ"
+                },
+                {
+                  "id": "C",
+                  "text": "ぐんたい"
+                },
+                {
+                  "id": "D",
+                  "text": "こうほ"
+                },
+                {
+                  "id": "B",
+                  "text": "しけん"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "さんぽ",
+              "hints": [
+                "漢字「散」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「散歩」は「さんぽ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese15-q04",
+              "type": "choice",
+              "question": "「しゃくよう」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "借用"
+                },
+                {
+                  "id": "C",
+                  "text": "積雪"
+                },
+                {
+                  "id": "B",
+                  "text": "郡部"
+                },
+                {
+                  "id": "D",
+                  "text": "省略"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "借用",
+              "hints": [
+                "漢字「し」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「借用」は「しゃくよう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese15-q05",
+              "type": "choice",
+              "question": "「失敗」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "しっぱい"
+                },
+                {
+                  "id": "C",
+                  "text": "やく"
+                },
+                {
+                  "id": "D",
+                  "text": "きょしゅ"
+                },
+                {
+                  "id": "B",
+                  "text": "さいたま"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "しっぱい",
+              "hints": [
+                "漢字「失」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「失敗」は「しっぱい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese15-q06",
+              "type": "choice",
+              "question": "「しょにち」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "初日"
+                },
+                {
+                  "id": "C",
+                  "text": "清潔"
+                },
+                {
+                  "id": "B",
+                  "text": "失敗"
+                },
+                {
+                  "id": "A",
+                  "text": "印刷"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "初日",
+              "hints": [
+                "漢字「し」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「初日」は「しょにち」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese15-q07",
+              "type": "choice",
+              "question": "「笑顔」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "えがお"
+                },
+                {
+                  "id": "D",
+                  "text": "きゅうしょく"
+                },
+                {
+                  "id": "B",
+                  "text": "せつやく"
+                },
+                {
+                  "id": "C",
+                  "text": "ざんねん"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "えがお",
+              "hints": [
+                "漢字「笑」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「笑顔」は「えがお」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese15-q08",
+              "type": "choice",
+              "question": "「いど」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "井戸"
+                },
+                {
+                  "id": "B",
+                  "text": "残念"
+                },
+                {
+                  "id": "C",
+                  "text": "種類"
+                },
+                {
+                  "id": "A",
+                  "text": "治療"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "井戸",
+              "hints": [
+                "漢字「い」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「井戸」は「いど」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "japanese-16",
+          "name": "第16回 漢字の読みと使い方⑨",
+          "lessonNumber": 16,
+          "sourceStatus": "textbook-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf",
+          "sourcePages": [],
+          "sourceNote": "教材掲載の漢字・熟語をもとに読み問題を構成。総合回は直前範囲の復習。",
+          "questions": [
+            {
+              "id": "japanese16-q01",
+              "type": "choice",
+              "question": "「照明」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "しょうめい"
+                },
+                {
+                  "id": "A",
+                  "text": "のこる"
+                },
+                {
+                  "id": "C",
+                  "text": "けんこう"
+                },
+                {
+                  "id": "B",
+                  "text": "しゅっせき"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "しょうめい",
+              "hints": [
+                "漢字「照」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「照明」は「しょうめい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese16-q02",
+              "type": "choice",
+              "question": "「がっしょう」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "合唱"
+                },
+                {
+                  "id": "B",
+                  "text": "面積"
+                },
+                {
+                  "id": "C",
+                  "text": "縄跳び"
+                },
+                {
+                  "id": "D",
+                  "text": "健康"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "合唱",
+              "hints": [
+                "漢字「が」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「合唱」は「がっしょう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese16-q03",
+              "type": "choice",
+              "question": "「城下町」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "じょうかまち"
+                },
+                {
+                  "id": "D",
+                  "text": "ちりょう"
+                },
+                {
+                  "id": "C",
+                  "text": "きのう"
+                },
+                {
+                  "id": "B",
+                  "text": "やく"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "じょうかまち",
+              "hints": [
+                "漢字「城」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「城下町」は「じょうかまち」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese16-q04",
+              "type": "choice",
+              "question": "「しょうきゃく」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "焼却"
+                },
+                {
+                  "id": "D",
+                  "text": "浅瀬"
+                },
+                {
+                  "id": "C",
+                  "text": "笑顔"
+                },
+                {
+                  "id": "B",
+                  "text": "滋養"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "焼却",
+              "hints": [
+                "漢字「し」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「焼却」は「しょうきゃく」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese16-q05",
+              "type": "choice",
+              "question": "「信号」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "しんごう"
+                },
+                {
+                  "id": "C",
+                  "text": "ざせき"
+                },
+                {
+                  "id": "A",
+                  "text": "けしき"
+                },
+                {
+                  "id": "B",
+                  "text": "せいちょう"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "しんごう",
+              "hints": [
+                "漢字「信」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「信号」は「しんごう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese16-q06",
+              "type": "choice",
+              "question": "「なわとび」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "縄跳び"
+                },
+                {
+                  "id": "A",
+                  "text": "号泣"
+                },
+                {
+                  "id": "B",
+                  "text": "治療"
+                },
+                {
+                  "id": "D",
+                  "text": "焼却"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "縄跳び",
+              "hints": [
+                "漢字「な」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「縄跳び」は「なわとび」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "japanese-17",
+          "name": "第17回 漢字の読みと使い方⑩",
+          "lessonNumber": 17,
+          "sourceStatus": "textbook-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf",
+          "sourcePages": [],
+          "sourceNote": "教材掲載の漢字・熟語をもとに読み問題を構成。総合回は直前範囲の復習。",
+          "questions": [
+            {
+              "id": "japanese17-q01",
+              "type": "choice",
+              "question": "「成長」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "せいちょう"
+                },
+                {
+                  "id": "A",
+                  "text": "さんぽ"
+                },
+                {
+                  "id": "B",
+                  "text": "しっぱい"
+                },
+                {
+                  "id": "C",
+                  "text": "せきせつ"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "せいちょう",
+              "hints": [
+                "漢字「成」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「成長」は「せいちょう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese17-q02",
+              "type": "choice",
+              "question": "「しょうりゃく」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "省略"
+                },
+                {
+                  "id": "B",
+                  "text": "合唱"
+                },
+                {
+                  "id": "A",
+                  "text": "選手"
+                },
+                {
+                  "id": "C",
+                  "text": "折り紙"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "省略",
+              "hints": [
+                "漢字「し」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「省略」は「しょうりゃく」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese17-q03",
+              "type": "choice",
+              "question": "「座席」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "ざせき"
+                },
+                {
+                  "id": "D",
+                  "text": "やく"
+                },
+                {
+                  "id": "A",
+                  "text": "しょにち"
+                },
+                {
+                  "id": "C",
+                  "text": "かんせい"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ざせき",
+              "hints": [
+                "漢字「座」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「座席」は「ざせき」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese17-q04",
+              "type": "choice",
+              "question": "「せいりゅう」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "清流"
+                },
+                {
+                  "id": "D",
+                  "text": "浅瀬"
+                },
+                {
+                  "id": "C",
+                  "text": "協力"
+                },
+                {
+                  "id": "B",
+                  "text": "野菜"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "清流",
+              "hints": [
+                "漢字「せ」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「清流」は「せいりゅう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese17-q05",
+              "type": "choice",
+              "question": "「小説」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "しょうせつ"
+                },
+                {
+                  "id": "B",
+                  "text": "かんさつ"
+                },
+                {
+                  "id": "D",
+                  "text": "はんせい"
+                },
+                {
+                  "id": "A",
+                  "text": "しゅるい"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "しょうせつ",
+              "hints": [
+                "漢字「小」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「小説」は「しょうせつ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese17-q06",
+              "type": "choice",
+              "question": "「おりがみ」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "折り紙"
+                },
+                {
+                  "id": "D",
+                  "text": "照明"
+                },
+                {
+                  "id": "A",
+                  "text": "挙手"
+                },
+                {
+                  "id": "B",
+                  "text": "成長"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "折り紙",
+              "hints": [
+                "漢字「お」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「折り紙」は「おりがみ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "japanese-18",
+          "name": "第18回 漢字の読みと使い方⑪",
+          "lessonNumber": 18,
+          "sourceStatus": "textbook-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf",
+          "sourcePages": [],
+          "sourceNote": "教材掲載の漢字・熟語をもとに読み問題を構成。総合回は直前範囲の復習。",
+          "questions": [
+            {
+              "id": "japanese18-q01",
+              "type": "choice",
+              "question": "「面積」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "めんせき"
+                },
+                {
+                  "id": "B",
+                  "text": "しゃくよう"
+                },
+                {
+                  "id": "C",
+                  "text": "せいし"
+                },
+                {
+                  "id": "A",
+                  "text": "こっせつ"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "めんせき",
+              "hints": [
+                "漢字「面」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「面積」は「めんせき」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese18-q02",
+              "type": "choice",
+              "question": "「しずか」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "静か"
+                },
+                {
+                  "id": "C",
+                  "text": "浅瀬"
+                },
+                {
+                  "id": "D",
+                  "text": "辞書"
+                },
+                {
+                  "id": "A",
+                  "text": "試験"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "静か",
+              "hints": [
+                "漢字「し」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「静か」は「しずか」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese18-q03",
+              "type": "choice",
+              "question": "「浅い」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "あさい"
+                },
+                {
+                  "id": "B",
+                  "text": "しょうきゃく"
+                },
+                {
+                  "id": "A",
+                  "text": "さんぽ"
+                },
+                {
+                  "id": "D",
+                  "text": "いど"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "あさい",
+              "hints": [
+                "漢字「浅」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「浅い」は「あさい」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese18-q04",
+              "type": "choice",
+              "question": "「せつやく」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "節約"
+                },
+                {
+                  "id": "C",
+                  "text": "残る"
+                },
+                {
+                  "id": "A",
+                  "text": "健康"
+                },
+                {
+                  "id": "D",
+                  "text": "戦争"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "節約",
+              "hints": [
+                "漢字「せ」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「節約」は「せつやく」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese18-q05",
+              "type": "choice",
+              "question": "「作戦」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "さくせん"
+                },
+                {
+                  "id": "C",
+                  "text": "せんそう"
+                },
+                {
+                  "id": "A",
+                  "text": "えがお"
+                },
+                {
+                  "id": "B",
+                  "text": "ぎょぎょう"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "さくせん",
+              "hints": [
+                "漢字「作」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「作戦」は「さくせん」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese18-q06",
+              "type": "choice",
+              "question": "「せんたく」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "選択"
+                },
+                {
+                  "id": "A",
+                  "text": "埼玉"
+                },
+                {
+                  "id": "C",
+                  "text": "祝日"
+                },
+                {
+                  "id": "B",
+                  "text": "候補"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "選択",
+              "hints": [
+                "漢字「せ」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「選択」は「せんたく」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "japanese-19",
+          "name": "第19回 漢字の読みと使い方⑫",
+          "lessonNumber": 19,
+          "sourceStatus": "textbook-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf",
+          "sourcePages": [],
+          "sourceNote": "教材掲載の漢字・熟語をもとに読み問題を構成。総合回は直前範囲の復習。",
+          "questions": [
+            {
+              "id": "japanese19-q01",
+              "type": "choice",
+              "question": "「照らす」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "てらす"
+                },
+                {
+                  "id": "D",
+                  "text": "しゅうい"
+                },
+                {
+                  "id": "B",
+                  "text": "まつばやし"
+                },
+                {
+                  "id": "C",
+                  "text": "やく"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "てらす",
+              "hints": [
+                "漢字「照」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「照らす」は「てらす」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese19-q02",
+              "type": "choice",
+              "question": "「となえる」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "唱える"
+                },
+                {
+                  "id": "C",
+                  "text": "大臣"
+                },
+                {
+                  "id": "B",
+                  "text": "生産"
+                },
+                {
+                  "id": "A",
+                  "text": "説明"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "唱える",
+              "hints": [
+                "漢字「と」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「唱える」は「となえる」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese19-q03",
+              "type": "choice",
+              "question": "「城」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "しろ"
+                },
+                {
+                  "id": "C",
+                  "text": "ごうきゅう"
+                },
+                {
+                  "id": "D",
+                  "text": "しんよう"
+                },
+                {
+                  "id": "A",
+                  "text": "なわとび"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "しろ",
+              "hints": [
+                "漢字「城」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「城」は「しろ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese19-q04",
+              "type": "choice",
+              "question": "「やく」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "焼く"
+                },
+                {
+                  "id": "B",
+                  "text": "照明"
+                },
+                {
+                  "id": "A",
+                  "text": "折り紙"
+                },
+                {
+                  "id": "C",
+                  "text": "散歩"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "焼く",
+              "hints": [
+                "漢字「や」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「焼く」は「やく」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese19-q05",
+              "type": "choice",
+              "question": "「残る」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "のこる"
+                },
+                {
+                  "id": "B",
+                  "text": "さんぽ"
+                },
+                {
+                  "id": "C",
+                  "text": "じよう"
+                },
+                {
+                  "id": "D",
+                  "text": "さくせん"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "のこる",
+              "hints": [
+                "漢字「残」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「残る」は「のこる」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese19-q06",
+              "type": "choice",
+              "question": "「さんぎょう」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "産業"
+                },
+                {
+                  "id": "A",
+                  "text": "固定"
+                },
+                {
+                  "id": "D",
+                  "text": "残る"
+                },
+                {
+                  "id": "C",
+                  "text": "失敗"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "産業",
+              "hints": [
+                "漢字「さ」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「産業」は「さんぎょう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "japanese-20",
+          "name": "第20回 総合",
+          "lessonNumber": 20,
+          "sourceStatus": "textbook-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf",
+          "sourcePages": [],
+          "sourceNote": "教材掲載の漢字・熟語をもとに読み問題を構成。総合回は直前範囲の復習。",
+          "questions": [
+            {
+              "id": "japanese20-q01",
+              "type": "choice",
+              "question": "「合唱」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "がっしょう"
+                },
+                {
+                  "id": "A",
+                  "text": "ぐんたい"
+                },
+                {
+                  "id": "B",
+                  "text": "せいし"
+                },
+                {
+                  "id": "D",
+                  "text": "きのう"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "がっしょう",
+              "hints": [
+                "漢字「合」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「合唱」は「がっしょう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese20-q02",
+              "type": "choice",
+              "question": "「しんごう」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "信号"
+                },
+                {
+                  "id": "D",
+                  "text": "観察"
+                },
+                {
+                  "id": "B",
+                  "text": "説明"
+                },
+                {
+                  "id": "A",
+                  "text": "号泣"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "信号",
+              "hints": [
+                "漢字「し」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「信号」は「しんごう」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese20-q03",
+              "type": "choice",
+              "question": "「省略」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "しょうりゃく"
+                },
+                {
+                  "id": "B",
+                  "text": "こうほ"
+                },
+                {
+                  "id": "D",
+                  "text": "しゃくよう"
+                },
+                {
+                  "id": "A",
+                  "text": "きのう"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "しょうりゃく",
+              "hints": [
+                "漢字「省」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「省略」は「しょうりゃく」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese20-q04",
+              "type": "choice",
+              "question": "「しょうせつ」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "小説"
+                },
+                {
+                  "id": "A",
+                  "text": "司会"
+                },
+                {
+                  "id": "B",
+                  "text": "川崎"
+                },
+                {
+                  "id": "C",
+                  "text": "種類"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "小説",
+              "hints": [
+                "漢字「し」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「小説」は「しょうせつ」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese20-q05",
+              "type": "choice",
+              "question": "「静か」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "しずか"
+                },
+                {
+                  "id": "A",
+                  "text": "じしょ"
+                },
+                {
+                  "id": "C",
+                  "text": "やさい"
+                },
+                {
+                  "id": "B",
+                  "text": "いんさつ"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "しずか",
+              "hints": [
+                "漢字「静」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「静か」は「しずか」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese20-q06",
+              "type": "choice",
+              "question": "「さくせん」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "作戦"
+                },
+                {
+                  "id": "B",
+                  "text": "結末"
+                },
+                {
+                  "id": "D",
+                  "text": "名札"
+                },
+                {
+                  "id": "C",
+                  "text": "固定"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "作戦",
+              "hints": [
+                "漢字「さ」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「作戦」は「さくせん」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese20-q07",
+              "type": "choice",
+              "question": "「唱える」の読み方として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "となえる"
+                },
+                {
+                  "id": "B",
+                  "text": "しゅるい"
+                },
+                {
+                  "id": "D",
+                  "text": "けつまつ"
+                },
+                {
+                  "id": "A",
+                  "text": "けんこう"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "となえる",
+              "hints": [
+                "漢字「唱」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「唱える」は「となえる」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "標準",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese20-q08",
+              "type": "choice",
+              "question": "「のこる」と読む熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "残る"
+                },
+                {
+                  "id": "B",
+                  "text": "省略"
+                },
+                {
+                  "id": "D",
+                  "text": "野菜"
+                },
+                {
+                  "id": "A",
+                  "text": "選択"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "残る",
+              "hints": [
+                "漢字「の」の音や熟語での使われ方を思い出しましょう。",
+                "教材の熟語例と、漢字の読み方を照らし合わせましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「残る」は「のこる」と読みます。",
+                "keyPoint": "漢字の読み・熟語",
+                "wrongReason": "漢字一字の読みと、熟語になったときの読み方を区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
         }
       ]
     },

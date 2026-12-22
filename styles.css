@@ -776,3 +776,18 @@ main#app{overflow:visible;min-height:0}
 
 /* V1.15: subtle build label at the bottom-right of the home screen. */
 .app-shell.on-home .home-version{position:fixed;right:max(10px,env(safe-area-inset-right));bottom:max(6px,env(safe-area-inset-bottom));z-index:20;color:rgba(255,255,255,.62);font-size:10px;line-height:1;letter-spacing:.04em;text-shadow:0 1px 3px rgba(0,0,0,.8);pointer-events:none}
+
+
+/* Teresa V1.16: single scroll owner for all menu panels, matching
+   Obakenu Study V1.2 scroll fix 2. The root main#app owns vertical scrolling;
+   child panels grow with their content instead of creating nested scroll areas. */
+html,body{height:100%;min-height:0;overflow:hidden}
+.app-shell{height:100vh;height:100dvh;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+main#app{display:block;flex:1 1 auto;width:100%;height:auto;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y}
+#app>.panel{display:flex;flex-direction:column;justify-content:flex-start;width:min(100%,1100px);height:auto!important;min-height:100%;max-height:none!important;margin:0 auto;overflow:visible!important}
+#app>.panel>*{flex-shrink:0}
+#app>.panel .history-list,#app>.panel .progress-list{overflow:visible!important;max-height:none!important;flex:0 0 auto}
+#app>.panel>.actions{flex:0 0 auto;margin-top:18px;padding-bottom:max(8px,env(safe-area-inset-bottom))}
+.app-shell.on-home main#app{overflow:hidden}
+#app>.quiz-layout{height:100%;min-height:0;overflow:hidden}
+@media(max-width:760px){main#app{padding:10px 0}#app>.panel{width:100%;min-height:100%;padding:18px 14px max(24px,env(safe-area-inset-bottom));border-radius:16px}}
