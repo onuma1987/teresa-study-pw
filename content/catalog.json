@@ -1,11 +1,1426 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1.0.3",
+  "contentVersion": "1.0.4-kokugo-1-5",
   "subjects": [
     {
       "id": "japanese",
       "name": "国語",
-      "units": []
+      "units": [
+        {
+          "id": "japanese-01",
+          "name": "第1回 和語・慣用表現",
+          "lessonNumber": 1,
+          "sourceStatus": "reference-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf（対応ページ確認済み）",
+          "questions": [
+            {
+              "id": "japanese01-q01",
+              "type": "choice",
+              "question": "「目を白黒させる」の意味として最も適切なものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "驚いたり苦しんだりして、ひどくあわてる"
+                },
+                {
+                  "id": "B",
+                  "text": "人に見つからないように、こっそりする"
+                },
+                {
+                  "id": "C",
+                  "text": "人の注意を自分に向けさせる"
+                },
+                {
+                  "id": "D",
+                  "text": "目を大きく開いて遠くを見る"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "驚いたり苦しんだりして、ひどくあわてる",
+              "hints": [
+                "驚きや苦しさで、目の様子が変わることを表します。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「目を白黒させる」は、驚きや苦しさでひどくあわてる様子です。",
+                "keyPoint": "慣用句",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese01-q02",
+              "type": "choice",
+              "question": "「目をぬすむ」の意味はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "相手を注意深く観察する"
+                },
+                {
+                  "id": "B",
+                  "text": "人の視線を避けて、見つからないようにする"
+                },
+                {
+                  "id": "C",
+                  "text": "目立つ行動をして注目を集める"
+                },
+                {
+                  "id": "D",
+                  "text": "相手の目を見て話す"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "人の視線を避けて、見つからないようにする",
+              "hints": [
+                "人に見られないように行動する場面です。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「目をぬすむ」は、人に見つからないようにこっそり行うことです。",
+                "keyPoint": "慣用句",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese01-q03",
+              "type": "choice",
+              "question": "「目を引く」の意味として適切なものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "人を見下して軽く扱う"
+                },
+                {
+                  "id": "B",
+                  "text": "目を閉じて休む"
+                },
+                {
+                  "id": "C",
+                  "text": "人の注意を向けさせる"
+                },
+                {
+                  "id": "D",
+                  "text": "相手の視線から逃げる"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "人の注意を向けさせる",
+              "hints": [
+                "目立つものに対して使います。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「目を引く」は、人の注意を集めることです。",
+                "keyPoint": "慣用句",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese01-q04",
+              "type": "choice",
+              "question": "「腹を割る」の意味はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "腹部をけがする"
+                },
+                {
+                  "id": "B",
+                  "text": "食事をたくさん食べる"
+                },
+                {
+                  "id": "C",
+                  "text": "相手に強く反対する"
+                },
+                {
+                  "id": "D",
+                  "text": "隠し事をせず本心を打ち明ける"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "隠し事をせず本心を打ち明ける",
+              "hints": [
+                "心の中を隠さず話すことです。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「腹を割る」は、互いに本心を打ち明けて話すことです。",
+                "keyPoint": "慣用句",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese01-q05",
+              "type": "choice",
+              "question": "「耳を貸す」の意味はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "人の話を聞く"
+                },
+                {
+                  "id": "B",
+                  "text": "耳を近づけて音を探す"
+                },
+                {
+                  "id": "C",
+                  "text": "人の話を聞かずに立ち去る"
+                },
+                {
+                  "id": "D",
+                  "text": "うわさを広める"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "人の話を聞く",
+              "hints": [
+                "相手の相談や話を聞くときに使います。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「耳を貸す」は、人の話や意見を聞くことです。",
+                "keyPoint": "慣用句",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese01-q06",
+              "type": "choice",
+              "question": "「胸を借りる」の意味として適切なものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "相手にお金を借りる"
+                },
+                {
+                  "id": "B",
+                  "text": "実力のある相手に相手をしてもらい、教えを受ける"
+                },
+                {
+                  "id": "C",
+                  "text": "胸の痛みを我慢する"
+                },
+                {
+                  "id": "D",
+                  "text": "相手の持ち物を預かる"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "実力のある相手に相手をしてもらい、教えを受ける",
+              "hints": [
+                "練習や勝負で、力のある人に相手をしてもらう場面です。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「胸を借りる」は、実力者に相手をしてもらい、学ぶことです。",
+                "keyPoint": "慣用句",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ],
+          "sourcePages": [
+            14,
+            15
+          ],
+          "sourceNote": "オバケーヌStudy国語 第1回〜第5回の教材構成を参考にテレサスタディ用へ登録。問題PDF・解答PDFの該当ページを確認。"
+        },
+        {
+          "id": "japanese-02",
+          "name": "第2回 慣用句①",
+          "lessonNumber": 2,
+          "sourceStatus": "reference-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf（対応ページ確認済み）",
+          "questions": [
+            {
+              "id": "japanese02-q01",
+              "type": "choice",
+              "question": "「そろそろまじめに勉強するか」と言いながら半年前も同じことを言っていた人の様子に合う慣用句はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "目が回る"
+                },
+                {
+                  "id": "B",
+                  "text": "肩身が狭い"
+                },
+                {
+                  "id": "C",
+                  "text": "口ばかり"
+                },
+                {
+                  "id": "D",
+                  "text": "胸を借りる"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "口ばかり",
+              "hints": [
+                "言うだけで実際の行動が伴わない様子です。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「口ばかり」は、言うことに行動が伴わないことを表します。",
+                "keyPoint": "慣用句",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese02-q02",
+              "type": "choice",
+              "question": "試合で自分のミスから逆転負けをして、チーム内で気まずい。最も適切なのはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "耳を貸す"
+                },
+                {
+                  "id": "B",
+                  "text": "目を引く"
+                },
+                {
+                  "id": "C",
+                  "text": "胸がすく"
+                },
+                {
+                  "id": "D",
+                  "text": "肩身が狭い"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "肩身が狭い",
+              "hints": [
+                "周囲に対して引け目を感じる気持ちです。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「肩身が狭い」は、周囲に対して面目なく感じることです。",
+                "keyPoint": "慣用句",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese02-q03",
+              "type": "choice",
+              "question": "「あいつは人のアドバイスに素直に従わない」という意味に近い表現はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "人の言うことに耳を貸さない"
+                },
+                {
+                  "id": "B",
+                  "text": "目を白黒させる"
+                },
+                {
+                  "id": "C",
+                  "text": "胸をなでおろす"
+                },
+                {
+                  "id": "D",
+                  "text": "口をそろえる"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "人の言うことに耳を貸さない",
+              "hints": [
+                "助言を聞き入れない様子を表します。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「耳を貸さない」は、人の意見や忠告を聞こうとしないことです。",
+                "keyPoint": "慣用句",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese02-q04",
+              "type": "choice",
+              "question": "「横綱の＿＿もりで挑んだが、一瞬で寄り切られてしまった。」空欄に合う語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "つづき"
+                },
+                {
+                  "id": "B",
+                  "text": "つもり"
+                },
+                {
+                  "id": "C",
+                  "text": "ついで"
+                },
+                {
+                  "id": "D",
+                  "text": "つごう"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "つもり",
+              "hints": [
+                "自分ではそう考えていた、という意味になります。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「つもり」は、そうする考え・心づもりを表します。",
+                "keyPoint": "語句",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese02-q05",
+              "type": "choice",
+              "question": "「長いトンネルを抜けると、＿＿ような鮮やかな紅葉が広がった。」空欄に合う表現はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "耳の遠い"
+                },
+                {
+                  "id": "B",
+                  "text": "口の重い"
+                },
+                {
+                  "id": "C",
+                  "text": "目の覚める"
+                },
+                {
+                  "id": "D",
+                  "text": "肩のこる"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "目の覚める",
+              "hints": [
+                "はっとするほど鮮やかな様子です。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「目の覚めるような」は、非常に鮮やかで印象的な様子です。",
+                "keyPoint": "慣用表現",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese02-q06",
+              "type": "choice",
+              "question": "「君の言うこともわかるが、ここは先輩の＿＿と思って従ってくれ。」空欄に合う語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "腹を立てる"
+                },
+                {
+                  "id": "B",
+                  "text": "目を配る"
+                },
+                {
+                  "id": "C",
+                  "text": "耳を疑う"
+                },
+                {
+                  "id": "D",
+                  "text": "顔を立てる"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "顔を立てる",
+              "hints": [
+                "相手の立場や面目を保つことです。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「顔を立てる」は、相手の面目が保たれるようにすることです。",
+                "keyPoint": "慣用句",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ],
+          "sourcePages": [
+            24,
+            25
+          ],
+          "sourceNote": "オバケーヌStudy国語 第1回〜第5回の教材構成を参考にテレサスタディ用へ登録。問題PDF・解答PDFの該当ページを確認。"
+        },
+        {
+          "id": "japanese-03",
+          "name": "第3回 三字の熟語",
+          "lessonNumber": 3,
+          "sourceStatus": "reference-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf（対応ページ確認済み）",
+          "questions": [
+            {
+              "id": "japanese03-q01",
+              "type": "choice",
+              "question": "「無頓着」の意味として最も適切なものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "物事をあまり気にかけないこと"
+                },
+                {
+                  "id": "B",
+                  "text": "細かな点まで気にすること"
+                },
+                {
+                  "id": "C",
+                  "text": "人に強く反対すること"
+                },
+                {
+                  "id": "D",
+                  "text": "先のことを深く心配すること"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "物事をあまり気にかけないこと",
+              "hints": [
+                "身なりや周囲のことを気にしない様子です。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「無頓着」は、物事を気にかけないことです。",
+                "keyPoint": "三字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese03-q02",
+              "type": "choice",
+              "question": "「醍醐味」の意味はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "物事の最初の部分"
+                },
+                {
+                  "id": "B",
+                  "text": "物事の本当のおもしろさ・深い味わい"
+                },
+                {
+                  "id": "C",
+                  "text": "失敗したときの悔しさ"
+                },
+                {
+                  "id": "D",
+                  "text": "人に知られていない秘密"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "物事の本当のおもしろさ・深い味わい",
+              "hints": [
+                "その物事ならではの楽しさを指します。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「醍醐味」は、物事の本当のおもしろさや深い味わいです。",
+                "keyPoint": "三字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese03-q03",
+              "type": "choice",
+              "question": "「門外漢」の意味として適切なものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "門の外に立っている人"
+                },
+                {
+                  "id": "B",
+                  "text": "新しいことを始めた人"
+                },
+                {
+                  "id": "C",
+                  "text": "その分野について専門家ではない人"
+                },
+                {
+                  "id": "D",
+                  "text": "他人の意見に賛成する人"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "その分野について専門家ではない人",
+              "hints": [
+                "専門外の人を表します。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「門外漢」は、その分野の専門家でない人です。",
+                "keyPoint": "三字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese03-q04",
+              "type": "choice",
+              "question": "「無尽蔵」の意味はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "一度使うとなくなること"
+                },
+                {
+                  "id": "B",
+                  "text": "数が少なく貴重なこと"
+                },
+                {
+                  "id": "C",
+                  "text": "形が一定で変わらないこと"
+                },
+                {
+                  "id": "D",
+                  "text": "いくら取ってもなくならないこと"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "いくら取ってもなくならないこと",
+              "hints": [
+                "尽きることがない、という意味です。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「無尽蔵」は、いくら使っても尽きないほど豊富なことです。",
+                "keyPoint": "三字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese03-q05",
+              "type": "choice",
+              "question": "「立身出世」の意味として最も適切なものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "社会的に高い地位や名声を得ること"
+                },
+                {
+                  "id": "B",
+                  "text": "故郷を離れて旅をすること"
+                },
+                {
+                  "id": "C",
+                  "text": "自分の考えを人に伝えること"
+                },
+                {
+                  "id": "D",
+                  "text": "立派な家を建てること"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "社会的に高い地位や名声を得ること",
+              "hints": [
+                "社会で成功し、地位を得ることです。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「立身出世」は、世に出て高い地位や名声を得ることです。",
+                "keyPoint": "三字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese03-q06",
+              "type": "choice",
+              "question": "「太鼓判」の意味はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "強く反対する意見"
+                },
+                {
+                  "id": "B",
+                  "text": "確実であるという保証"
+                },
+                {
+                  "id": "C",
+                  "text": "大きな失敗"
+                },
+                {
+                  "id": "D",
+                  "text": "昔から伝わる決まり"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "確実であるという保証",
+              "hints": [
+                "確かだと強く認めるときに使います。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「太鼓判」は、確実であることの保証・お墨付きです。",
+                "keyPoint": "三字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ],
+          "sourcePages": [
+            34,
+            35
+          ],
+          "sourceNote": "オバケーヌStudy国語 第1回〜第5回の教材構成を参考にテレサスタディ用へ登録。問題PDF・解答PDFの該当ページを確認。"
+        },
+        {
+          "id": "japanese-04",
+          "name": "第4回 四字の熟語",
+          "lessonNumber": 4,
+          "sourceStatus": "reference-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf（対応ページ確認済み）",
+          "questions": [
+            {
+              "id": "japanese04-q01",
+              "type": "choice",
+              "question": "「疑心暗鬼」の意味として適切なものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "心を落ち着けて物事を見ること"
+                },
+                {
+                  "id": "B",
+                  "text": "疑いを晴らして安心すること"
+                },
+                {
+                  "id": "C",
+                  "text": "疑う心があると、何でも疑わしく思えること"
+                },
+                {
+                  "id": "D",
+                  "text": "暗い場所で鬼を探すこと"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "疑う心があると、何でも疑わしく思えること",
+              "hints": [
+                "疑いがあると、何でも不安に感じる心理です。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「疑心暗鬼」は、疑う心から何でも恐ろしく疑わしく思うことです。",
+                "keyPoint": "四字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese04-q02",
+              "type": "choice",
+              "question": "「無理難題」の意味はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "簡単に解決できる問題"
+                },
+                {
+                  "id": "B",
+                  "text": "誰にでもできる仕事"
+                },
+                {
+                  "id": "C",
+                  "text": "理由のないうわさ"
+                },
+                {
+                  "id": "D",
+                  "text": "実現するのが難しい、無理な要求"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "実現するのが難しい、無理な要求",
+              "hints": [
+                "相手に押しつけるには難しすぎる要求です。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「無理難題」は、実現が難しい無理な注文や要求です。",
+                "keyPoint": "四字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese04-q03",
+              "type": "choice",
+              "question": "「前途多難」の意味として最も適切なものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "これから先に多くの困難が予想されること"
+                },
+                {
+                  "id": "B",
+                  "text": "過去の失敗を忘れること"
+                },
+                {
+                  "id": "C",
+                  "text": "先の見通しが明るいこと"
+                },
+                {
+                  "id": "D",
+                  "text": "道に迷って進めないこと"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "これから先に多くの困難が予想されること",
+              "hints": [
+                "これから先の道のりに困難が多い様子です。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「前途多難」は、今後多くの困難が待ち受けていることです。",
+                "keyPoint": "四字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese04-q04",
+              "type": "choice",
+              "question": "「一触即発」の意味はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "一度触れたものがすぐに壊れること"
+                },
+                {
+                  "id": "B",
+                  "text": "少しのきっかけで重大な事態が起こりそうなこと"
+                },
+                {
+                  "id": "C",
+                  "text": "すぐに行動を始めること"
+                },
+                {
+                  "id": "D",
+                  "text": "一つの問題をすぐに解決すること"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "少しのきっかけで重大な事態が起こりそうなこと",
+              "hints": [
+                "緊張が高まり、何かのきっかけで事態が動きそうな状態です。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「一触即発」は、ちょっとしたきっかけで重大な事態になりそうなことです。",
+                "keyPoint": "四字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese04-q05",
+              "type": "choice",
+              "question": "「賛否両論」の意味として適切なものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "全員が同じ意見であること"
+                },
+                {
+                  "id": "B",
+                  "text": "意見を言う人がいないこと"
+                },
+                {
+                  "id": "C",
+                  "text": "賛成と反対の両方の意見があること"
+                },
+                {
+                  "id": "D",
+                  "text": "二つの案を順番に試すこと"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "賛成と反対の両方の意見があること",
+              "hints": [
+                "賛成する人と反対する人がいる状態です。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「賛否両論」は、賛成・反対の両方の意見があることです。",
+                "keyPoint": "四字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese04-q06",
+              "type": "choice",
+              "question": "「優柔不断」の意味はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "思い切りよく決断すること"
+                },
+                {
+                  "id": "B",
+                  "text": "人の意見をよく聞くこと"
+                },
+                {
+                  "id": "C",
+                  "text": "物事を慎重に調べること"
+                },
+                {
+                  "id": "D",
+                  "text": "決断力に欠け、なかなか決められないこと"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "決断力に欠け、なかなか決められないこと",
+              "hints": [
+                "決めるまでに迷い続ける様子です。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「優柔不断」は、ぐずぐずして決断できないことです。",
+                "keyPoint": "四字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ],
+          "sourcePages": [
+            44,
+            45
+          ],
+          "sourceNote": "オバケーヌStudy国語 第1回〜第5回の教材構成を参考にテレサスタディ用へ登録。問題PDF・解答PDFの該当ページを確認。"
+        },
+        {
+          "id": "japanese-05",
+          "name": "第5回 総合",
+          "lessonNumber": 5,
+          "sourceStatus": "reference-adapted",
+          "source": "漢字と言葉上.pdf／漢字と言葉上解答.pdf（対応ページ確認済み）",
+          "questions": [
+            {
+              "id": "japanese05-q01",
+              "type": "choice",
+              "question": "「先入観」の意味として最も適切なものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "実際に確かめる前から持っている固定的な考え"
+                },
+                {
+                  "id": "B",
+                  "text": "先に入った人の意見"
+                },
+                {
+                  "id": "C",
+                  "text": "新しい情報を集めた結果"
+                },
+                {
+                  "id": "D",
+                  "text": "物事を公平に比べた結論"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "実際に確かめる前から持っている固定的な考え",
+              "hints": [
+                "経験や確認の前にできあがった考えです。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「先入観」は、十分に確かめる前から持っている固定的な見方です。",
+                "keyPoint": "三字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese05-q02",
+              "type": "choice",
+              "question": "「金字塔」の意味として適切なものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "金属でできた大きな塔"
+                },
+                {
+                  "id": "B",
+                  "text": "後世に長く残る、すぐれた業績"
+                },
+                {
+                  "id": "C",
+                  "text": "一時的に話題になった出来事"
+                },
+                {
+                  "id": "D",
+                  "text": "お金を集めるための目標"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "後世に長く残る、すぐれた業績",
+              "hints": [
+                "歴史に残るような大きな成果を表します。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「金字塔」は、後世に残る偉大な業績のたとえです。",
+                "keyPoint": "三字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese05-q03",
+              "type": "choice",
+              "question": "「千里眼」の意味はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "千里を歩き続ける体力"
+                },
+                {
+                  "id": "B",
+                  "text": "細かな文字を読む視力"
+                },
+                {
+                  "id": "C",
+                  "text": "遠くの出来事や将来を見通す能力"
+                },
+                {
+                  "id": "D",
+                  "text": "人の心を落ち着かせる力"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "遠くの出来事や将来を見通す能力",
+              "hints": [
+                "遠くのことや、先のことを見通す力です。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「千里眼」は、遠方の出来事や将来を見通す能力です。",
+                "keyPoint": "三字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese05-q04",
+              "type": "choice",
+              "question": "「観念」の意味として文脈上適切なものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "物事を実際に観察する行為"
+                },
+                {
+                  "id": "B",
+                  "text": "人に見せるための作品"
+                },
+                {
+                  "id": "C",
+                  "text": "物事を分類する方法"
+                },
+                {
+                  "id": "D",
+                  "text": "物事について心の中に持っている考え"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "物事について心の中に持っている考え",
+              "hints": [
+                "固定的な見方や考え方を指す場合があります。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「観念」は、物事に対する考えや意識を表します。",
+                "keyPoint": "語句",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese05-q05",
+              "type": "choice",
+              "question": "「張本人」の意味はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "事件などを引き起こした中心人物"
+                },
+                {
+                  "id": "B",
+                  "text": "事件を目撃した人"
+                },
+                {
+                  "id": "C",
+                  "text": "事件を解決した人"
+                },
+                {
+                  "id": "D",
+                  "text": "事件について報告した人"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "事件などを引き起こした中心人物",
+              "hints": [
+                "出来事の原因を作った人物を指します。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「張本人」は、ある事柄を引き起こした中心人物です。",
+                "keyPoint": "三字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese05-q06",
+              "type": "choice",
+              "question": "「無人島に漂着してしまった」の「漂着」と近い意味の語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "立ち寄る"
+                },
+                {
+                  "id": "B",
+                  "text": "流れ着く"
+                },
+                {
+                  "id": "C",
+                  "text": "乗り越える"
+                },
+                {
+                  "id": "D",
+                  "text": "引き返す"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "流れ着く",
+              "hints": [
+                "水や風に流されて、ある場所にたどり着くことです。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「漂着」は、漂流して流れ着くことです。",
+                "keyPoint": "語句",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese05-q07",
+              "type": "choice",
+              "question": "「協力し合い、＿＿を重ねながら生活環境を整えた。」空欄に合う語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "思考停止"
+                },
+                {
+                  "id": "B",
+                  "text": "無理難題"
+                },
+                {
+                  "id": "C",
+                  "text": "試行錯誤"
+                },
+                {
+                  "id": "D",
+                  "text": "賛否両論"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "試行錯誤",
+              "hints": [
+                "試しながら失敗を直し、よりよい方法を探すことです。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「試行錯誤」は、試みと失敗を重ねながら解決方法を見つけることです。",
+                "keyPoint": "四字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "japanese05-q08",
+              "type": "choice",
+              "question": "「意見が分かれ、二つの派閥に分かれてしまった」状態に近い四字熟語はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "一触即発"
+                },
+                {
+                  "id": "B",
+                  "text": "一心同体"
+                },
+                {
+                  "id": "C",
+                  "text": "異口同音"
+                },
+                {
+                  "id": "D",
+                  "text": "賛否両論"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "賛否両論",
+              "hints": [
+                "賛成と反対など、異なる意見がある状態です。",
+                "言葉の意味と文脈を確かめ、似た表現との違いに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「賛否両論」は、賛成と反対の両方の意見があることです。",
+                "keyPoint": "四字熟語",
+                "wrongReason": "似た意味の語でも、使う場面や意味の細かな違いを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ],
+          "sourcePages": [
+            50,
+            51
+          ],
+          "sourceNote": "オバケーヌStudy国語 第1回〜第5回の教材構成を参考にテレサスタディ用へ登録。問題PDF・解答PDFの該当ページを確認。"
+        }
+      ]
     },
     {
       "id": "math",
