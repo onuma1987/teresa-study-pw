@@ -791,3 +791,24 @@ main#app{display:block;flex:1 1 auto;width:100%;height:auto;min-height:0;overflo
 .app-shell.on-home main#app{overflow:hidden}
 #app>.quiz-layout{height:100%;min-height:0;overflow:hidden}
 @media(max-width:760px){main#app{padding:10px 0}#app>.panel{width:100%;min-height:100%;padding:18px 14px max(24px,env(safe-area-inset-bottom));border-radius:16px}}
+
+/* V1.20: robust long-unit-list scrolling and Obakenu-style bone availability marks. */
+#app.is-scroll-page{display:block!important;flex:1 1 auto!important;min-height:0!important;height:auto!important;overflow-x:hidden!important;overflow-y:auto!important;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;touch-action:pan-y pinch-zoom}
+#app.is-scroll-page>.panel{display:flex!important;flex-direction:column;justify-content:flex-start!important;width:min(100%,1100px);height:auto!important;min-height:100%!important;max-height:none!important;margin:0 auto;overflow:visible!important;flex:none!important;box-sizing:border-box}
+#app.is-scroll-page>.panel>*{flex-shrink:0}
+#app.is-scroll-page>.panel>.actions{flex:0 0 auto;margin-top:18px;padding-bottom:max(12px,env(safe-area-inset-bottom))}
+#app.is-scroll-page .unit-list,#app.is-scroll-page .mode-list{flex:none;min-height:0}
+.unit-card{position:relative}
+.unit-bone-badge,.mode-bone-badge{position:absolute;top:8px;right:12px;width:27px;height:27px;object-fit:contain;filter:drop-shadow(0 2px 4px rgba(0,0,0,.55));z-index:2;pointer-events:none}
+.unit-card.has-bone-available,.mode.has-bone-available{border-color:#d9bd7b;box-shadow:0 0 0 1px rgba(217,189,123,.18)}
+.mode-choice{position:relative}
+
+/* V1.20: reliable scrolling for long unit lists and Obakenu-style bone marks. */
+#app.is-scroll-page{display:block!important;flex:1 1 auto!important;min-height:0!important;height:auto!important;overflow-x:hidden!important;overflow-y:auto!important;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;touch-action:pan-y pinch-zoom}
+#app.is-scroll-page>.panel{display:flex!important;flex-direction:column;justify-content:flex-start!important;width:min(100%,1100px);height:auto!important;min-height:100%!important;max-height:none!important;margin:0 auto;overflow:visible!important;flex:none!important;box-sizing:border-box}
+#app.is-scroll-page>.panel>*{flex-shrink:0}
+#app.is-scroll-page>.panel>.actions{flex:0 0 auto;margin-top:18px;padding-bottom:max(12px,env(safe-area-inset-bottom))}
+#app.is-scroll-page .unit-list,#app.is-scroll-page .mode-list{flex:none;min-height:0}
+.unit-card,.mode-choice{position:relative}
+.unit-bone-badge,.mode-bone-badge{position:absolute;top:8px;right:12px;width:27px;height:27px;object-fit:contain;filter:drop-shadow(0 2px 4px rgba(0,0,0,.55));z-index:2;pointer-events:none}
+.unit-card.has-bone-available,.mode.has-bone-available{border-color:#d9bd7b;box-shadow:0 0 0 1px rgba(217,189,123,.18)}

@@ -1,4 +1,4 @@
-const CACHE='teresa-study-pwa-v16';
+const CACHE='teresa-study-pwa-v18';
 const PREFIX='teresa-study-pwa-';
 const FILES=[
   "./app.js?v=1.18",
