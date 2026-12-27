@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1.0.7-kokugo-balanced-1-20",
+  "contentVersion": "1.0.8-social-01",
   "subjects": [
     {
       "id": "japanese",
@@ -7791,7 +7791,437 @@
     {
       "id": "social",
       "name": "社会",
-      "units": []
+      "units": [
+        {
+          "id": "social-01",
+          "name": "第1回 健康で住みよいくらし",
+          "lessonNumber": 1,
+          "sourceStatus": "reference-adapted",
+          "source": "予習シリーズ社会上.pdf／予習シリーズ社会上解答.pdf（第1回・要点チェックを参照）",
+          "questions": [
+            {
+              "id": "social01-q01",
+              "type": "choice",
+              "question": "水道水のもとになる水をたくわえ、雨水をためるはたらきをする森林を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "水源林"
+                },
+                {
+                  "id": "B",
+                  "text": "緑のダム"
+                },
+                {
+                  "id": "C",
+                  "text": "浄水場"
+                },
+                {
+                  "id": "D",
+                  "text": "下水処理場"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "緑のダム",
+              "hints": [
+                "森林が水をたくわえるはたらきに注目しましょう。",
+                "水をたくわえる森林は「緑のダム」とよばれます。"
+              ],
+              "explanation": {
+                "correctReason": "森林は雨水をたくわえ、ゆっくり川へ流すはたらきがあります。このため「緑のダム」とよばれます。",
+                "keyPoint": "水の利用とごみの処理・資源の再利用",
+                "wrongReason": "水をきれいにする施設、水を処理する施設、ごみを処理する施設の役割を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social01-q02",
+              "type": "choice",
+              "question": "水道水のもとになる水をたくわえている森林を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "人工林"
+                },
+                {
+                  "id": "B",
+                  "text": "防風林"
+                },
+                {
+                  "id": "C",
+                  "text": "水源林"
+                },
+                {
+                  "id": "D",
+                  "text": "防砂林"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "水源林",
+              "hints": [
+                "水道水の水源を守る森林です。",
+                "水源林は、水道水のもとになる水を守る森林です。"
+              ],
+              "explanation": {
+                "correctReason": "水源林は、川やダムに流れこむ水をたくわえ、水をきれいに保つうえで大切な森林です。",
+                "keyPoint": "水の利用とごみの処理・資源の再利用",
+                "wrongReason": "水をきれいにする施設、水を処理する施設、ごみを処理する施設の役割を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social01-q03",
+              "type": "choice",
+              "question": "川やダムなどから取り入れた水を、飲み水として使えるようにきれいにする施設はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "清掃工場"
+                },
+                {
+                  "id": "B",
+                  "text": "下水処理場"
+                },
+                {
+                  "id": "C",
+                  "text": "ごみ焼却場"
+                },
+                {
+                  "id": "D",
+                  "text": "浄水場"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "浄水場",
+              "hints": [
+                "水道の蛇口から出る水をつくる施設です。",
+                "浄水場は、取り入れた水をきれいにして水道水にする施設です。"
+              ],
+              "explanation": {
+                "correctReason": "浄水場では、川やダムなどから取り入れた水のよごれを取り除き、水道水をつくります。",
+                "keyPoint": "水の利用とごみの処理・資源の再利用",
+                "wrongReason": "水をきれいにする施設、水を処理する施設、ごみを処理する施設の役割を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social01-q04",
+              "type": "choice",
+              "question": "水をむだづかいしないように、使う量をできるだけ少なくすることを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "節水"
+                },
+                {
+                  "id": "B",
+                  "text": "リユース"
+                },
+                {
+                  "id": "C",
+                  "text": "リサイクル"
+                },
+                {
+                  "id": "D",
+                  "text": "再生水"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "節水",
+              "hints": [
+                "水道の水を出しっぱなしにしないことなどです。",
+                "節水は、水をむだづかいしないように使うことです。"
+              ],
+              "explanation": {
+                "correctReason": "水を大切に使い、むだづかいを減らすことを節水といいます。",
+                "keyPoint": "水の利用とごみの処理・資源の再利用",
+                "wrongReason": "水をきれいにする施設、水を処理する施設、ごみを処理する施設の役割を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social01-q05",
+              "type": "choice",
+              "question": "家庭や工場などから出たよごれた水を処理して、川や海に流せるようにする施設はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "浄水場"
+                },
+                {
+                  "id": "B",
+                  "text": "水源林"
+                },
+                {
+                  "id": "C",
+                  "text": "ダム"
+                },
+                {
+                  "id": "D",
+                  "text": "下水処理場"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "下水処理場",
+              "hints": [
+                "飲み水をつくる施設ではなく、使ったあとの水を処理します。",
+                "下水処理場は、使ってよごれた水をきれいにする施設です。"
+              ],
+              "explanation": {
+                "correctReason": "下水処理場では、家庭や工場などから出たよごれた水を処理します。",
+                "keyPoint": "水の利用とごみの処理・資源の再利用",
+                "wrongReason": "水をきれいにする施設、水を処理する施設、ごみを処理する施設の役割を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social01-q06",
+              "type": "choice",
+              "question": "処理した水を再び利用する水を「再生水」といいます。再生水の利用例として適切な組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "飲み水・料理用の水"
+                },
+                {
+                  "id": "B",
+                  "text": "トイレの洗浄水・噴水の水"
+                },
+                {
+                  "id": "C",
+                  "text": "水源林の水・雨水"
+                },
+                {
+                  "id": "D",
+                  "text": "海水浴場の水・魚の養殖"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "トイレの洗浄水・噴水の水",
+              "hints": [
+                "そのまま飲む水ではなく、用途を限って再利用します。",
+                "再生水は、トイレの洗浄水や噴水の水などに利用されます。"
+              ],
+              "explanation": {
+                "correctReason": "下水処理場などで処理した水は、再生水としてトイレの洗浄水や噴水などに利用されることがあります。",
+                "keyPoint": "水の利用とごみの処理・資源の再利用",
+                "wrongReason": "水をきれいにする施設、水を処理する施設、ごみを処理する施設の役割を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social01-q07",
+              "type": "choice",
+              "question": "使い終わったものを、資源としてもう一度原料などに利用することを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "リユース"
+                },
+                {
+                  "id": "B",
+                  "text": "節水"
+                },
+                {
+                  "id": "C",
+                  "text": "リサイクル"
+                },
+                {
+                  "id": "D",
+                  "text": "焼却"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "リサイクル",
+              "hints": [
+                "ペットボトルを回収して新しい製品の材料にする例があります。",
+                "リサイクルは、資源を再び原料などとして利用することです。"
+              ],
+              "explanation": {
+                "correctReason": "リサイクルは、使い終わったものを資源として再び利用することです。",
+                "keyPoint": "水の利用とごみの処理・資源の再利用",
+                "wrongReason": "水をきれいにする施設、水を処理する施設、ごみを処理する施設の役割を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social01-q08",
+              "type": "choice",
+              "question": "リサイクルの対象となるものの例として、教科書で取り上げられているものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ペットボトル"
+                },
+                {
+                  "id": "B",
+                  "text": "生ごみだけ"
+                },
+                {
+                  "id": "C",
+                  "text": "使い捨てカイロだけ"
+                },
+                {
+                  "id": "D",
+                  "text": "食べ残し"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ペットボトル",
+              "hints": [
+                "飲み終わった容器を分別して回収する例です。",
+                "ペットボトルは、分別回収してリサイクルできる資源です。"
+              ],
+              "explanation": {
+                "correctReason": "ペットボトルは分別して回収し、資源としてリサイクルすることができます。",
+                "keyPoint": "水の利用とごみの処理・資源の再利用",
+                "wrongReason": "水をきれいにする施設、水を処理する施設、ごみを処理する施設の役割を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social01-q09",
+              "type": "choice",
+              "question": "家庭などから出たごみを燃やすなどして処理する施設はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "浄水場"
+                },
+                {
+                  "id": "B",
+                  "text": "清掃工場"
+                },
+                {
+                  "id": "C",
+                  "text": "水源林"
+                },
+                {
+                  "id": "D",
+                  "text": "ダム"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "清掃工場",
+              "hints": [
+                "水をきれいにする施設ではなく、ごみを処理する施設です。",
+                "清掃工場は、ごみを処理する施設です。"
+              ],
+              "explanation": {
+                "correctReason": "清掃工場では、集められたごみを焼却するなどして処理します。",
+                "keyPoint": "水の利用とごみの処理・資源の再利用",
+                "wrongReason": "水をきれいにする施設、水を処理する施設、ごみを処理する施設の役割を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social01-q10",
+              "type": "choice",
+              "question": "まだ使えるものを、形を大きく変えずにくり返し使うことを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "リサイクル"
+                },
+                {
+                  "id": "B",
+                  "text": "節水"
+                },
+                {
+                  "id": "C",
+                  "text": "焼却"
+                },
+                {
+                  "id": "D",
+                  "text": "リユース"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "リユース",
+              "hints": [
+                "ものをそのまま、または少し手入れして再び使います。",
+                "リユースは、まだ使えるものをくり返し使うことです。"
+              ],
+              "explanation": {
+                "correctReason": "リユースは、ものをくり返し使うことです。資源として原料に戻すリサイクルとは区別します。",
+                "keyPoint": "水の利用とごみの処理・資源の再利用",
+                "wrongReason": "水をきれいにする施設、水を処理する施設、ごみを処理する施設の役割を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
