@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1.0.8-social-01",
+  "contentVersion": "1.0.12-social-05",
   "subjects": [
     {
       "id": "japanese",
@@ -8217,6 +8217,1722 @@
               "important": true,
               "sourceQuestionNumber": 10,
               "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "social-02",
+          "name": "第2回 ものを売る仕事",
+          "lessonNumber": 2,
+          "sourceStatus": "reference-adapted",
+          "source": "予習シリーズ社会上.pdf pp.15–21／予習シリーズ社会上解答.pdf p.4–5（第2回・要点チェックを参照）",
+          "questions": [
+            {
+              "id": "social02-q01",
+              "type": "choice",
+              "question": "スーパーの入口近くに、季節ごとの野菜やくだものを並べるのはなぜですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "季節によって旬の食べ物が変わり、お客さんの目を引くため"
+                },
+                {
+                  "id": "B",
+                  "text": "冷蔵庫を使わずに保存できるため"
+                },
+                {
+                  "id": "C",
+                  "text": "値段を必ず同じにするため"
+                },
+                {
+                  "id": "D",
+                  "text": "野菜を調理してから売るため"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "季節によって旬の食べ物が変わり、お客さんの目を引くため",
+              "hints": [
+                "旬の食べ物と売り場の工夫に注目しましょう。",
+                "季節によって旬の野菜やくだものが変わります。入口付近に並べることで、季節感を伝え、お客さんの関心を引く工夫です。"
+              ],
+              "explanation": {
+                "correctReason": "季節によって旬の野菜やくだものが変わります。入口付近に並べることで、季節感を伝え、お客さんの関心を引く工夫です。",
+                "keyPoint": "ものを売る仕事と、商品が店に届くまでの流通、店の工夫",
+                "wrongReason": "用語の意味と、店や商品の役割を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "要点チェック・本文",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social02-q02",
+              "type": "choice",
+              "question": "地元でとれた野菜などを、地元の店で売り、地元の人が食べることを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "産地直送"
+                },
+                {
+                  "id": "B",
+                  "text": "地産地消"
+                },
+                {
+                  "id": "C",
+                  "text": "大量生産"
+                },
+                {
+                  "id": "D",
+                  "text": "輸入"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "地産地消",
+              "hints": [
+                "地産地消に注目しましょう。",
+                "地産地消は、地域で生産されたものを、その地域で消費する取り組みです。地元の農家と消費者の結びつきが強くなります。"
+              ],
+              "explanation": {
+                "correctReason": "地産地消は、地域で生産されたものを、その地域で消費する取り組みです。地元の農家と消費者の結びつきが強くなります。",
+                "keyPoint": "ものを売る仕事と、商品が店に届くまでの流通、店の工夫",
+                "wrongReason": "用語の意味と、店や商品の役割を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "要点チェック・本文",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social02-q03",
+              "type": "choice",
+              "question": "農家でつくられた野菜などが、多くの場合、スーパーに届くまでに運ばれる場所はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "清掃工場"
+                },
+                {
+                  "id": "B",
+                  "text": "浄水場"
+                },
+                {
+                  "id": "C",
+                  "text": "市場"
+                },
+                {
+                  "id": "D",
+                  "text": "郵便局"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "市場",
+              "hints": [
+                "商品の流通に注目しましょう。",
+                "多くの農産物は、農家から市場へ運ばれ、そこで店の人が必要な量を仕入れます。産地から店へ直接届けられる場合もあります。"
+              ],
+              "explanation": {
+                "correctReason": "多くの農産物は、農家から市場へ運ばれ、そこで店の人が必要な量を仕入れます。産地から店へ直接届けられる場合もあります。",
+                "keyPoint": "ものを売る仕事と、商品が店に届くまでの流通、店の工夫",
+                "wrongReason": "用語の意味と、店や商品の役割を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "要点チェック・本文",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social02-q04",
+              "type": "choice",
+              "question": "肉や魚などを新鮮な状態で売るために、スーパーで使われる設備はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "暖房器具"
+                },
+                {
+                  "id": "B",
+                  "text": "乾燥機"
+                },
+                {
+                  "id": "C",
+                  "text": "電子レンジ"
+                },
+                {
+                  "id": "D",
+                  "text": "冷蔵ケース"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "冷蔵ケース",
+              "hints": [
+                "商品の保存と販売に注目しましょう。",
+                "肉や魚などは低い温度で保存する必要があります。スーパーでは冷蔵ケースなどを使って鮮度を保ちます。"
+              ],
+              "explanation": {
+                "correctReason": "肉や魚などは低い温度で保存する必要があります。スーパーでは冷蔵ケースなどを使って鮮度を保ちます。",
+                "keyPoint": "ものを売る仕事と、商品が店に届くまでの流通、店の工夫",
+                "wrongReason": "用語の意味と、店や商品の役割を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "要点チェック・本文",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social02-q05",
+              "type": "choice",
+              "question": "家族の人数や買う量に合わせて、野菜や肉などをさまざまな大きさ・量で売る工夫は、何のためですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "必要な量を買ってもらうため"
+                },
+                {
+                  "id": "B",
+                  "text": "すべての商品を同じ値段にするため"
+                },
+                {
+                  "id": "C",
+                  "text": "商品を長期間保存するため"
+                },
+                {
+                  "id": "D",
+                  "text": "店員の仕事をなくすため"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "必要な量を買ってもらうため",
+              "hints": [
+                "スーパーの販売の工夫に注目しましょう。",
+                "家族の人数や買う量は人によって違います。大きさや量を変えて販売することで、必要な分だけ買いやすくなります。"
+              ],
+              "explanation": {
+                "correctReason": "家族の人数や買う量は人によって違います。大きさや量を変えて販売することで、必要な分だけ買いやすくなります。",
+                "keyPoint": "ものを売る仕事と、商品が店に届くまでの流通、店の工夫",
+                "wrongReason": "用語の意味と、店や商品の役割を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "要点チェック・本文",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social02-q06",
+              "type": "choice",
+              "question": "車いすの人やベビーカーを使う人も通りやすいように、通路を広くしたり段差をなくしたりする工夫を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "リサイクル"
+                },
+                {
+                  "id": "B",
+                  "text": "地産地消"
+                },
+                {
+                  "id": "C",
+                  "text": "バリアフリー"
+                },
+                {
+                  "id": "D",
+                  "text": "セルフレジ"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "バリアフリー",
+              "hints": [
+                "バリアフリーに注目しましょう。",
+                "バリアフリーは、高齢者や障害のある人などが生活や移動をしやすくなるよう、障壁を取り除く工夫です。"
+              ],
+              "explanation": {
+                "correctReason": "バリアフリーは、高齢者や障害のある人などが生活や移動をしやすくなるよう、障壁を取り除く工夫です。",
+                "keyPoint": "ものを売る仕事と、商品が店に届くまでの流通、店の工夫",
+                "wrongReason": "用語の意味と、店や商品の役割を整理しましょう。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "要点チェック・本文",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social02-q07",
+              "type": "choice",
+              "question": "食品のラベルに書かれている「消費期限」は、主に何を示していますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "商品の産地"
+                },
+                {
+                  "id": "B",
+                  "text": "安全に食べられる期限"
+                },
+                {
+                  "id": "C",
+                  "text": "商品の重さ"
+                },
+                {
+                  "id": "D",
+                  "text": "加工した会社"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "安全に食べられる期限",
+              "hints": [
+                "食品表示に注目しましょう。",
+                "消費期限は、表示された保存方法を守った場合に、安全に食べられる期限を示します。賞味期限とは意味が異なります。"
+              ],
+              "explanation": {
+                "correctReason": "消費期限は、表示された保存方法を守った場合に、安全に食べられる期限を示します。賞味期限とは意味が異なります。",
+                "keyPoint": "ものを売る仕事と、商品が店に届くまでの流通、店の工夫",
+                "wrongReason": "用語の意味と、店や商品の役割を整理しましょう。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "要点チェック・本文",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social02-q08",
+              "type": "choice",
+              "question": "食品のラベルから確認できる情報の組み合わせとして正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "天気と気温"
+                },
+                {
+                  "id": "B",
+                  "text": "店員の人数と営業時間"
+                },
+                {
+                  "id": "C",
+                  "text": "買った人の住所と氏名"
+                },
+                {
+                  "id": "D",
+                  "text": "産地や保存方法"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "産地や保存方法",
+              "hints": [
+                "食品表示に注目しましょう。",
+                "食品のラベルには、産地、保存方法、消費期限・賞味期限、内容量など、商品を選ぶための情報が表示されています。"
+              ],
+              "explanation": {
+                "correctReason": "食品のラベルには、産地、保存方法、消費期限・賞味期限、内容量など、商品を選ぶための情報が表示されています。",
+                "keyPoint": "ものを売る仕事と、商品が店に届くまでの流通、店の工夫",
+                "wrongReason": "用語の意味と、店や商品の役割を整理しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "要点チェック・本文",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social02-q09",
+              "type": "choice",
+              "question": "コンビニエンスストアの特徴として、教科書の説明に合うものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "多くの店が長い時間営業し、食品や日用品などを売る"
+                },
+                {
+                  "id": "B",
+                  "text": "専門の商品だけを扱い、営業時間が短い"
+                },
+                {
+                  "id": "C",
+                  "text": "野菜や魚を市場で卸売りする"
+                },
+                {
+                  "id": "D",
+                  "text": "商品を製造する工場である"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "多くの店が長い時間営業し、食品や日用品などを売る",
+              "hints": [
+                "さまざまな店に注目しましょう。",
+                "コンビニエンスストアは、食品や雑誌、日用品などを扱い、長時間営業する店が多いのが特徴です。宅配便やATMなどのサービスを行う店もあります。"
+              ],
+              "explanation": {
+                "correctReason": "コンビニエンスストアは、食品や雑誌、日用品などを扱い、長時間営業する店が多いのが特徴です。宅配便やATMなどのサービスを行う店もあります。",
+                "keyPoint": "ものを売る仕事と、商品が店に届くまでの流通、店の工夫",
+                "wrongReason": "用語の意味と、店や商品の役割を整理しましょう。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "要点チェック・本文",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social02-q10",
+              "type": "choice",
+              "question": "商店街の特徴として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "一つの大型店の中にすべての店が集まる"
+                },
+                {
+                  "id": "B",
+                  "text": "同じ種類の商品だけを売る"
+                },
+                {
+                  "id": "C",
+                  "text": "店が集まった地域や通りで、専門店などが多い"
+                },
+                {
+                  "id": "D",
+                  "text": "必ず24時間営業している"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "店が集まった地域や通りで、専門店などが多い",
+              "hints": [
+                "さまざまな店に注目しましょう。",
+                "商店街は、店が集まっている地域や通りです。魚屋、肉屋、文房具店など、専門店が多く、買い物以外に店の人との会話もできます。"
+              ],
+              "explanation": {
+                "correctReason": "商店街は、店が集まっている地域や通りです。魚屋、肉屋、文房具店など、専門店が多く、買い物以外に店の人との会話もできます。",
+                "keyPoint": "ものを売る仕事と、商品が店に届くまでの流通、店の工夫",
+                "wrongReason": "用語の意味と、店や商品の役割を整理しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "要点チェック・本文",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "social-03",
+          "name": "第3回 昔のくらしと今のくらし",
+          "lessonNumber": 3,
+          "sourceStatus": "reference-adapted",
+          "source": "予習シリーズ社会上.pdf（第3回・本文23～29ページ）／予習シリーズ社会上解答.pdf（第3回・要点チェック）を参照",
+          "questions": [
+            {
+              "id": "social03-q01",
+              "type": "choice",
+              "question": "昔の家で、火を使って煮炊きをしたり、暖をとったり、家族が集まったりする場所はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "いろり"
+                },
+                {
+                  "id": "B",
+                  "text": "かまど"
+                },
+                {
+                  "id": "C",
+                  "text": "囲炉裏のない台所"
+                },
+                {
+                  "id": "D",
+                  "text": "水道"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "いろり",
+              "hints": [
+                "昔の家の床に設けられ、火をたく場所です。",
+                "本文の説明と、昔と今の道具・機械の役割の違いを確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "いろりは調理だけでなく、暖房や照明、家族が集まる場所としても使われました。",
+                "keyPoint": "昔のくらしと今のくらしの変化",
+                "wrongReason": "昔の道具や設備は、調理・暖房・照明など複数の役割をもつことがあります。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "要点チェック・本文確認",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social03-q02",
+              "type": "choice",
+              "question": "昔、洗濯をするときに水をくみ上げるために使われた設備はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "水道管"
+                },
+                {
+                  "id": "B",
+                  "text": "井戸"
+                },
+                {
+                  "id": "C",
+                  "text": "浄水場"
+                },
+                {
+                  "id": "D",
+                  "text": "下水処理場"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "井戸",
+              "hints": [
+                "水道が普及する前は、地下水をくみ上げて使うことがありました。",
+                "本文の説明と、昔と今の道具・機械の役割の違いを確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "井戸は、地下水をくみ上げて生活用水として利用する設備です。",
+                "keyPoint": "昔のくらしと今のくらしの変化",
+                "wrongReason": "水をくみ上げる設備と、水をきれいにする施設を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "要点チェック・本文確認",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social03-q03",
+              "type": "choice",
+              "question": "昔、洗濯板を使った洗濯と比べて、電気洗濯機が広まることで変わったことはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "水を使わずに洗えるようになった"
+                },
+                {
+                  "id": "B",
+                  "text": "衣服を洗う必要がなくなった"
+                },
+                {
+                  "id": "C",
+                  "text": "洗濯にかかる時間や手間が減った"
+                },
+                {
+                  "id": "D",
+                  "text": "洗濯物を手でしぼる作業が必ず増えた"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "洗濯にかかる時間や手間が減った",
+              "hints": [
+                "電気洗濯機は、洗う作業を機械で行えるようにしました。",
+                "本文の説明と、昔と今の道具・機械の役割の違いを確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "電気洗濯機の普及によって、洗濯の時間や手間が減り、生活にゆとりが生まれました。",
+                "keyPoint": "昔のくらしと今のくらしの変化",
+                "wrongReason": "機械の普及によって、家事の方法や必要な時間がどう変化したかを考えましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "要点チェック・本文確認",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social03-q04",
+              "type": "choice",
+              "question": "昔の電話と比べた現在の携帯電話の特徴として、本文に合うものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "電話線につながっていないと使えない"
+                },
+                {
+                  "id": "B",
+                  "text": "遠くの人とは連絡できない"
+                },
+                {
+                  "id": "C",
+                  "text": "決められた場所でしか使えない"
+                },
+                {
+                  "id": "D",
+                  "text": "会話だけでなく、インターネットも利用できる"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "会話だけでなく、インターネットも利用できる",
+              "hints": [
+                "携帯電話は持ち歩いて使える通信機器です。",
+                "本文の説明と、昔と今の道具・機械の役割の違いを確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "現在の携帯電話は、会話だけでなくインターネットを利用することもできます。",
+                "keyPoint": "昔のくらしと今のくらしの変化",
+                "wrongReason": "昔の固定電話と現在の携帯電話の機能の違いに注目しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "要点チェック・本文確認",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social03-q05",
+              "type": "choice",
+              "question": "ラジオやテレビの役割として、本文に書かれているものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "多くの人に一度に情報を伝える"
+                },
+                {
+                  "id": "B",
+                  "text": "一人だけに情報を伝える"
+                },
+                {
+                  "id": "C",
+                  "text": "水をきれいにする"
+                },
+                {
+                  "id": "D",
+                  "text": "電気をためておく"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "多くの人に一度に情報を伝える",
+              "hints": [
+                "同じ放送を多くの人が受け取ることができます。",
+                "本文の説明と、昔と今の道具・機械の役割の違いを確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "ラジオやテレビは、多くの人に一度に情報を伝えることができる機械です。",
+                "keyPoint": "昔のくらしと今のくらしの変化",
+                "wrongReason": "通信機器と、家事や生活を支える機械の役割を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "要点チェック・本文確認",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social03-q06",
+              "type": "choice",
+              "question": "インターネットなどを通じて、名前や住所、電話番号など個人を特定できる情報がもれることを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "情報の再利用"
+                },
+                {
+                  "id": "B",
+                  "text": "個人情報の漏えい"
+                },
+                {
+                  "id": "C",
+                  "text": "情報の節約"
+                },
+                {
+                  "id": "D",
+                  "text": "情報の放送"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "個人情報の漏えい",
+              "hints": [
+                "本人を特定できる情報が、本人の意図しないところへ伝わることです。",
+                "本文の説明と、昔と今の道具・機械の役割の違いを確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "名前・住所・電話番号などは個人情報です。これらが外部にもれることに注意が必要です。",
+                "keyPoint": "昔のくらしと今のくらしの変化",
+                "wrongReason": "便利さだけでなく、情報を扱うときの危険や注意点も確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "要点チェック・本文確認",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social03-q07",
+              "type": "choice",
+              "question": "インターネットを利用するときの注意として、本文の内容に合うものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "知らない人からの連絡には必ず返信する"
+                },
+                {
+                  "id": "B",
+                  "text": "住所や電話番号を誰にでも伝える"
+                },
+                {
+                  "id": "C",
+                  "text": "知らない人からの連絡に注意し、個人情報をむやみに伝えない"
+                },
+                {
+                  "id": "D",
+                  "text": "情報の正しさを確かめずに広める"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "知らない人からの連絡に注意し、個人情報をむやみに伝えない",
+              "hints": [
+                "相手や情報の内容を確かめることが大切です。",
+                "本文の説明と、昔と今の道具・機械の役割の違いを確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "インターネットでは、個人情報の流出や不適切な情報利用を防ぐため、相手や情報の扱いに注意します。",
+                "keyPoint": "昔のくらしと今のくらしの変化",
+                "wrongReason": "インターネットの便利さと、利用時に気をつける点を両方押さえましょう。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "要点チェック・本文確認",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social03-q08",
+              "type": "choice",
+              "question": "電気洗濯機・電気冷蔵庫・白黒テレビが、1960年代ごろに「あこがれの家庭用電気製品」とよばれた理由に最も関係するものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "電気を使わずに動いた"
+                },
+                {
+                  "id": "B",
+                  "text": "すべての家庭で昔から使われていた"
+                },
+                {
+                  "id": "C",
+                  "text": "食料や衣服を作る工場だけで使われた"
+                },
+                {
+                  "id": "D",
+                  "text": "家庭に電気製品が広まり、暮らしが便利になった"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "家庭に電気製品が広まり、暮らしが便利になった",
+              "hints": [
+                "当時、これらの電気製品は多くの人が手に入れたいと考えるものでした。",
+                "本文の説明と、昔と今の道具・機械の役割の違いを確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "電気洗濯機・電気冷蔵庫・白黒テレビは、家庭の暮らしを大きく変える製品として広まりました。",
+                "keyPoint": "昔のくらしと今のくらしの変化",
+                "wrongReason": "家電製品の普及と、人々の生活の変化を結びつけて考えましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "要点チェック・本文確認",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social03-q09",
+              "type": "choice",
+              "question": "発電所でつくられた電気を、家庭や工場などへ送るために使われるものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "送電線"
+                },
+                {
+                  "id": "B",
+                  "text": "水道管"
+                },
+                {
+                  "id": "C",
+                  "text": "下水管"
+                },
+                {
+                  "id": "D",
+                  "text": "ガス管"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "送電線",
+              "hints": [
+                "電気を遠くまで運ぶための線です。",
+                "本文の説明と、昔と今の道具・機械の役割の違いを確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "発電所でつくられた電気は、送電線などを通って家庭や工場へ送られます。",
+                "keyPoint": "昔のくらしと今のくらしの変化",
+                "wrongReason": "電気をつくる場所と、電気を運ぶ設備の役割を区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "要点チェック・本文確認",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social03-q10",
+              "type": "choice",
+              "question": "電気をつくる方法のうち、ダムに水をためて水が落ちる力を利用する発電はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "火力発電"
+                },
+                {
+                  "id": "B",
+                  "text": "水力発電"
+                },
+                {
+                  "id": "C",
+                  "text": "原子力発電"
+                },
+                {
+                  "id": "D",
+                  "text": "太陽光発電"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "水力発電",
+              "hints": [
+                "水の流れや落ちる力を利用します。",
+                "本文の説明と、昔と今の道具・機械の役割の違いを確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "水力発電は、水が落ちる力で発電機を回して電気をつくります。",
+                "keyPoint": "昔のくらしと今のくらしの変化",
+                "wrongReason": "発電方法ごとに、利用するエネルギー源を整理しましょう。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "要点チェック・本文確認",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "social-04",
+          "name": "第4回 地図の見方",
+          "lessonNumber": 4,
+          "sourceStatus": "reference-adapted",
+          "source": "予習シリーズ社会上.pdf pp.31–35（第7回「地図の見方(1)」・第8回「地図の見方(2)」）／予習シリーズ社会上解答.pdf p.6（第7回・第8回の要点チェックと解説）を参照",
+          "questions": [
+            {
+              "id": "social04-q01",
+              "type": "choice",
+              "question": "地図で、東・西・南・北のように、基本となる方向を何といいますか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "地図記号"
+                },
+                {
+                  "id": "A",
+                  "text": "方位"
+                },
+                {
+                  "id": "D",
+                  "text": "等高線"
+                },
+                {
+                  "id": "B",
+                  "text": "縮尺"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "方位",
+              "hints": [
+                "地図の上では、ふつう北が上になることも覚えておきましょう。",
+                "地図の約束や本文の説明を思い出して、選択肢を比べましょう。"
+              ],
+              "explanation": {
+                "correctReason": "東西南北など、地図上で方向を示すものを方位といいます。",
+                "keyPoint": "方位",
+                "wrongReason": "地図の約束や記号、縮尺・等高線の意味を確認し、問題で問われている内容と結びつけましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social04-q02",
+              "type": "choice",
+              "question": "地図を読むとき、方位記号がない場合、地図の上側はふつうどの方角ですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "西"
+                },
+                {
+                  "id": "B",
+                  "text": "北"
+                },
+                {
+                  "id": "A",
+                  "text": "南"
+                },
+                {
+                  "id": "C",
+                  "text": "東"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "北",
+              "hints": [
+                "地図は、特別な表示がなければ北を上にしてつくられています。",
+                "地図の約束や本文の説明を思い出して、選択肢を比べましょう。"
+              ],
+              "explanation": {
+                "correctReason": "地図はふつう、上が北、下が南、右が東、左が西です。",
+                "keyPoint": "地図の約束",
+                "wrongReason": "地図の約束や記号、縮尺・等高線の意味を確認し、問題で問われている内容と結びつけましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social04-q03",
+              "type": "choice",
+              "question": "地形図で、土地の利用や建物などを表す決められた印を何といいますか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "縮尺"
+                },
+                {
+                  "id": "D",
+                  "text": "方位"
+                },
+                {
+                  "id": "C",
+                  "text": "地図記号"
+                },
+                {
+                  "id": "A",
+                  "text": "等高線"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "地図記号",
+              "hints": [
+                "田・畑・学校・病院などを、決まった形で表します。",
+                "地図の約束や本文の説明を思い出して、選択肢を比べましょう。"
+              ],
+              "explanation": {
+                "correctReason": "地図記号は、土地の利用や建物などを地図上で表すための記号です。",
+                "keyPoint": "地図記号",
+                "wrongReason": "地図の約束や記号、縮尺・等高線の意味を確認し、問題で問われている内容と結びつけましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social04-q04",
+              "type": "choice",
+              "question": "地図記号で、病院を表すものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "市役所"
+                },
+                {
+                  "id": "C",
+                  "text": "寺院"
+                },
+                {
+                  "id": "B",
+                  "text": "神社"
+                },
+                {
+                  "id": "D",
+                  "text": "病院"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "病院",
+              "hints": [
+                "病院の記号は、十字の形をもとにした記号です。",
+                "地図の約束や本文の説明を思い出して、選択肢を比べましょう。"
+              ],
+              "explanation": {
+                "correctReason": "地図記号には病院を表す記号があります。市役所・神社・寺院などの記号と区別しましょう。",
+                "keyPoint": "地図記号",
+                "wrongReason": "地図の約束や記号、縮尺・等高線の意味を確認し、問題で問われている内容と結びつけましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social04-q05",
+              "type": "choice",
+              "question": "縮尺1:25000の地形図で、地図上の長さが3cmのとき、実際の距離は何mですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "500m"
+                },
+                {
+                  "id": "A",
+                  "text": "750m"
+                },
+                {
+                  "id": "D",
+                  "text": "1000m"
+                },
+                {
+                  "id": "B",
+                  "text": "250m"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "750m",
+              "hints": [
+                "3cmに25000をかけて実際の長さをcmで求め、mに直します。",
+                "地図の約束や本文の説明を思い出して、選択肢を比べましょう。"
+              ],
+              "explanation": {
+                "correctReason": "3cm×25000=75000cmです。100cm=1mなので750mです。",
+                "keyPoint": "縮尺と実際の距離",
+                "wrongReason": "地図の約束や記号、縮尺・等高線の意味を確認し、問題で問われている内容と結びつけましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social04-q06",
+              "type": "choice",
+              "question": "縮尺1:25000の地形図で、等高線はふつう何mごとに引かれていますか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "50m"
+                },
+                {
+                  "id": "B",
+                  "text": "5m"
+                },
+                {
+                  "id": "A",
+                  "text": "20m"
+                },
+                {
+                  "id": "C",
+                  "text": "10m"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "10m",
+              "hints": [
+                "縮尺1:50000の地形図では20mごとです。",
+                "地図の約束や本文の説明を思い出して、選択肢を比べましょう。"
+              ],
+              "explanation": {
+                "correctReason": "縮尺1:25000の地形図では、等高線は10mごとに引かれています。",
+                "keyPoint": "等高線の間隔",
+                "wrongReason": "地図の約束や記号、縮尺・等高線の意味を確認し、問題で問われている内容と結びつけましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social04-q07",
+              "type": "choice",
+              "question": "等高線とは、どのような線ですか。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "海面から同じ高さの地点を結んだ線"
+                },
+                {
+                  "id": "D",
+                  "text": "同じ距離の地点を結んだ線"
+                },
+                {
+                  "id": "C",
+                  "text": "同じ方角の地点を結んだ線"
+                },
+                {
+                  "id": "A",
+                  "text": "同じ土地利用の場所を結んだ線"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "海面から同じ高さの地点を結んだ線",
+              "hints": [
+                "「高さ」が同じ地点を結びます。",
+                "地図の約束や本文の説明を思い出して、選択肢を比べましょう。"
+              ],
+              "explanation": {
+                "correctReason": "等高線は、海面から同じ高さの地点を結んだ線です。地形の高さや形を読み取れます。",
+                "keyPoint": "等高線",
+                "wrongReason": "地図の約束や記号、縮尺・等高線の意味を確認し、問題で問われている内容と結びつけましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social04-q08",
+              "type": "choice",
+              "question": "等高線の間隔がせまい場所は、土地の傾きがどうなっていますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ゆるやか"
+                },
+                {
+                  "id": "C",
+                  "text": "一定ではない"
+                },
+                {
+                  "id": "B",
+                  "text": "平ら"
+                },
+                {
+                  "id": "D",
+                  "text": "急"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "急",
+              "hints": [
+                "短い距離で高さが大きく変化する場所です。",
+                "地図の約束や本文の説明を思い出して、選択肢を比べましょう。"
+              ],
+              "explanation": {
+                "correctReason": "等高線の間隔がせまいところは傾きが急で、広いところは傾きがゆるやかです。",
+                "keyPoint": "地形の傾き",
+                "wrongReason": "地図の約束や記号、縮尺・等高線の意味を確認し、問題で問われている内容と結びつけましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social04-q09",
+              "type": "choice",
+              "question": "電子版の地形図の特徴として、本文で説明されているものはどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "方位を表示できない"
+                },
+                {
+                  "id": "A",
+                  "text": "新しい情報をすぐに地図へ反映できる"
+                },
+                {
+                  "id": "D",
+                  "text": "拡大して見ることができない"
+                },
+                {
+                  "id": "B",
+                  "text": "紙の地図より必ず縮尺が小さい"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "新しい情報をすぐに地図へ反映できる",
+              "hints": [
+                "情報の更新や画面上での拡大ができる点が紹介されています。",
+                "地図の約束や本文の説明を思い出して、選択肢を比べましょう。"
+              ],
+              "explanation": {
+                "correctReason": "電子版の地形図は、新しい情報をすぐに反映でき、画面上で大きくして見ることもできます。",
+                "keyPoint": "電子版の地形図",
+                "wrongReason": "地図の約束や記号、縮尺・等高線の意味を確認し、問題で問われている内容と結びつけましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social04-q10",
+              "type": "choice",
+              "question": "スマートフォンの地図で、現在地を知るために利用するものはどれですか。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "縮尺"
+                },
+                {
+                  "id": "B",
+                  "text": "地図記号"
+                },
+                {
+                  "id": "A",
+                  "text": "等高線"
+                },
+                {
+                  "id": "C",
+                  "text": "人工衛星からの電波"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "人工衛星からの電波",
+              "hints": [
+                "スマートフォンが人工衛星からの電波を受信して位置を確かめます。",
+                "地図の約束や本文の説明を思い出して、選択肢を比べましょう。"
+              ],
+              "explanation": {
+                "correctReason": "本文では、人工衛星からの電波を受信することで、自分のいる場所がわかる機能を説明しています。",
+                "keyPoint": "インターネットの地図",
+                "wrongReason": "地図の約束や記号、縮尺・等高線の意味を確認し、問題で問われている内容と結びつけましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "social-05",
+          "name": "第5回 あたたかい地方と寒い地方のくらし",
+          "lessonNumber": 5,
+          "sourceStatus": "reference-adapted",
+          "source": "予習シリーズ社会上.pdf pp.39–45（第9回「一年中あたたかい地方のくらし」・第11回「寒さのきびしい地方のくらし」）／予習シリーズ社会上解答.pdf p.7（第11回の要点チェック・解説）を参照",
+          "questions": [
+            {
+              "id": "social05-q01",
+              "type": "choice",
+              "question": "沖縄県は、日本列島のどのあたりに位置していますか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "本州の中央部"
+                },
+                {
+                  "id": "A",
+                  "text": "南西諸島の南西部"
+                },
+                {
+                  "id": "D",
+                  "text": "四国の南部"
+                },
+                {
+                  "id": "B",
+                  "text": "北海道の北東部"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "南西諸島の南西部",
+              "hints": [
+                "地図で日本列島の南西側を確認しましょう。",
+                "本文の説明と、地域の気候・産業・くらしの関係を整理して選びましょう。"
+              ],
+              "explanation": {
+                "correctReason": "沖縄県は日本列島の南西のはしにある南西諸島に含まれます。",
+                "keyPoint": "沖縄の位置",
+                "wrongReason": "地域ごとの気候や自然条件に合わせたくらし・農業の工夫を確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social05-q02",
+              "type": "choice",
+              "question": "沖縄県の県庁所在地はどこですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "宮古島市"
+                },
+                {
+                  "id": "A",
+                  "text": "石垣市"
+                },
+                {
+                  "id": "D",
+                  "text": "名護市"
+                },
+                {
+                  "id": "B",
+                  "text": "那覇市"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "那覇市",
+              "hints": [
+                "県庁所在地の名前を地図と本文で確認しましょう。",
+                "本文の説明と、地域の気候・産業・くらしの関係を整理して選びましょう。"
+              ],
+              "explanation": {
+                "correctReason": "沖縄県の県庁所在地は那覇市です。",
+                "keyPoint": "県庁所在地",
+                "wrongReason": "地域ごとの気候や自然条件に合わせたくらし・農業の工夫を確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social05-q03",
+              "type": "choice",
+              "question": "沖縄の気候の特徴として、正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "冬も比較的あたたかく、台風や梅雨の影響で雨が多い"
+                },
+                {
+                  "id": "A",
+                  "text": "一年中気温が低く、雪が多い"
+                },
+                {
+                  "id": "D",
+                  "text": "一年を通して気温の変化がほとんどない"
+                },
+                {
+                  "id": "B",
+                  "text": "夏にほとんど雨が降らない"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "冬も比較的あたたかく、台風や梅雨の影響で雨が多い",
+              "hints": [
+                "冬の気温と、梅雨・台風による雨の多さに注目しましょう。",
+                "本文の説明と、地域の気候・産業・くらしの関係を整理して選びましょう。"
+              ],
+              "explanation": {
+                "correctReason": "沖縄は1月の平均気温も高く、梅雨や台風の影響で降水量が多くなります。",
+                "keyPoint": "沖縄の気候",
+                "wrongReason": "地域ごとの気候や自然条件に合わせたくらし・農業の工夫を確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social05-q04",
+              "type": "choice",
+              "question": "沖縄の農業について、本文に書かれている内容はどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "寒さを利用して小麦を多く栽培している"
+                },
+                {
+                  "id": "A",
+                  "text": "米だけを一年中栽培している"
+                },
+                {
+                  "id": "D",
+                  "text": "さとうきびや、パイナップル・マンゴーなどの栽培がさかんである"
+                },
+                {
+                  "id": "B",
+                  "text": "りんごの生産がさかんである"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "さとうきびや、パイナップル・マンゴーなどの栽培がさかんである",
+              "hints": [
+                "沖縄のあたたかい気候に合う作物を考えましょう。",
+                "本文の説明と、地域の気候・産業・くらしの関係を整理して選びましょう。"
+              ],
+              "explanation": {
+                "correctReason": "沖縄ではさとうきびの栽培がさかんで、果物ではパイナップルやマンゴーなどが生産されています。",
+                "keyPoint": "沖縄の農業",
+                "wrongReason": "地域ごとの気候や自然条件に合わせたくらし・農業の工夫を確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social05-q05",
+              "type": "choice",
+              "question": "沖縄の家に、台風や水不足に備えた工夫として見られるものはどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "床下暖房と雪よけのひさし"
+                },
+                {
+                  "id": "A",
+                  "text": "コンクリート造りの家や、屋根の給水タンク"
+                },
+                {
+                  "id": "D",
+                  "text": "大きな煙突と厚い断熱壁"
+                },
+                {
+                  "id": "B",
+                  "text": "急な三角屋根と二重窓"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "コンクリート造りの家や、屋根の給水タンク",
+              "hints": [
+                "台風の強風と水不足、それぞれへの備えを結びつけましょう。",
+                "本文の説明と、地域の気候・産業・くらしの関係を整理して選びましょう。"
+              ],
+              "explanation": {
+                "correctReason": "台風に備えてコンクリート造りの家が多く、水不足に備えて屋根に給水タンクを付けた家もあります。",
+                "keyPoint": "沖縄の住まい",
+                "wrongReason": "地域ごとの気候や自然条件に合わせたくらし・農業の工夫を確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social05-q06",
+              "type": "choice",
+              "question": "十勝平野で、同じ土地に同じ作物を続けて作ることを避けるために行う方法は何ですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "二期作"
+                },
+                {
+                  "id": "A",
+                  "text": "促成栽培"
+                },
+                {
+                  "id": "D",
+                  "text": "焼畑"
+                },
+                {
+                  "id": "B",
+                  "text": "輪作"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "輪作",
+              "hints": [
+                "作物を年ごとに替えて育てる方法です。",
+                "本文の説明と、地域の気候・産業・くらしの関係を整理して選びましょう。"
+              ],
+              "explanation": {
+                "correctReason": "十勝平野では、同じ作物を続けて作ることで起こる連作障害を防ぐため、輪作が行われています。",
+                "keyPoint": "輪作と連作障害",
+                "wrongReason": "地域ごとの気候や自然条件に合わせたくらし・農業の工夫を確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social05-q07",
+              "type": "choice",
+              "question": "北海道の十勝平野でさかんな農業はどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "畑作と酪農"
+                },
+                {
+                  "id": "A",
+                  "text": "稲作だけ"
+                },
+                {
+                  "id": "D",
+                  "text": "さとうきび栽培"
+                },
+                {
+                  "id": "B",
+                  "text": "みかん栽培"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "畑作と酪農",
+              "hints": [
+                "畑作と乳牛を飼う農業の両方に注目しましょう。",
+                "本文の説明と、地域の気候・産業・くらしの関係を整理して選びましょう。"
+              ],
+              "explanation": {
+                "correctReason": "十勝平野では畑作がさかんで、乳牛を飼う酪農も行われています。",
+                "keyPoint": "十勝平野の農業",
+                "wrongReason": "地域ごとの気候や自然条件に合わせたくらし・農業の工夫を確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social05-q08",
+              "type": "choice",
+              "question": "北海道で生産された生乳の一部が、船や鉄道で関東地方などへ運ばれるのはなぜですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "北海道では牛乳を飲む人がいないから"
+                },
+                {
+                  "id": "A",
+                  "text": "生乳は常温で長期間保存できるから"
+                },
+                {
+                  "id": "D",
+                  "text": "生乳は重く、売られる場所の近くで生産した方が運ぶ費用を抑えられるから"
+                },
+                {
+                  "id": "B",
+                  "text": "北海道では乳製品を作れないから"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "生乳は重く、売られる場所の近くで生産した方が運ぶ費用を抑えられるから",
+              "hints": [
+                "生乳と、バターやチーズなどの乳製品の違いを考えましょう。",
+                "本文の説明と、地域の気候・産業・くらしの関係を整理して選びましょう。"
+              ],
+              "explanation": {
+                "correctReason": "生乳は重く、運ぶ費用がかかるため、売られる場所に近い地域で加工することもあります。",
+                "keyPoint": "生乳の輸送と加工",
+                "wrongReason": "地域ごとの気候や自然条件に合わせたくらし・農業の工夫を確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social05-q09",
+              "type": "choice",
+              "question": "十勝平野の夏に、海から流れこむ冷たい空気によって発生することがある農作物への被害を何といいますか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "干ばつ"
+                },
+                {
+                  "id": "A",
+                  "text": "冷害"
+                },
+                {
+                  "id": "D",
+                  "text": "雪害"
+                },
+                {
+                  "id": "B",
+                  "text": "高潮"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "冷害",
+              "hints": [
+                "夏でも気温が上がらず、作物の生育に影響する被害です。",
+                "本文の説明と、地域の気候・産業・くらしの関係を整理して選びましょう。"
+              ],
+              "explanation": {
+                "correctReason": "夏に冷たい海流の上で冷やされた空気が流れこみ、気温が上がらず農作物に被害が出ることを冷害といいます。",
+                "keyPoint": "冷害",
+                "wrongReason": "地域ごとの気候や自然条件に合わせたくらし・農業の工夫を確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "social05-q10",
+              "type": "choice",
+              "question": "北海道の寒さに備えた家の工夫として、本文・図に示されているものはどれですか。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "屋根を平らにして雪をためる"
+                },
+                {
+                  "id": "A",
+                  "text": "風通しをよくするため窓を大きく開ける"
+                },
+                {
+                  "id": "D",
+                  "text": "壁を薄くして室内の熱を外へ逃がす"
+                },
+                {
+                  "id": "B",
+                  "text": "床暖房や断熱材を使い、寒さが室内に伝わりにくくする"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "床暖房や断熱材を使い、寒さが室内に伝わりにくくする",
+              "hints": [
+                "暖房設備や断熱など、室内の熱を保つ工夫を選びましょう。",
+                "本文の説明と、地域の気候・産業・くらしの関係を整理して選びましょう。"
+              ],
+              "explanation": {
+                "correctReason": "寒さの厳しい地域では、床暖房や断熱材などを使い、家の中を暖かく保つ工夫が見られます。",
+                "keyPoint": "寒さに備えた家",
+                "wrongReason": "地域ごとの気候や自然条件に合わせたくらし・農業の工夫を確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "基本",
               "selectionInstruction": "最も適切なものを1つ選んでください。"
             }
           ]
